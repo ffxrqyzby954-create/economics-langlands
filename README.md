@@ -177,3 +177,36 @@ Read [content policy](docs/content-policy.md) and
 [community workflow](docs/community-workflow.md) for exact limits and contribution
 steps. The curated source index is `data/research-catalogue.json`; additions remain
 subject to source, statement and rights review.
+
+
+## v0.3 — 自动开放问题雷达
+
+Open `#radar` inside 问题空间. The existing three-space navigation is preserved.
+The radar separates discovered papers from author-stated research questions and
+source-checked editorial records. It never treats every newly registered working
+paper as an unresolved problem.
+
+The unattended importer uses NBER's official RSS / bibliographic data, an
+independent Crossref fallback for NBER registrations, and SSRN DOI metadata
+deposited with Crossref. Source failures retain prior data and are
+visible in the site. Exact source modes, retrieval times and coverage appear in
+`data/problem-radar.json`. The public dataset contains bibliography, original
+summaries and short attributed evidence, not paper PDFs or complete abstracts.
+
+`update-radar.yml` schedules bounded discovery each day at 23:17 UTC
+(08:17 Asia/Seoul). A GitHub scheduled run may start later than its nominal time.
+The same workflow commits the data and explicitly builds/deploys Pages, so it does
+not depend on a token-generated push triggering another workflow.
+
+Evidence-linked editorial records live in `data/radar-curated.json`; their
+`reviewStatus` distinguishes direct source checks from indexed excerpts awaiting
+review. Persistent exclusions prevent confirmed extraction errors from being
+re-imported. The editorial process
+is documented in `docs/radar-editorial-task.md`; the importer's exact commands and
+failure behavior are documented in `docs/radar-ingestion.md`. An author describing
+a problem as open in an older version is not a guarantee it is still unresolved.
+
+For a checkout without the generated JSON, `npm run prepare:radar` restores the
+reviewed bootstrap archive after checking its size and SHA-256 digest. Test and
+build lifecycle hooks run it automatically; an existing snapshot is never
+overwritten. The scheduled workflow then commits the current canonical JSON.

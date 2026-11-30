@@ -1,12 +1,15 @@
 {
   "name": "economics-langlands",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "description": "Open economics research workspace: literature tools, evidence, theorem library and community formalization",
   "scripts": {
+    "prepare:radar": "node scripts/prepare-radar.mjs",
     "validate": "node scripts/validate.mjs",
+    "pretest": "npm run prepare:radar",
     "test": "node --test tests/*.test.mjs",
+    "prebuild": "npm run prepare:radar",
     "build": "node scripts/build.mjs",
     "check": "npm run validate && npm test && npm run build"
   },

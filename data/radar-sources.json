@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "checkedDate": "2026-11-30",
+  "sources": [
+    {
+      "id": "nber",
+      "name": "NBER Working Papers",
+      "mode": "native_rss",
+      "rss": "https://www.nber.org/rss/new.xml",
+      "bibliographyXml": "https://www.nber.org/wwpinfo/googleXML_w.xml",
+      "fallbackApi": "https://api.crossref.org/prefixes/10.3386/works",
+      "fallbackMode": "metadata_fallback",
+      "fallbackDescription": "Independent Crossref NBER registration metadata is used for initial bounded indexing or native-feed failure; native errors remain visible. This does not access a blocked NBER endpoint.",
+      "documentation": "https://www.nber.org/subscribe/information-libraries",
+      "weeklyMetadataDocumentation": "https://www.nber.org/research/data/nber-working-papers-and-chapters-metadata",
+      "scope": "Official RSS descriptions, optional official bibliographic XML abstracts, or independent Crossref NBER registration metadata for initial indexing/native-feed failure. No paper PDF or paywalled full text is crawled. Missing abstracts never generate questions.",
+      "backfill": "Opt-in, capped by --nber-backfill and --backfill-years; at most 128 MB of official XML per request. The feed may cover more than the retained recent subset."
+    },
+    {
+      "id": "ssrn",
+      "name": "SSRN registrations via Crossref",
+      "mode": "metadata_fallback",
+      "api": "https://api.crossref.org/prefixes/10.2139/works",
+      "documentation": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/tips-for-using-the-crossref-rest-api/",
+      "nativeFeedStatus": "No stable, generally available official SSRN RSS/full-text endpoint has been verified for this release.",
+      "queries": ["economics", "finance", "mechanism design", "causal inference", "labor economics", "monetary policy"],
+      "scope": "Crossref-deposited metadata, sometimes including an abstract. SSRN spans many disciplines: titles/abstracts must match a documented economics, finance or econometric-method keyword before retention. A metadata record is not an open problem.",
+      "missingAbstractPolicy": "Retain bibliographic metadata only. Do not infer an unresolved question, scrape a blocked landing page, or circumvent authentication."
+    }
+  ],
+  "requestPolicy": {
+    "minimumIntervalSeconds": 5,
+    "singleRequestTimeoutSeconds": 15,
+    "defaultTotalNetworkBudgetSeconds": 180,
+    "crossrefPageRows": 100,
+    "defaultRecordsExaminedPerSource": 600,
+    "respectRobots": true,
+    "retry403Or429": false,
+    "publicExcerptMaximumEnglishWordsPerPaper": 25,
+    "publishFullAbstracts": false
+  },
+  "schedule": {
+    "cron": "17 23 * * *",
+    "timezone": "UTC",
+    "displayTimezone": "Asia/Seoul",
+    "displayTime": "08:17 KST",
+    "workflow": "update-radar.yml"
+  }
+}

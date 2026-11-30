@@ -21,6 +21,10 @@ jobs:
       pages: read
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          # The radar workflow can update main while this workflow is queued.
+          # Build the latest main after acquiring the shared publication lock.
+          ref: main
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: "22"
@@ -31,6 +35,8 @@ jobs:
         run: npm run validate
       - name: Run application tests
         run: npm test
+      - name: Check radar ingestion and evidence rules
+        run: python3 -m unittest discover -s tests -p 'test_radar.py' -v
       - name: Check empirical reproduction
         run: python3 -m unittest discover -s empirical -p 'test_*.py' -v
       - name: Build the website

@@ -19,8 +19,9 @@ export const SPACES = [
   {
     id: 'questions', title: '问题与证据', name: '问题空间', icon: 'problems',
     description: '整理研究问题，用数据检验想法。',
-    introduction: '记录问题与证据，再进入模型实验、实证复现或反馈修订。',
+    introduction: '从自动发现的公开研究问题出发，记录证据并展开自己的研究。',
     pages: [
+      ['radar', '开放问题雷达', '自动跟踪 NBER 与 SSRN，查找有原文依据的研究线索。'],
       ['gaps', '问题与实证证据', '整理文献缺口、工具条件、数据和回归结果。'],
       ['economic', '经济模型实验', '调整模型参数，观察决策与约束的变化。'],
       ['empirical', '实证复现', '查看数据、结果和可复现的诊断过程。']

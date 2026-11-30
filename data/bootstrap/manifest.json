@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "encoding": "gzip",
+  "snapshot": "problem-radar.json",
+  "sha256": "eb9606aa117a6609c5996ef471470783ecece61f2b55ae6f6280a1e34b63813f",
+  "uncompressedBytes": 1839781,
+  "compressedBytes": 184863,
+  "snapshotUpdatedAt": "2026-11-30T16:51:45Z",
+  "initialCounts": {
+    "papers": 1805,
+    "authorOpenStatements": 34,
+    "autoQuestions": 22,
+    "curatedQuestions": 12,
+    "metadataOnlyPapers": 600,
+    "excludedQuestions": 6
+  }
+}
