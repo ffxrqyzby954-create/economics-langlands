@@ -1,0 +1,409 @@
+{
+  "schemaVersion": "1.0.0",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-30T18:36:25.248003+00:00",
+  "repository": "ffxrqyzby954-create/economics-langlands",
+  "interpretation": "Versioned research tasks. Public GitHub discussions are collaboration records; closing an issue does not verify its scientific claims.",
+  "maintainers": [
+    "ffxrqyzby954-create"
+  ],
+  "projects": [
+    {
+      "id": "RESERVE-INFO",
+      "version": "1.0.0",
+      "title": "资本储备与信息获取的替代关系",
+      "subtitle": "从一个经济洞见，走向六种可独立贡献的工作。",
+      "domains": [
+        "金融经济学",
+        "信息经济学",
+        "契约理论"
+      ],
+      "question": "在明确的损失、信息成本与资源约束下，何时更精细的信息可以降低达到同一风险目标所需的储备？何时信息与储备反而互补？",
+      "insight": "信息改变行动所针对的状态，储备改变行动的可行域。共同的状态—行动分布提供比较的起点，但替代关系还需要单独的比较静态条件。",
+      "scope": "从有限状态、有限信号与可随机化决策的基准模型开始。明确说明风险指标、成本、预算和决策时序；战略信息获取与激励约束属于额外证明义务。",
+      "status": "open-research-programme",
+      "claimStatus": "conjectural",
+      "sourceRecords": [
+        "EL-THM-001",
+        "EL-THM-002",
+        "EL-THM-005",
+        "EL-IMP-001"
+      ],
+      "sources": [
+        {
+          "title": "现有项目的有限信息比较研究笔记",
+          "url": "research/transfer_research.md",
+          "kind": "project-note"
+        },
+        {
+          "title": "既有储备配置模型与真实数据诊断",
+          "url": "empirical/methodology.md",
+          "kind": "reproducible-diagnostic"
+        }
+      ],
+      "attribution": {
+        "origin": "用户提出的研究方向",
+        "scaffold": "OpenAI assistant 整理任务边界与验收接口；研究结论尚待贡献者证明和复核",
+        "contributors": []
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "research-scaffold",
+          "summary": "把同一经济问题分解为模型、数学、形式化、算法、实证与制度反馈六个任务。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "EL-TASK-001",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "economic-model",
+      "title": "写清信息与储备的经济模型",
+      "summary": "定义同一风险目标下的信息选择、储备决策与可行域，让替代和互补成为可判定的经济命题。",
+      "status": "open",
+      "dependencies": [],
+      "deliverable": "一份有完整符号、量词、时序、约束和反例边界的模型说明。",
+      "acceptanceCriteria": [
+        {
+          "id": "MODEL-1",
+          "text": "明确状态、先验、信号、储备与行动空间，并定义信息成本、储备成本及风险目标。"
+        },
+        {
+          "id": "MODEL-2",
+          "text": "给出可行域与可比性条件；区分风险保持、期望福利改善和资本需求下降三类结论。"
+        },
+        {
+          "id": "MODEL-3",
+          "text": "逐项说明信息、资源、激励和福利约束；若无策略参与者，明确标为单人决策模型。"
+        },
+        {
+          "id": "MODEL-4",
+          "text": "给出至少一个可复算基准例与一个替代关系失效的边界例，保留所有原始来源。"
+        }
+      ],
+      "evidenceType": "economic-model-and-boundary-examples",
+      "skills": [
+        "理论经济学",
+        "金融经济学",
+        "模型写作"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 1,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/1",
+        "createdAt": "2026-11-30T18:37:17Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "首次提出模型接口；尚无已验收成果。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:17Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #1；尚未认领或验收。"
+        }
+      ]
+    },
+    {
+      "id": "EL-TASK-002",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "mathematics",
+      "title": "证明替代关系的比较静态条件",
+      "summary": "刻画信息精度提高何时降低所需储备；同时辨明严格性、边界和互补情形。",
+      "status": "open",
+      "dependencies": [
+        "EL-TASK-001"
+      ],
+      "deliverable": "一份条件完整的定理与逐步证明，或否定候选命题的反例。",
+      "acceptanceCriteria": [
+        {
+          "id": "MATH-1",
+          "text": "引用模型的确切版本，给出全部量词、存在性条件和欲比较的值函数。"
+        },
+        {
+          "id": "MATH-2",
+          "text": "明确构造源模型到目标模型的映射，核查状态—行动分布、预算与相关激励约束。"
+        },
+        {
+          "id": "MATH-3",
+          "text": "证明储备需求的方向，而非仅证明更好信息弱提高价值；说明额外所需的单交叉、序或正则条件。"
+        },
+        {
+          "id": "MATH-4",
+          "text": "完整论证所有引理，并用反例标出省略假设的后果；数值检验单独列为诊断。"
+        }
+      ],
+      "evidenceType": "mathematical-proof-or-counterexample",
+      "skills": [
+        "比较静态",
+        "凸分析",
+        "概率与序结构"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 2,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/2",
+        "createdAt": "2026-11-30T18:37:21Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "锁定资本需求的单独证明义务，不把信息价值定理当作替代关系证明。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:21Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #2；尚未认领或验收。"
+        }
+      ]
+    },
+    {
+      "id": "EL-TASK-003",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "formalization",
+      "title": "将已审阅命题连接到 Lean",
+      "summary": "先核对经济语义，再形式化有限对象、可行策略与一个明确范围内的迁移引理。",
+      "status": "open",
+      "dependencies": [
+        "EL-TASK-001",
+        "EL-TASK-002"
+      ],
+      "deliverable": "固定版本的 Lean 源码、依赖锁定、编译记录与公理审计。",
+      "acceptanceCriteria": [
+        {
+          "id": "LEAN-1",
+          "text": "逐项对照自然语言定义、量词和 Lean 类型；声明与审阅命题一致的证明范围。"
+        },
+        {
+          "id": "LEAN-2",
+          "text": "对验收范围内的全部声明移除 sorry、admit 和把结论写成新增公理的做法。"
+        },
+        {
+          "id": "LEAN-3",
+          "text": "提供固定源码提交、Lean/Mathlib 版本、复现命令、CI 运行链接和 #print axioms 结果。"
+        },
+        {
+          "id": "LEAN-4",
+          "text": "由复核者确认编译成功与语义对应；未形式化部分继续标明未完成。"
+        }
+      ],
+      "evidenceType": "scoped-formal-proof",
+      "skills": [
+        "Lean",
+        "Mathlib",
+        "类型与定义审计"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 3,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/3",
+        "createdAt": "2026-11-30T18:37:25Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "先建立可审阅的形式化边界，尚无本任务的编译证据。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:25Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #3；尚未认领或验收。"
+        }
+      ]
+    },
+    {
+      "id": "EL-TASK-004",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "software",
+      "title": "实现可复算的储备—信息实验",
+      "summary": "把模型做成能比较政策、显示约束残差并复现边界情形的小工具。",
+      "status": "open",
+      "dependencies": [
+        "EL-TASK-001"
+      ],
+      "deliverable": "公开实现、运行说明、固定输入与可重现输出，以及一个交互实验。",
+      "acceptanceCriteria": [
+        {
+          "id": "CODE-1",
+          "text": "实现模型版本中约定的可行域、信息结构与损失；明示算法的输入限制和容差。"
+        },
+        {
+          "id": "CODE-2",
+          "text": "用至少一个可手算例核对最优值与策略，并报告预算、概率与其他约束的最大残差。"
+        },
+        {
+          "id": "CODE-3",
+          "text": "提供无随机性或固定种子的复现命令；正确处理不可行、缺失数据和数值异常。"
+        },
+        {
+          "id": "CODE-4",
+          "text": "界面区分数值证书和数学证明，导出输入、参数、代码版本与结果。"
+        }
+      ],
+      "evidenceType": "reproducible-implementation",
+      "skills": [
+        "Python / JavaScript",
+        "优化算法",
+        "交互设计"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 4,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/4",
+        "createdAt": "2026-11-30T18:37:30Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "允许软件贡献者从有限模型和手算基准开始参与。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:30Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #4；尚未认领或验收。"
+        }
+      ]
+    },
+    {
+      "id": "EL-TASK-005",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "empirical",
+      "title": "设计真实数据的样本外检验",
+      "summary": "把理论里的信息与储备变量映射到可获得的数据，并检验模型对样本外风险的描述能力。",
+      "status": "open",
+      "dependencies": [
+        "EL-TASK-001",
+        "EL-TASK-004"
+      ],
+      "deliverable": "数据字典、合法可复现的数据路径、预先确定的样本划分与诊断报告。",
+      "acceptanceCriteria": [
+        {
+          "id": "DATA-1",
+          "text": "说明数据来源、许可、时间覆盖、单位和模型变量的对应；没有可公开原始数据时提供合法访问步骤。"
+        },
+        {
+          "id": "DATA-2",
+          "text": "固定训练/验证/测试的时间边界，防止未来信息泄漏；公开基准政策与选择标准。"
+        },
+        {
+          "id": "DATA-3",
+          "text": "报告风险、福利和资源约束的样本外结果、误差或不确定性，以及失效情形。"
+        },
+        {
+          "id": "DATA-4",
+          "text": "将经验诊断、识别假设与数学结论分开，记录新证据应触发哪些模型或下游任务重验。"
+        }
+      ],
+      "evidenceType": "empirical-diagnostic",
+      "skills": [
+        "计量经济学",
+        "数据处理",
+        "复现研究"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 5,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/5",
+        "createdAt": "2026-11-30T18:37:34Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "真实数据用于诊断模型适用性，不充当数学定理的证明前提。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:34Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #5；尚未认领或验收。"
+        }
+      ]
+    },
+    {
+      "id": "EL-TASK-006",
+      "projectId": "RESERVE-INFO",
+      "version": "1.0.0",
+      "role": "practice",
+      "title": "核对制度约束与实践反馈",
+      "summary": "请银行从业者、政策研究者或熟悉数据的参与者指出模型遗漏的制度条件和实施摩擦。",
+      "status": "open",
+      "dependencies": [
+        "EL-TASK-001"
+      ],
+      "deliverable": "有来源的制度约束说明、可匿名化案例和逐项模型反馈。",
+      "acceptanceCriteria": [
+        {
+          "id": "PRACTICE-1",
+          "text": "标明适用机构、司法辖区、制度日期及公开规则来源；个人经验明确标为经验。"
+        },
+        {
+          "id": "PRACTICE-2",
+          "text": "逐项对应模型中的时序、可得信息、风险口径与储备约束，说明是否可实施。"
+        },
+        {
+          "id": "PRACTICE-3",
+          "text": "给出至少一个会改变模型可行域或变量定义的具体反馈，并指出关联任务及版本。"
+        },
+        {
+          "id": "PRACTICE-4",
+          "text": "仅共享有权公开或充分匿名化的内容；区分制度事实、解释和待验证建议。"
+        }
+      ],
+      "evidenceType": "institutional-feedback",
+      "skills": [
+        "银行与风险实践",
+        "制度研究",
+        "行业数据"
+      ],
+      "contributions": [],
+      "review": null,
+      "issue": {
+        "number": 6,
+        "url": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/6",
+        "createdAt": "2026-11-30T18:37:38Z"
+      },
+      "history": [
+        {
+          "version": "1.0.0",
+          "kind": "created",
+          "summary": "开放实践贡献入口，无需先具备经济学博士训练。",
+          "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.0.0",
+          "at": "2026-11-30T18:37:38Z",
+          "kind": "public-task-created",
+          "summary": "公开协作任务登记于 GitHub #6；尚未认领或验收。"
+        }
+      ]
+    }
+  ]
+}

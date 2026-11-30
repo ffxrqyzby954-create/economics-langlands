@@ -1,0 +1,43 @@
+name: Research project or task proposal
+description: Propose an economic insight with explicit work packages and acceptance criteria.
+title: "[EL:project] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Propose a research project or an independently scoped task. This is an unreviewed proposal. Preserve source attribution; do not upload material you lack permission to share.
+  - type: textarea
+    id: question
+    attributes:
+      label: Economic question and insight
+      description: State the relationship to understand, including target population or model and quantifiers when possible.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Model scope and constraints
+      description: Describe participants, timing, information, incentives, welfare and resource constraints. Explicitly mark unknown conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Original sources and dependencies
+      description: Include paper links, exact theorem or question locations, versions, and any transfer dossier or obligation IDs.
+    validations:
+      required: true
+  - type: textarea
+    id: tasks
+    attributes:
+      label: Independent tasks and acceptance criteria
+      description: For each task provide the contribution role, deliverable, numbered acceptance criteria and upstream dependencies. Mathematical, numerical and empirical evidence remain separate.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Attribution and AI disclosure
+      description: Identify the proposer, collaborators, original authors, and which parts used AI or other assistance.
+    validations:
+      required: true

@@ -2,11 +2,12 @@ import {escapeHTML as e} from './core.mjs';
 
 export const SPACES = [
   {
-    id: 'knowledge', title: '文献与工具', name: '文献空间', icon: 'file',
-    description: '比较论文，寻找可复用的数学结构。',
-    introduction: '从文献比较、定理检索和机制图谱中，选择你需要的工具。',
+    id: 'knowledge', title: '文献与定理迁移', name: '知识空间', icon: 'file',
+    description: '从论文出发，建立跨领域的证明义务。',
+    introduction: '选择源命题，寻找候选问题，并逐项检查结论所依赖的数学与经济结构。',
     pages: [
       ['literature', '文献与工具比较', '导入论文，比较工具、假设与适用边界。'],
+      ['discovery', '定理迁移工作台', '建立对象对应，生成约束保留与结论迁移的证明义务。'],
       ['theorems', '经济学定理库', '检索有来源的命题、数学机制与引用。'],
       ['brainstorm', '机制图谱 · 头脑风暴', '连接论文、工具和问题，整理自己的研究思路。']
     ],
@@ -31,10 +32,11 @@ export const SPACES = [
     ]
   },
   {
-    id: 'collaborate', title: '社区形式化', name: '形式化空间', icon: 'proof',
-    description: '把洞见写成命题，与社区共同核验。',
-    introduction: '从提出命题开始，进入证明工作与社区协作。',
+    id: 'collaborate', title: '开放科研协作', name: '协作空间', icon: 'community',
+    description: '认领研究任务，贡献证明、代码与证据。',
+    introduction: '把一个洞见拆成可独立贡献的任务，保留贡献归属、验收标准与版本记录。',
     pages: [
+      ['exchange', '科研任务市场', '从建模、证明到数据与制度反馈，找到适合你的贡献。'],
       ['formalize', '社区形式化', '整理自然语言洞见，准备 Lean 提案并参与协作。'],
       ['proof', '证明实验室', '检查证明义务、推导过程与形式化状态。'],
       ['community', '贡献与治理', '了解贡献流程、署名和社区审查规则。']
@@ -61,7 +63,7 @@ export function renderDiscover(main, ctx) {
     <section class="home-intro" aria-labelledby="home-title">
       <p class="home-eyebrow">开放经济学研究</p>
       <h1 id="home-title">让知识跨越领域，<br><em>让洞见成为证明。</em></h1>
-      <p class="home-description">从阅读文献到提出问题，再到共同完成证明。</p>
+      <p class="home-description">连接论文、待解问题与可独立贡献的研究任务。</p>
     </section>
     <nav class="home-spaces" aria-label="选择研究空间">
       ${SPACES.map(space => `

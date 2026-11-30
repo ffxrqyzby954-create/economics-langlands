@@ -3,16 +3,19 @@ import {renderEconomicLab,renderEmpiricalLab} from './lab.mjs';
 import {loadCatalogue,renderLiterature,renderGaps,renderTheorems,renderBrainstorm} from './research-workspace.mjs';
 import {renderFormalHub} from './formal-hub.mjs';
 import {renderProblemRadar} from './problem-radar.mjs';
+import {renderTransferLab} from './transfer-lab.mjs';
+import {renderResearchExchange} from './research-exchange.mjs';
+import {parseWorkspaceHash, workspaceHref} from './route-core.mjs';
 import {SPACES,ROUTES,spaceFor,renderDiscover,renderSpace,renderAbout} from './workspace-navigation.mjs';
 
 const iconPaths={atlas:'M4 5h5v5H4zM15 4h5v5h-5zM9 15h6v6H9zM9 7h6M6 10v8h3M17 9v9h-2',axioms:'M5 4h14v16H5zM9 4v16M12 8h4M12 12h4M12 16h3',transfer:'M4 7h6v10H4zM14 4h6v7h-6zM14 15h6v6h-6zM10 9h4M10 15h2v3h2',problems:'M8 8a4 4 0 0 1 8 0c0 3-4 3-4 6M12 18v1M4 4v16h16V4z',proof:'M8 3h8M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M7 15h10',economic:'M4 20h17M6 16V9M12 16V4M18 16v-5',empirical:'M4 4h16v16H4zM7 15l3-4 3 2 4-6',feedback:'M5 5h14v12H9l-4 4V5zM8 9h8M8 13h5',community:'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6M16 10a2.5 2.5 0 1 0 0-5M3 20v-3a5 5 0 0 1 10 0v3M16 13a4 4 0 0 1 5 4v3',search:'m16 16 5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',code:'m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18',close:'m6 6 12 12M6 18 18 6',menu:'M4 6h16M4 12h16M4 18h16',download:'M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5',file:'M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6',check:'m5 12 4 4L19 6'};
-const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[({discover:'atlas',knowledge:'file',radar:'search',questions:'problems',collaborate:'proof',about:'file',literature:'file',gaps:'problems',formalize:'proof',theorems:'axioms',brainstorm:'transfer'})[name]||name]||iconPaths.file}"/></svg>`;
+const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[({discover:'atlas',knowledge:'file',radar:'search',questions:'problems',collaborate:'proof',about:'file',literature:'file',gaps:'problems',formalize:'proof',theorems:'axioms',brainstorm:'transfer',discovery:'transfer',exchange:'community'})[name]||name]||iconPaths.file}"/></svg>`;
 const nav=ROUTES;
 const badge=(text,color='green')=>`<span class="badge badge-${color}">${e(text)}</span>`;
 const pretty=s=>String(s||'').replaceAll('-',' ').replaceAll('_',' ');
 const statusColor=r=>['open-problem','candidate-revision','under-diagnostic-review','model-assumption'].includes(r.status)?'amber':r.type==='Evidence'?'blue':r.type==='Revision'?'purple':'green';
 const recordBadge=r=>badge(pretty(r.status),statusColor(r));
-let db,emp,formal,buildInfo={},records,index,route='discover',globalQuery='',atlasMode='map',selected='EL-THM-001',dialogView='economic',proofMode='overview',feedbackTarget='EL-EVI-002';
+let db,emp,formal,buildInfo={},records,index,route='discover',routeParams={},globalQuery='',atlasMode='map',selected='EL-THM-001',dialogView='economic',proofMode='overview',feedbackTarget='EL-EVI-002';
 const app=document.querySelector('#app'),dialog=document.querySelector('#record-dialog');
 
 async function loadJSON(path){const res=await fetch(path);if(!res.ok)throw new Error(`Could not load ${path} (${res.status})`);return res.json();}
@@ -55,20 +58,21 @@ function updateNavigation(){
  document.title=`Economics Langlands — ${globalQuery?'搜索结果':title}`;
 }
 function heading(eyebrow,title,desc){return `<div class="page-heading"><div class="eyebrow">${e(eyebrow)}</div><h1>${e(title)}</h1><p>${e(desc)}</p></div>`;}
-function switchRoute(id,{replace=false}={}){
- if(!nav.some(n=>n[0]===id))id='discover';
+function switchRoute(id,{replace=false,params={}}={}){
+ if(!nav.some(n=>n[0]===id)){id='discover';params={};}
  document.querySelectorAll('dialog[open]').forEach(modal=>modal.close());
- route=id;globalQuery='';document.querySelector('#global-search').value='';setNavigationOpen(false);
- if(location.hash!==`#${id}`)history[replace?'replaceState':'pushState'](null,'',`#${id}`);
+ route=id;routeParams=params;globalQuery='';document.querySelector('#global-search').value='';setNavigationOpen(false);
+ const href=workspaceHref(id,params);
+ if(location.hash!==href)history[replace?'replaceState':'pushState'](null,'',href);
  renderMain();window.scrollTo({top:0,behavior:'instant'});document.querySelector('#main-content').focus({preventScroll:true});
 }
 function renderMain(){
  const main=document.querySelector('#main-content');updateNavigation();
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
- const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm};
+ const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange};
  if(workspaceRenderers[route]||route==='formalize'){
   main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
-  const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release};
+  const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};
   const task=route==='formalize'?loadCatalogue().then(catalogue=>host.isConnected&&renderFormalHub(host,{...context,catalogue})):workspaceRenderers[route](host,context);
   Promise.resolve(task).catch(err=>{if(host.isConnected)host.innerHTML=`<section class="panel"><h2>此页面暂时无法加载</h2><p>${e(err.message)}</p><button class="button" data-route="discover">返回工作台</button></section>`;console.error(err);});
   return;
@@ -144,7 +148,7 @@ function renderDialog(){const r=index.get(dialog.dataset.record);if(!r)return;co
 document.addEventListener('click',event=>{
  const button=event.target.closest('button,a');if(!button)return;
  if(button.classList.contains('skip-link')){event.preventDefault();setNavigationOpen(false);document.querySelector('#main-content')?.focus();return;}
- if(button.dataset.route){if(button.tagName==='A'&&(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey))return;event.preventDefault();if(dialog.open)dialog.close();switchRoute(button.dataset.route);}
+ if(button.dataset.route){if(button.tagName==='A'&&(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey))return;event.preventDefault();if(dialog.open)dialog.close();switchRoute(button.dataset.route,{params:parseWorkspaceHash(button.getAttribute('href')||'').params});}
  if(button.dataset.record)showRecord(button.dataset.record);
  if(button.dataset.selectRecord){selected=button.dataset.selectRecord;renderAtlasContent();if(window.innerWidth<=1020)showRecord(selected);}
  if(button.dataset.atlasMode){atlasMode=button.dataset.atlasMode;document.querySelectorAll('[data-atlas-mode]').forEach(b=>b.classList.toggle('active',b.dataset.atlasMode===atlasMode));renderAtlasContent();}
@@ -172,11 +176,11 @@ document.addEventListener('keydown',event=>{
  if(event.key==='Escape')setNavigationOpen(false);
 });
 window.addEventListener('resize',()=>{if(window.innerWidth>760&&document.querySelector('.sidebar')?.classList.contains('open'))setNavigationOpen(false);});
-window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(hash.startsWith('record/'))showRecord(hash.slice(7));else switchRoute(hash||'discover',{replace:true});});
+window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(hash.startsWith('record/'))showRecord(hash.slice(7));else {const next=parseWorkspaceHash(hash);switchRoute(next.route,{replace:true,params:next.params});}});
 
 try{
  [db,emp,formal]=await Promise.all(['data/knowledge.json','data/empirical.json','data/formal-status.json'].map(loadJSON));
  const problems=validateDatabase(db);if(problems.length)throw new Error('Research database failed validation: '+problems.join('; '));
  try{buildInfo=await loadJSON('data/build-info.json');}catch{/* An unbuilt source preview has no fingerprints. */}
- records=db.records;index=indexRecords(records);shell();const hash=location.hash.slice(1);if(hash.startsWith('record/')){renderMain();showRecord(hash.slice(7));}else switchRoute(hash||'discover',{replace:true});
+ records=db.records;index=indexRecords(records);shell();const hash=location.hash.slice(1);if(hash.startsWith('record/')){renderMain();showRecord(hash.slice(7));}else {const next=parseWorkspaceHash(hash);switchRoute(next.route,{replace:true,params:next.params});}
 }catch(err){app.innerHTML=`<main class="loading"><h1>The research workspace could not load.</h1><p>${e(err.message)}</p><p>Serve the built site over HTTP. You can still inspect the source records and research files.</p><a href="data/knowledge.json">Open the research database</a></main>`;console.error(err);}

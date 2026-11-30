@@ -1,0 +1,53 @@
+name: Contribute to a research task
+description: Introduce a plan, claim a work package, or submit a versioned artifact.
+title: "[EL:contribution] EL-TASK-XXX — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Replace EL-TASK-XXX in the title with the exact task ID. A contribution request does not give exclusive ownership or imply acceptance. Closing this issue does not certify a proof.
+  - type: input
+    id: task
+    attributes:
+      label: Task ID and version
+      placeholder: EL-TASK-002 v1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: Contribution stage
+      options:
+        - Introduce a plan / request participation
+        - Submit an artifact for review
+        - Revise an existing submission
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Contribution scope
+      description: Describe your contribution and independent deliverable. Include names and roles of collaborators.
+    validations:
+      required: true
+  - type: textarea
+    id: artifact
+    attributes:
+      label: Artifact and reproduction path
+      description: Provide a fixed source commit, proof, data access instructions, commands and results as appropriate. For a claim, state which materials are still to be prepared.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Response to acceptance criteria
+      description: Address each numbered criterion and preserve unresolved obligations. Include exact upstream versions.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Sources, attribution and AI disclosure
+      description: Retain original authorship and explain assistance and what you personally checked.
+    validations:
+      required: true

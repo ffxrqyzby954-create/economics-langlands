@@ -5,9 +5,10 @@
  * evidence that the reviewer or the mathematical conclusion is correct.
  */
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { auditDiscoveryRevisions } from './discovery-impact.mjs';
 
 const REVIEW_REQUIRED = 'revalidation-required';
 const VERSION = /^\d+\.\d+\.\d+$/;
@@ -220,7 +221,21 @@ function cli() {
   }
   try {
     const current = JSON.parse(readFileSync(resolve(cwd, 'data/knowledge.json'), 'utf8'));
-    return { ...auditRevision(oldDb, current), base };
+    const report={...auditRevision(oldDb,current),base};
+    report.discoveryAudits=[];
+    for(const [file,collections] of [['data/research-exchange.json',['projects','tasks']],['data/transfer-library.json',['templates']]]) {
+      const exists=git(['ls-tree','--name-only',base,'--',file]).trim();
+      if(!exists&&!existsSync(resolve(cwd,file)))continue;
+      const before=exists?JSON.parse(git(['show',`${base}:${file}`])):null;
+      const after=JSON.parse(readFileSync(resolve(cwd,file),'utf8'));
+      for(const collection of collections){
+        const audit=auditDiscoveryRevisions(before,after,collection);
+        report.discoveryAudits.push({file,collection,...audit});
+        for(const message of audit.errors)report.errors.push({code:'discovery-version-history-required',message});
+      }
+    }
+    report.ok=report.errors.length===0;
+    return report;
   } catch {
     return { ok: false, mode: 'current-error', base, errors: [{ code: 'current-file-unreadable', message: 'data/knowledge.json could not be read and audited.' }] };
   }

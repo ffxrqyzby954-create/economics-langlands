@@ -1,5 +1,31 @@
 # Contributing
 
+## Start with a research task or a transfer obligation
+
+The [research exchange](https://ffxrqyzby954-create.github.io/economics-langlands/#exchange)
+supports contributions in modeling, mathematics, formalization, software, empirical
+work and institutional feedback. Each task has a stable ID, a version, a deliverable
+and acceptance criteria. Read its dependencies before claiming a specific piece in
+the linked public GitHub discussion. You can contribute a counterexample or failed
+replication as well as a positive result.
+
+For a cross-domain claim, use the
+[theorem-transfer workbench](https://ffxrqyzby954-create.github.io/economics-langlands/#discovery)
+to export a dossier. Include the exact source result, its assumptions and source
+locator; the target claim; the mapping of objects, feasible sets and deviations;
+and separate obligations for information, incentives, welfare and resources.
+Candidate retrieval does not establish that the target question remains open or
+that the source theorem applies.
+
+Drafts saved in a browser are private to that browser. To submit publicly, review
+the prepared Issue body, attach only materials you may share, identify your actual
+contribution and AI assistance, and submit with your own GitHub account. A submission,
+closed issue or checklist is not an accepted mathematical result. Maintainer review,
+versioned artifacts and the task's acceptance record remain separate.
+
+See [the detailed task workflow](docs/research-exchange.md) and
+[the transfer contract](docs/theorem-transfer.md).
+
 You can contribute an economic question, a model, a proof, a counterexample,
 an algorithm, a formalization, a data analysis, a reproduction report, or an
 implementation observation. You do not need to know Lean.

@@ -12,6 +12,38 @@ the completion of a general Economics Langlands correspondence, and no claim of
 an original Blackwell theorem is made. The research records distinguish established
 results, derived observations, implementation work, and open obligations.
 
+## Discovery and collaboration · v0.4.0
+
+Two connected workspaces extend the existing literature comparison and problem radar:
+
+| Workspace | What you can do |
+| --- | --- |
+| [Theorem transfer](https://ffxrqyzby954-create.github.io/economics-langlands/#discovery) | Choose a source theorem or locally annotated paper, inspect candidate questions, define an explicit source-to-target correspondence, and generate a versioned proof-obligation dossier. |
+| [Research exchange](https://ffxrqyzby954-create.github.io/economics-langlands/#exchange) | Find tasks by contribution role, inspect dependencies and acceptance criteria, prepare a research proposal, and use public GitHub discussions to claim or submit work. |
+
+Paper, theorem and radar entries link directly into these workspaces. Selected sources,
+questions, projects and task IDs are preserved in shareable hash URLs. Browser drafts
+remain local; a link to a local dossier requires that same browser or an exported dossier.
+Public task discussions and submitted contribution records are stored in GitHub.
+
+The transfer workbench separates candidate retrieval, source assumptions, feasible-set
+maps, and the preservation of information, incentives, welfare and resources. Its finite
+matrix diagnostic checks an independently supplied coarse experiment against a proposed
+garbling witness. A numerical match, keyword match, empirical result or completed form
+does not mark a transfer theorem as proved. General research targets remain proof
+obligations until their actual evidence has been reviewed.
+
+The first exchange project, **capital reserves and information acquisition**, contains
+six open tasks: economic modeling, comparative statics, Lean formalization, software,
+empirical evaluation and institutional feedback. Each has its own version, deliverable,
+acceptance criteria and [public discussion](https://github.com/ffxrqyzby954-create/economics-langlands/issues).
+These are research tasks with no pre-assigned contributors or claimed completed results.
+Closing an issue cannot confer scientific acceptance.
+
+See [the transfer specification](docs/theorem-transfer.md) and
+[the exchange workflow](docs/research-exchange.md) for the data contracts, evidence
+boundaries and contribution process.
+
 ## Repository and publication status
 
 The public source repository is connected at

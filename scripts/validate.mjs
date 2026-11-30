@@ -1,6 +1,8 @@
 import {readFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {validateDatabase} from '../src/core.mjs';
+import {validateTransferLibrary} from '../src/transfer-core.mjs';
+import {validateExchange} from '../src/exchange-core.mjs';
 const db=JSON.parse(await readFile(resolve(import.meta.dirname,'../data/knowledge.json'),'utf8'));
 const errors=validateDatabase(db);
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
@@ -29,3 +31,9 @@ for(const gap of catalogue.gaps){
   if(gap.relatedTheorems.some(id=>!seen.has(id)))throw new Error(`${gap.id}: unknown source theorem`);
 }
 console.log(`Validated ${catalogue.theorems.length} source-linked digests, ${tools.size} tools, and ${catalogue.gaps.length} research directions.`);
+
+const transferLibrary=JSON.parse(await readFile(resolve(import.meta.dirname,'../data/transfer-library.json'),'utf8'));
+const exchange=JSON.parse(await readFile(resolve(import.meta.dirname,'../data/research-exchange.json'),'utf8'));
+const discoveryErrors=[...validateTransferLibrary(transferLibrary),...validateExchange(exchange)];
+if(discoveryErrors.length){console.error(discoveryErrors.join('\n'));process.exit(1);}
+console.log(`Validated ${transferLibrary.templates.length} transfer contracts and ${exchange.tasks.length} versioned research tasks.`);
