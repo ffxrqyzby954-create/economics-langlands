@@ -124,7 +124,7 @@ export function normalizeExchangeIssue(raw,repo) {
 }
 
 export function taskIssueMarkdown(task,project) {
-  return `# ${task.id} · ${task.title}\n\n项目：${project.title} (${project.id} v${project.version})\n任务版本：${task.version}\n状态：开放研究任务；尚无已验收成果。\n\n## 经济问题\n\n${project.question}\n\n## 独立交付物\n\n${task.deliverable}\n\n## 工作范围\n\n${task.summary}\n\n## 验收条件\n\n${task.acceptanceCriteria.map(c=>`- [ ] ${c.id}: ${c.text}`).join('\n')}\n\n## 上游接口\n\n${task.dependencies.length?task.dependencies.map(id=>`- ${id}`).join('\n'):'无；本任务确定其他任务使用的模型接口。'}\n\n可先准备材料；正式验收须固定所依赖的模型、命题或代码版本。\n\n## 贡献与复核\n\n请引用本任务 ID，说明计划或提交成果、贡献角色、来源、复现路径及 AI 使用情况。认领不授予独占权，议题关闭不代表数学证明成立。\n\n贡献署名随实际交付物记录；模型、证明、形式化、代码、数据和实践反馈分别归属。\n\n原始方向：用户提出。任务拆解与验收接口：OpenAI assistant 辅助整理。科学成果尚待贡献者完成。\n`;
+  return `# ${task.id} · ${task.title}\n\n项目：${project.title} (${project.id} v${project.version})\n任务版本：${task.version}\n状态：${task.status==='in-review'?'已有交付物，等待独立审阅':'公开研究任务；请查看网站中的当前状态与验收范围'}。\n\n## 经济问题\n\n${project.question}\n\n## 独立交付物\n\n${task.deliverable}\n\n## 工作范围\n\n${task.summary}\n\n## 验收条件\n\n${task.acceptanceCriteria.map(c=>`- [ ] ${c.id}: ${c.text}`).join('\n')}\n\n## 上游接口\n\n${task.dependencies.length?task.dependencies.map(id=>`- ${id}`).join('\n'):'无；本任务确定其他任务使用的模型接口。'}\n\n可先准备材料；正式验收须固定所依赖的模型、命题或代码版本。\n\n## 贡献与复核\n\n请引用本任务 ID，说明计划或提交成果、贡献角色、来源、复现路径及 AI 使用情况。认领不授予独占权，议题关闭不代表数学证明成立。\n\n贡献署名随实际交付物记录；模型、证明、形式化、代码、数据和实践反馈分别归属。\n\n原始方向：用户提出。任务拆解与验收接口：OpenAI assistant 辅助整理。科学成果以实际交付物及审阅范围为准。\n\n## 现有交付物\n\n${task.contributions?.length?task.contributions.map(c=>`- ${c.name} · ${c.role}: ${c.artifactUrl}\n  ${c.disclosure}`).join('\n'):'尚无已登记交付物。'}\n`;
 }
 
 export function issueDraft(repo,{kind='project',title='',body=''}) {

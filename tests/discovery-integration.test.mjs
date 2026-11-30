@@ -105,6 +105,8 @@ test('turning a transfer into collaborative tasks preserves exact statements, ve
 test('a public issue reusing a task ID cannot change the pinned task, and closing the real discussion never means acceptance',async()=>{
   const registry=JSON.parse(await readFile(new URL('../data/research-exchange.json',import.meta.url),'utf8'));
   const task=registry.tasks[0];
+  // Isolate issue activity from later repository-backed artifact deliveries.
+  task.status='open';
   assert.ok(task.issue?.number>0,'seed task must point to its real public issue');
   const raw={number:task.issue.number+100000,title:`[EL:task] ${task.id} A duplicate title`,state:'closed',user:{login:'someone'},assignees:[{login:'someone'}]};
   const duplicate=normalizeExchangeIssue(raw,registry.repository);

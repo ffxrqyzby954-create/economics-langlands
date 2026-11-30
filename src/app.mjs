@@ -5,11 +5,12 @@ import {renderFormalHub} from './formal-hub.mjs';
 import {renderProblemRadar} from './problem-radar.mjs';
 import {renderTransferLab} from './transfer-lab.mjs';
 import {renderResearchExchange} from './research-exchange.mjs';
+import {renderReserveInformation} from './reserve-information.mjs';
 import {parseWorkspaceHash, workspaceHref} from './route-core.mjs';
 import {SPACES,ROUTES,spaceFor,renderDiscover,renderSpace,renderAbout} from './workspace-navigation.mjs';
 
 const iconPaths={atlas:'M4 5h5v5H4zM15 4h5v5h-5zM9 15h6v6H9zM9 7h6M6 10v8h3M17 9v9h-2',axioms:'M5 4h14v16H5zM9 4v16M12 8h4M12 12h4M12 16h3',transfer:'M4 7h6v10H4zM14 4h6v7h-6zM14 15h6v6h-6zM10 9h4M10 15h2v3h2',problems:'M8 8a4 4 0 0 1 8 0c0 3-4 3-4 6M12 18v1M4 4v16h16V4z',proof:'M8 3h8M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M7 15h10',economic:'M4 20h17M6 16V9M12 16V4M18 16v-5',empirical:'M4 4h16v16H4zM7 15l3-4 3 2 4-6',feedback:'M5 5h14v12H9l-4 4V5zM8 9h8M8 13h5',community:'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6M16 10a2.5 2.5 0 1 0 0-5M3 20v-3a5 5 0 0 1 10 0v3M16 13a4 4 0 0 1 5 4v3',search:'m16 16 5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',code:'m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18',close:'m6 6 12 12M6 18 18 6',menu:'M4 6h16M4 12h16M4 18h16',download:'M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5',file:'M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6',check:'m5 12 4 4L19 6'};
-const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[({discover:'atlas',knowledge:'file',radar:'search',questions:'problems',collaborate:'proof',about:'file',literature:'file',gaps:'problems',formalize:'proof',theorems:'axioms',brainstorm:'transfer',discovery:'transfer',exchange:'community'})[name]||name]||iconPaths.file}"/></svg>`;
+const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[({discover:'atlas',knowledge:'file',radar:'search',questions:'problems',collaborate:'proof',about:'file',literature:'file',gaps:'problems',formalize:'proof',theorems:'axioms',brainstorm:'transfer',discovery:'transfer',exchange:'community','reserve-info':'economic'})[name]||name]||iconPaths.file}"/></svg>`;
 const nav=ROUTES;
 const badge=(text,color='green')=>`<span class="badge badge-${color}">${e(text)}</span>`;
 const pretty=s=>String(s||'').replaceAll('-',' ').replaceAll('_',' ');
@@ -69,7 +70,7 @@ function switchRoute(id,{replace=false,params={}}={}){
 function renderMain(){
  const main=document.querySelector('#main-content');updateNavigation();
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
- const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange};
+ const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation};
  if(workspaceRenderers[route]||route==='formalize'){
   main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
   const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};

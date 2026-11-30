@@ -11,13 +11,15 @@ The exchange turns one economic question into independently scoped contributions
 - Propose an economic insight, select roles, generate editable work packages, save local versions and export the full proposal as JSON or Markdown.
 - Start a proposal from a problem-radar question or a saved transfer dossier. The dossier's source version, target conclusion, mappings, unresolved obligations and obligation IDs survive the handoff.
 
-The task templates are a planning aid. They do not infer or prove a general theorem from an uploaded paper. The initial reserve–information relationship is an open research agenda, not a newly established theorem.
+The task templates are a planning aid. They do not infer or prove a general theorem from an uploaded paper. The reserve–information relationship is a broader open research agenda; its first explicitly scoped finite model now has a complete analytical case and reproducible implementation.
 
 ## A concrete first project
 
 **RESERVE-INFO — 资本储备与信息获取的替代关系** asks when better information reduces the reserve needed to meet the same risk target, and when the two inputs may instead be complements.
 
-The existing project notes establish scoped facts about information comparisons and feasible decisions. A claim about the direction of reserve demand has an additional proof obligation. This distinction is explicit in the mathematical task's acceptance conditions.
+The [first complete case](reserve-information-case.md), available at `#reserve-info`, proves the direction and strictness of reserve demand for an explicit expected-loss model. It also supplies a posterior-cutoff optimality argument, a binary closed-form solution, and counterexamples when acquisition costs or conditional constraints change the feasible problem. These claims retain their stated assumptions; the general research agenda remains open.
+
+Tasks EL-TASK-001, EL-TASK-002 and EL-TASK-004 have versioned artifacts marked **交付物待审阅**. Their attribution discloses AI derivation, implementation and independent-agent checking. This delivery does not provide an external human review, a Lean compilation, new real-data evidence or a jurisdiction-specific institutional validation. Those three additional research roles remain open.
 
 | Task | Contribution | Independent deliverable | Public issue |
 | --- | --- | --- | --- |

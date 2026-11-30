@@ -10,14 +10,28 @@ test('published exchange has six distinct roles, canonical issues and concrete a
   assert.deepEqual(validateExchange(registry),[]);
   assert.equal(registry.tasks.length,6);
   assert.deepEqual(new Set(registry.tasks.map(t=>t.role)),new Set(ROLES.map(r=>r.id)));
-  for(const task of registry.tasks){assert.equal(task.acceptanceCriteria.length,4);assert.equal(task.status,'open');assert.deepEqual(task.contributions,[]);assert.equal(task.review,null);assert.equal(task.issue.url,`https://github.com/${registry.repository}/issues/${task.issue.number}`);}
+  for(const task of registry.tasks){
+    assert.equal(task.acceptanceCriteria.length,4);
+    assert.ok(['open','in-review'].includes(task.status));
+    assert.equal(task.review,null);
+    assert.equal(taskAcceptance(task,registry).accepted,false);
+    if(task.status==='in-review'){
+      assert.ok(task.contributions.length>0,'a delivery requires actual attributed artifacts');
+      for(const contribution of task.contributions){
+        assert.ok(safeEvidenceURL(contribution.artifactUrl));
+        assert.match(contribution.disclosure,/AI/);
+        assert.deepEqual(new Set(contribution.addressedCriteria),new Set(task.acceptanceCriteria.map(c=>c.id)));
+      }
+    }else assert.deepEqual(task.contributions,[]);
+    assert.equal(task.issue.url,`https://github.com/${registry.repository}/issues/${task.issue.number}`);
+  }
 });
 test('unknown and cyclic dependencies fail validation',()=>{
   const broken=clone();broken.tasks[0].dependencies=['missing'];assert.match(validateExchange(broken).join(' '),/Unknown dependency/);
   broken.tasks[0].dependencies=[broken.tasks[1].id];assert.match(validateExchange(broken).join(' '),/Cyclic dependency/);
 });
 test('a closed GitHub task is never a verified or accepted mathematical result',()=>{
-  const task=registry.tasks[0];const issue={number:task.issue.number,kind:'task',taskId:task.id,state:'closed',assignees:[]};
+  const task={...registry.tasks[0],status:'open'};const issue={number:task.issue.number,kind:'task',taskId:task.id,state:'closed',assignees:[]};
   const state=taskState(task,registry,issue);assert.equal(state.id,'discussion-closed');assert.equal(state.acceptance.accepted,false);
   issue.assignees=['a-contributor'];issue.state='open';assert.equal(taskState(task,registry,issue).id,'claimed');assert.equal(taskAcceptance(task,registry).accepted,false);
 });
@@ -30,7 +44,8 @@ test('a versioned review envelope is scoped and invalidated by version or eviden
   task.status='accepted';task.contributions=[{name:'A contributor',role:'economic model',artifactUrl:`https://github.com/${data.repository}/commit/${sha}`,disclosure:'Authored the model, reviewed AI-assisted editing.'}];
   task.review={recordOrigin:'repository-maintainer-review',reviewedBy:data.maintainers[0],reviewUrl:`https://github.com/${data.repository}/pull/12#pullrequestreview-34`,decision:'accepted',taskVersion:task.version,reviewedAt:'2026-12-01T01:00:00Z',artifactCommit:sha,artifactUrl:`https://github.com/${data.repository}/commit/${sha}`,addressedCriteria:task.acceptanceCriteria.map(c=>c.id),dependencyVersions:{}};
   assert.equal(taskAcceptance(task,data).accepted,true);
-  task.version='1.1.0';assert.equal(taskAcceptance(task,data).accepted,false);task.version='1.0.0';
+  const acceptedVersion=task.version;
+  task.version=acceptedVersion.replace(/\d+$/,value=>String(Number(value)+1));assert.equal(taskAcceptance(task,data).accepted,false);task.version=acceptedVersion;
   task.review.reviewedBy='outside-person';assert.equal(taskAcceptance(task,data).accepted,false);task.review.reviewedBy=data.maintainers[0];
   task.review.artifactUrl='javascript:alert(1)';assert.equal(taskAcceptance(task,data).accepted,false);
 });

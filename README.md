@@ -12,6 +12,41 @@ the completion of a general Economics Langlands correspondence, and no claim of
 an original Blackwell theorem is made. The research records distinguish established
 results, derived observations, implementation work, and open obligations.
 
+## A complete reproducible case · v0.5.0
+
+**[Capital reserves and information acquisition](https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info)**
+now connects an explicit finite economic model to full analytical proofs, exact
+numerical solutions and two boundaries where an unqualified substitution claim fails.
+
+- The bank commits capital before observing a signal and allocates a limited expected
+  intervention budget after the signal. Its risk target is expected uncovered loss.
+- A finite Blackwell comparison preserves the complete state–action law. A posterior
+  cutoff dual identifies exactly when finer information strictly improves intervention
+  targeting; the capital conclusion also checks whether the risk constraint is binding.
+- A binary symmetric experiment has a closed-form optimum. With
+  `p=0.2, H=100, b=0.2, epsilon=5`, required capital falls from `68.75` at accuracy
+  `q=0.5` to `50` at `q=0.8` under the same resource budget.
+- Acquisition costs that consume intervention resources, and constraints imposed
+  separately after each public signal, supply explicit counterexamples outside that scope.
+- The interactive page exports parameters and results with model/code versions and
+  source hashes. The deterministic report checks the optimizer against independent
+  polytope-vertex enumeration and records primal/dual and feasibility diagnostics.
+
+Read the **[complete model and proof](docs/reserve-information-case.md)** and
+the **[reproduction report](data/reserve-information-results.json)**. Reproduce with:
+
+```sh
+npm run reproduce:reserve-info
+npm run reproduce:reserve-info -- --check
+```
+
+The model, proof and software tasks have published, AI-produced artifacts awaiting
+external review. Lean verification, empirical identification and institutional validation
+remain separate open contributions. The case develops a scoped application of classical
+information comparison, with no claim of a new general Blackwell theorem or a calibrated
+regulatory capital model. The existing macroeconomic exercise is not empirical validation
+of this new case.
+
 ## Discovery and collaboration · v0.4.0
 
 Two connected workspaces extend the existing literature comparison and problem radar:
@@ -37,8 +72,8 @@ The first exchange project, **capital reserves and information acquisition**, co
 six open tasks: economic modeling, comparative statics, Lean formalization, software,
 empirical evaluation and institutional feedback. Each has its own version, deliverable,
 acceptance criteria and [public discussion](https://github.com/ffxrqyzby954-create/economics-langlands/issues).
-These are research tasks with no pre-assigned contributors or claimed completed results.
-Closing an issue cannot confer scientific acceptance.
+Version 0.5.0 registers the finite-case model, proof and software deliveries for independent
+review. Other contributions remain open. Closing an issue cannot confer scientific acceptance.
 
 See [the transfer specification](docs/theorem-transfer.md) and
 [the exchange workflow](docs/research-exchange.md) for the data contracts, evidence

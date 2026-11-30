@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "1.0.0",
-  "updatedAt": "2026-11-30T18:36:25.248003+00:00",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-01T04:04:15+09:00",
   "repository": "ffxrqyzby954-create/economics-langlands",
   "interpretation": "Versioned research tasks. Public GitHub discussions are collaboration records; closing an issue does not verify its scientific claims.",
   "maintainers": [
@@ -10,19 +10,19 @@
   "projects": [
     {
       "id": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": "资本储备与信息获取的替代关系",
-      "subtitle": "从一个经济洞见，走向六种可独立贡献的工作。",
+      "subtitle": "首个有限模型已经给出证明与可复算实验，继续开放独立审阅和扩展。",
       "domains": [
         "金融经济学",
         "信息经济学",
         "契约理论"
       ],
       "question": "在明确的损失、信息成本与资源约束下，何时更精细的信息可以降低达到同一风险目标所需的储备？何时信息与储备反而互补？",
-      "insight": "信息改变行动所针对的状态，储备改变行动的可行域。共同的状态—行动分布提供比较的起点，但替代关系还需要单独的比较静态条件。",
-      "scope": "从有限状态、有限信号与可随机化决策的基准模型开始。明确说明风险指标、成本、预算和决策时序；战略信息获取与激励约束属于额外证明义务。",
+      "insight": "信息改变有限干预资源落在高风险状态上的概率，储备吸收干预后的残余损失。共同状态—行动分布保留约束；后验风险阈值进一步刻画何时严格节省资本。",
+      "scope": "已交付有限状态、信号后随机化干预、事前期望干预预算和期望未覆盖损失约束的基准案例。一般战略信息获取、真实监管资本、经验识别与制度适用性仍需独立研究。",
       "status": "open-research-programme",
-      "claimStatus": "conjectural",
+      "claimStatus": "scoped-case-available",
       "sourceRecords": [
         "EL-THM-001",
         "EL-THM-002",
@@ -39,11 +39,16 @@
           "title": "既有储备配置模型与真实数据诊断",
           "url": "empirical/methodology.md",
           "kind": "reproducible-diagnostic"
+        },
+        {
+          "title": "本项目的有限模型、完整证明与反例边界",
+          "url": "docs/reserve-information-case.md",
+          "kind": "case-manuscript"
         }
       ],
       "attribution": {
         "origin": "用户提出的研究方向",
-        "scaffold": "OpenAI assistant 整理任务边界与验收接口；研究结论尚待贡献者证明和复核",
+        "scaffold": "OpenAI assistant 按项目发起者授权完成任务框架与有限基准案例；数学来源保留原作者，独立人工审阅待完成",
         "contributors": []
       },
       "history": [
@@ -52,19 +57,34 @@
           "kind": "research-scaffold",
           "summary": "把同一经济问题分解为模型、数学、形式化、算法、实证与制度反馈六个任务。",
           "at": "2026-11-30T18:36:25.248003+00:00"
+        },
+        {
+          "version": "1.1.0",
+          "kind": "case-published",
+          "summary": "发布有限模型的解析证明、严格性条件、两类反例与确定性复现实验；一般研究议程继续开放。",
+          "at": "2026-12-01T04:04:15+09:00"
         }
-      ]
+      ],
+      "caseStudy": {
+        "id": "RESERVE-INFO-CASE-001",
+        "version": "1.0.0",
+        "route": "reserve-info",
+        "title": "资本储备与信息获取：一个可证明、可复算的完整案例",
+        "status": "published-awaiting-external-review",
+        "manuscript": "docs/reserve-information-case.md",
+        "results": "data/reserve-information-results.json"
+      }
     }
   ],
   "tasks": [
     {
       "id": "EL-TASK-001",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "role": "economic-model",
       "title": "写清信息与储备的经济模型",
       "summary": "定义同一风险目标下的信息选择、储备决策与可行域，让替代和互补成为可判定的经济命题。",
-      "status": "open",
+      "status": "in-review",
       "dependencies": [],
       "deliverable": "一份有完整符号、量词、时序、约束和反例边界的模型说明。",
       "acceptanceCriteria": [
@@ -91,7 +111,21 @@
         "金融经济学",
         "模型写作"
       ],
-      "contributions": [],
+      "contributions": [
+        {
+          "name": "OpenAI assistant",
+          "role": "有限模型与经济边界",
+          "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
+          "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
+          "addressedCriteria": [
+            "MODEL-1",
+            "MODEL-2",
+            "MODEL-3",
+            "MODEL-4"
+          ],
+          "disclosure": "已给出状态、时序、期望资源预算、风险目标、最优储备及两个失效边界。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+        }
+      ],
       "review": null,
       "issue": {
         "number": 1,
@@ -110,17 +144,23 @@
           "at": "2026-11-30T18:37:17Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #1；尚未认领或验收。"
+        },
+        {
+          "version": "1.1.0",
+          "kind": "artifact-submitted",
+          "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的有限模型与经济边界，交付物已发布并等待独立审阅；保留原验收标准。",
+          "at": "2026-12-01T04:04:15+09:00"
         }
       ]
     },
     {
       "id": "EL-TASK-002",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "role": "mathematics",
       "title": "证明替代关系的比较静态条件",
       "summary": "刻画信息精度提高何时降低所需储备；同时辨明严格性、边界和互补情形。",
-      "status": "open",
+      "status": "in-review",
       "dependencies": [
         "EL-TASK-001"
       ],
@@ -149,7 +189,21 @@
         "凸分析",
         "概率与序结构"
       ],
-      "contributions": [],
+      "contributions": [
+        {
+          "name": "OpenAI assistant",
+          "role": "解析证明与反例",
+          "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
+          "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
+          "addressedCriteria": [
+            "MATH-1",
+            "MATH-2",
+            "MATH-3",
+            "MATH-4"
+          ],
+          "disclosure": "已给出有限实验迁移、后验阈值对偶、严格改进条件、二元闭式解与反例证明。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+        }
+      ],
       "review": null,
       "issue": {
         "number": 2,
@@ -168,6 +222,12 @@
           "at": "2026-11-30T18:37:21Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #2；尚未认领或验收。"
+        },
+        {
+          "version": "1.1.0",
+          "kind": "artifact-submitted",
+          "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的解析证明与反例，交付物已发布并等待独立审阅；保留原验收标准。",
+          "at": "2026-12-01T04:04:15+09:00"
         }
       ]
     },
@@ -233,11 +293,11 @@
     {
       "id": "EL-TASK-004",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "role": "software",
       "title": "实现可复算的储备—信息实验",
       "summary": "把模型做成能比较政策、显示约束残差并复现边界情形的小工具。",
-      "status": "open",
+      "status": "in-review",
       "dependencies": [
         "EL-TASK-001"
       ],
@@ -266,7 +326,21 @@
         "优化算法",
         "交互设计"
       ],
-      "contributions": [],
+      "contributions": [
+        {
+          "name": "OpenAI assistant",
+          "role": "计算实现与交互实验",
+          "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
+          "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
+          "addressedCriteria": [
+            "CODE-1",
+            "CODE-2",
+            "CODE-3",
+            "CODE-4"
+          ],
+          "disclosure": "已给出确定性有限实验优化器、闭式解交叉核验、约束残差、版本化导出和交互界面。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+        }
+      ],
       "review": null,
       "issue": {
         "number": 4,
@@ -285,6 +359,12 @@
           "at": "2026-11-30T18:37:30Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #4；尚未认领或验收。"
+        },
+        {
+          "version": "1.1.0",
+          "kind": "artifact-submitted",
+          "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的计算实现与交互实验，交付物已发布并等待独立审阅；保留原验收标准。",
+          "at": "2026-12-01T04:04:15+09:00"
         }
       ]
     },

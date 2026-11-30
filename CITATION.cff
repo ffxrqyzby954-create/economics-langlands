@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Cite this software release for the research infrastructure; cite the original authors separately for their mathematical results, economic insights, and data. See the contribution records for AI assistance and role-specific credit."
 type: software
 title: "Economics Langlands: An Open Architecture for Economic Knowledge"
-version: 0.4.0
+version: 0.5.0
 date-released: 2026-12-01
 authors:
   - family-names: Liu

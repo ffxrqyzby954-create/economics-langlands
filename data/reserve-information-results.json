@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelVersion": "1.0.0",
+  "codeVersion": "1.0.0",
+  "sourceSHA256": "27de0b5e62980f91cdfd294aaf3dc206b17c4428567587f55747aacb512dec20",
+  "reproductionSHA256": "2035babc824ed538069157852a170a66ad4dba234299e7ff94ea4e359cd335de",
+  "command": "npm run reproduce:reserve-info",
+  "verificationCommand": "node scripts/reproduce-reserve-information.mjs --check",
+  "status": "numerical-reproduction-passed",
+  "deterministic": true,
+  "interpretation": "Enumerated finite instances and floating-point primal–dual diagnostics. This report does not prove the general theorem, certify novelty, or provide empirical evidence.",
+  "verification": {
+    "tolerance": 1e-10,
+    "binaryGrid": {
+      "priors": [
+        0,
+        0.01,
+        0.1,
+        0.2,
+        0.5,
+        0.8,
+        0.99,
+        1
+      ],
+      "quotas": [
+        0,
+        0.02,
+        0.1,
+        0.2,
+        0.4,
+        0.6,
+        0.9,
+        1
+      ],
+      "accuracies": [
+        0.5,
+        0.525,
+        0.55,
+        0.575,
+        0.6,
+        0.625,
+        0.65,
+        0.675,
+        0.7,
+        0.725,
+        0.75,
+        0.775,
+        0.8,
+        0.825,
+        0.85,
+        0.875,
+        0.9,
+        0.925,
+        0.95,
+        0.975,
+        1
+      ],
+      "instances": 1344,
+      "adjacentComparisons": 1280
+    },
+    "arbitraryFiniteExperiments": {
+      "instances": 96,
+      "signalCounts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "seed": 20261201,
+      "method": "Independent box/budget-intersection vertex enumeration"
+    },
+    "verticesEvaluated": 7232,
+    "maxClosedFormGap": 1.1102230246251565e-16,
+    "maxVertexGap": 2.220446049250313e-16,
+    "maxDualGap": 1.1102230246251565e-16,
+    "maxBudgetViolation": 2.220446049250313e-16,
+    "maxRiskViolation": 6.217248937900877e-15,
+    "maxResidualIncrease": 1.1102230246251565e-16,
+    "maxCapitalIncrease": 2.842170943040401e-14
+  },
+  "baseline": [
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 0.5,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.5,
+        0.5
+      ],
+      "lossJointMass": [
+        0.1,
+        0.1
+      ],
+      "posterior": [
+        0.2,
+        0.2
+      ],
+      "policy": [
+        0.4,
+        0
+      ],
+      "ranking": [
+        0,
+        1
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.04000000000000001,
+      "residualRisk": 0.16,
+      "capital": 68.75,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 16,
+      "shadowPrice": 0.2,
+      "dualBound": 0.04000000000000001,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 2.7755575615628914e-17,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.5,
+      "closedFormResidualRisk": 0.16000000000000003
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 0.8,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.6800000000000002,
+        0.32
+      ],
+      "lossJointMass": [
+        0.039999999999999994,
+        0.16000000000000003
+      ],
+      "posterior": [
+        0.058823529411764684,
+        0.5000000000000001
+      ],
+      "policy": [
+        0,
+        0.625
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.10000000000000002,
+      "residualRisk": 0.1,
+      "capital": 50,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 10,
+      "shadowPrice": 0.5000000000000001,
+      "dualBound": 0.10000000000000003,
+      "primalDualGap": 1.3877787807814457e-17,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 1.3877787807814457e-17,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.8,
+      "closedFormResidualRisk": 0.1
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 0.9,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.9,
+          0.09999999999999998
+        ],
+        [
+          0.09999999999999998,
+          0.9
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.7400000000000001,
+        0.26
+      ],
+      "lossJointMass": [
+        0.019999999999999997,
+        0.18000000000000002
+      ],
+      "posterior": [
+        0.027027027027027018,
+        0.6923076923076924
+      ],
+      "policy": [
+        0,
+        0.7692307692307693
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.1384615384615385,
+      "residualRisk": 0.061538461538461535,
+      "capital": 18.75,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 6.153846153846153,
+      "shadowPrice": 0.6923076923076924,
+      "dualBound": 0.1384615384615385,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.9,
+      "closedFormResidualRisk": 0.061538461538461535
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 0.95,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.95,
+          0.050000000000000044
+        ],
+        [
+          0.050000000000000044,
+          0.95
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.77,
+        0.23000000000000004
+      ],
+      "lossJointMass": [
+        0.010000000000000009,
+        0.19
+      ],
+      "posterior": [
+        0.012987012987012998,
+        0.826086956521739
+      ],
+      "policy": [
+        0,
+        0.8695652173913042
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.16521739130434782,
+      "residualRisk": 0.03478260869565221,
+      "capital": 0,
+      "expectedUncoveredLoss": 3.478260869565221,
+      "lossBeforeCapital": 3.478260869565221,
+      "shadowPrice": 0.826086956521739,
+      "dualBound": 0.16521739130434782,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 1.5217391304347792,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.95,
+      "closedFormResidualRisk": 0.03478260869565221
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 1,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.8,
+        0.2
+      ],
+      "lossJointMass": [
+        0,
+        0.2
+      ],
+      "posterior": [
+        0,
+        1
+      ],
+      "policy": [
+        0,
+        1
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.2,
+      "residualRisk": 0,
+      "capital": 0,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 0,
+      "shadowPrice": 0,
+      "dualBound": 0.2,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 5,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 0
+    }
+  ],
+  "costBoundary": {
+    "coefficient": 0.18,
+    "unrevealing": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 0.5,
+        "c": 0.18
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.5,
+        0.5
+      ],
+      "lossJointMass": [
+        0.1,
+        0.1
+      ],
+      "posterior": [
+        0.2,
+        0.2
+      ],
+      "policy": [
+        0.4,
+        0
+      ],
+      "ranking": [
+        0,
+        1
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.04000000000000001,
+      "residualRisk": 0.16,
+      "capital": 68.75,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 16,
+      "shadowPrice": 0.2,
+      "dualBound": 0.04000000000000001,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 2.7755575615628914e-17,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": false,
+        "exAnteRiskConstraint": true,
+        "interpretation": "Changing q changes the post-purchase mitigation quota. The fixed-feasible-set Blackwell conclusion does not order these purchased-information scenarios."
+      },
+      "q": 0.5,
+      "closedFormResidualRisk": 0.16000000000000003
+    },
+    "perfect": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5,
+        "q": 1,
+        "c": 0.18
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 0.020000000000000018,
+      "acquisitionCost": 0.18,
+      "signalMass": [
+        0.8,
+        0.2
+      ],
+      "lossJointMass": [
+        0,
+        0.2
+      ],
+      "posterior": [
+        0,
+        1
+      ],
+      "policy": [
+        0,
+        0.10000000000000009
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.020000000000000018,
+      "preventedRisk": 0.020000000000000018,
+      "residualRisk": 0.18,
+      "capital": 72.22222222222223,
+      "expectedUncoveredLoss": 4.999999999999999,
+      "lossBeforeCapital": 18,
+      "shadowPrice": 1,
+      "dualBound": 0.020000000000000018,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 8.881784197001252e-16,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": false,
+        "exAnteRiskConstraint": true,
+        "interpretation": "Changing q changes the post-purchase mitigation quota. The fixed-feasible-set Blackwell conclusion does not order these purchased-information scenarios."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 0.18
+    },
+    "capitalIncrease": 3.4722222222222285
+  },
+  "conditionalBoundary": {
+    "modelVersion": "1.0.0",
+    "codeVersion": "1.0.0",
+    "parameters": {
+      "p": 0.2,
+      "H": 100,
+      "b": 0,
+      "epsilon": 5
+    },
+    "coarseCapital": 75,
+    "publicFineCapital": 95,
+    "difference": 20,
+    "coarseExpectedUncoveredLoss": 5,
+    "fineHighStateConditionalLoss": 5,
+    "zeroProbabilityStatesExcluded": true,
+    "interpretation": "The regulator observes the fine public signal. Per-signal risk bounds change the feasible constraint family; this is outside the common ex ante constraint theorem."
+  },
+  "garblingWitness": {
+    "fine": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.6800000000000002,
+        0.32
+      ],
+      "lossJointMass": [
+        0.039999999999999994,
+        0.16000000000000003
+      ],
+      "posterior": [
+        0.058823529411764684,
+        0.5000000000000001
+      ],
+      "policy": [
+        0,
+        0.625
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.10000000000000002,
+      "residualRisk": 0.1,
+      "capital": 50,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 10,
+      "shadowPrice": 0.5000000000000001,
+      "dualBound": 0.10000000000000003,
+      "primalDualGap": 1.3877787807814457e-17,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 1.3877787807814457e-17,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof."
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      }
+    },
+    "coarse": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 5
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.5,
+        0.5
+      ],
+      "lossJointMass": [
+        0.1,
+        0.1
+      ],
+      "posterior": [
+        0.2,
+        0.2
+      ],
+      "policy": [
+        0.4,
+        0
+      ],
+      "ranking": [
+        0,
+        1
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.04000000000000001,
+      "residualRisk": 0.16,
+      "capital": 68.75,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 16,
+      "shadowPrice": 0.2,
+      "dualBound": 0.04000000000000001,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof."
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      }
+    },
+    "garbling": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        0.5,
+        0.5
+      ]
+    ],
+    "liftedPolicy": [
+      0.2,
+      0.2
+    ],
+    "liftedBudget": 0.20000000000000004,
+    "liftedResidualRisk": 0.16000000000000003,
+    "kernelResidual": 0,
+    "liftedBudgetGap": 2.7755575615628914e-17,
+    "liftedRiskGap": 2.7755575615628914e-17,
+    "residualImprovement": 0.06,
+    "capitalImprovement": 18.75,
+    "coarseShadowPrice": 0.2,
+    "jensenGapAtSelectedCoarsePrice": 0.09600000000000003,
+    "interpretation": "A positive Jensen gap at one selected coarse-optimal cutoff alone does not establish strict improvement; the theorem quantifies over every coarse-optimal cutoff."
+  },
+  "strictnessBoundary": {
+    "fine": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.5,
+        "H": 100,
+        "b": 0.5,
+        "epsilon": 5
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.45,
+          0.35,
+          0.2
+        ],
+        [
+          0.05,
+          0.15,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.5,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.25,
+        0.25,
+        0.5
+      ],
+      "lossJointMass": [
+        0.025,
+        0.075,
+        0.4
+      ],
+      "posterior": [
+        0.1,
+        0.3,
+        0.8
+      ],
+      "policy": [
+        0,
+        0,
+        1
+      ],
+      "ranking": [
+        2,
+        1,
+        0
+      ],
+      "budgetUsed": 0.5,
+      "preventedRisk": 0.4,
+      "residualRisk": 0.1,
+      "capital": 50,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 10,
+      "shadowPrice": 0.3,
+      "dualBound": 0.4,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof."
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      }
+    },
+    "coarse": {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.5,
+        "H": 100,
+        "b": 0.5,
+        "epsilon": 5
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.2,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.5,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.5,
+        0.5
+      ],
+      "lossJointMass": [
+        0.1,
+        0.4
+      ],
+      "posterior": [
+        0.2,
+        0.8
+      ],
+      "policy": [
+        0,
+        1
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.5,
+      "preventedRisk": 0.4,
+      "residualRisk": 0.1,
+      "capital": 50,
+      "expectedUncoveredLoss": 5,
+      "lossBeforeCapital": 10,
+      "shadowPrice": 0.2,
+      "dualBound": 0.4,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof."
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      }
+    },
+    "garbling": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "liftedPolicy": [
+      0,
+      0,
+      1
+    ],
+    "liftedBudget": 0.5,
+    "liftedResidualRisk": 0.1,
+    "kernelResidual": 0,
+    "liftedBudgetGap": 0,
+    "liftedRiskGap": 0,
+    "residualImprovement": 0,
+    "capitalImprovement": 0,
+    "coarseShadowPrice": 0.2,
+    "jensenGapAtSelectedCoarsePrice": 0.025000000000000022,
+    "interpretation": "A positive Jensen gap at one selected coarse-optimal cutoff alone does not establish strict improvement; the theorem quantifies over every coarse-optimal cutoff.",
+    "alternativeCoarseOptimalCutoff": {
+      "lambda": 0.8,
+      "coarseDualBound": 0.4,
+      "fineDualBound": 0.4,
+      "jensenGap": 0
+    }
+  },
+  "edgeCases": [
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0,
+        "H": 100,
+        "b": 0,
+        "epsilon": 0,
+        "q": 1,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 0,
+      "acquisitionCost": 0,
+      "signalMass": [
+        1,
+        0
+      ],
+      "lossJointMass": [
+        0,
+        0
+      ],
+      "posterior": [
+        0,
+        null
+      ],
+      "policy": [
+        0,
+        0
+      ],
+      "ranking": [
+        0
+      ],
+      "budgetUsed": 0,
+      "preventedRisk": 0,
+      "residualRisk": 0,
+      "capital": 0,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 0,
+      "shadowPrice": 0,
+      "dualBound": 0,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 0
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 1,
+        "H": 100,
+        "b": 0,
+        "epsilon": 0,
+        "q": 1,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 0,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0,
+        1
+      ],
+      "lossJointMass": [
+        0,
+        1
+      ],
+      "posterior": [
+        null,
+        1
+      ],
+      "policy": [
+        0,
+        0
+      ],
+      "ranking": [
+        1
+      ],
+      "budgetUsed": 0,
+      "preventedRisk": 0,
+      "residualRisk": 1,
+      "capital": 100,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 100,
+      "shadowPrice": 1,
+      "dualBound": 0,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 1
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 1,
+        "H": 100,
+        "b": 1,
+        "epsilon": 0,
+        "q": 1,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 1,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0,
+        1
+      ],
+      "lossJointMass": [
+        0,
+        1
+      ],
+      "posterior": [
+        null,
+        1
+      ],
+      "policy": [
+        0,
+        1
+      ],
+      "ranking": [
+        1
+      ],
+      "budgetUsed": 1,
+      "preventedRisk": 1,
+      "residualRisk": 0,
+      "capital": 0,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 0,
+      "shadowPrice": 0,
+      "dualBound": 1,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 0
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 1e-14,
+        "H": 100,
+        "b": 0,
+        "epsilon": 0,
+        "q": 1,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "effectiveBudget": 0,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.99999999999999,
+        1e-14
+      ],
+      "lossJointMass": [
+        0,
+        1e-14
+      ],
+      "posterior": [
+        0,
+        1
+      ],
+      "policy": [
+        0,
+        0
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0,
+      "preventedRisk": 0,
+      "residualRisk": 1e-14,
+      "capital": 100,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 1e-12,
+      "shadowPrice": 1,
+      "dualBound": 0,
+      "primalDualGap": 0,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 0,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 1,
+      "closedFormResidualRisk": 1e-14
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 0,
+        "b": 0.2,
+        "epsilon": 0,
+        "q": 0.8,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.6800000000000002,
+        0.32
+      ],
+      "lossJointMass": [
+        0.039999999999999994,
+        0.16000000000000003
+      ],
+      "posterior": [
+        0.058823529411764684,
+        0.5000000000000001
+      ],
+      "policy": [
+        0,
+        0.625
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.10000000000000002,
+      "residualRisk": 0.1,
+      "capital": 0,
+      "expectedUncoveredLoss": 0,
+      "lossBeforeCapital": 0,
+      "shadowPrice": 0.5000000000000001,
+      "dualBound": 0.10000000000000003,
+      "primalDualGap": 1.3877787807814457e-17,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 0,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 1.3877787807814457e-17,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.8,
+      "closedFormResidualRisk": 0.1
+    },
+    {
+      "modelVersion": "1.0.0",
+      "codeVersion": "1.0.0",
+      "parameters": {
+        "p": 0.2,
+        "H": 100,
+        "b": 0.2,
+        "epsilon": 100,
+        "q": 0.8,
+        "c": 0
+      },
+      "feasible": true,
+      "experiment": [
+        [
+          0.8,
+          0.19999999999999996
+        ],
+        [
+          0.19999999999999996,
+          0.8
+        ]
+      ],
+      "effectiveBudget": 0.2,
+      "acquisitionCost": 0,
+      "signalMass": [
+        0.6800000000000002,
+        0.32
+      ],
+      "lossJointMass": [
+        0.039999999999999994,
+        0.16000000000000003
+      ],
+      "posterior": [
+        0.058823529411764684,
+        0.5000000000000001
+      ],
+      "policy": [
+        0,
+        0.625
+      ],
+      "ranking": [
+        1,
+        0
+      ],
+      "budgetUsed": 0.2,
+      "preventedRisk": 0.10000000000000002,
+      "residualRisk": 0.1,
+      "capital": 0,
+      "expectedUncoveredLoss": 10,
+      "lossBeforeCapital": 10,
+      "shadowPrice": 0.5000000000000001,
+      "dualBound": 0.10000000000000003,
+      "primalDualGap": 1.3877787807814457e-17,
+      "diagnostics": {
+        "tolerance": 1e-12,
+        "stochasticNormalizationAdjustment": 0,
+        "residualRiskRoundingAdjustment": 0,
+        "budgetViolation": 0,
+        "budgetSlack": 0,
+        "riskViolation": 0,
+        "riskSlack": 90,
+        "capitalBoundsViolation": 0,
+        "primalDualGap": 1.3877787807814457e-17,
+        "claim": "Floating-point diagnostics for this finite instance; not a formal proof.",
+        "closedFormGap": 0,
+        "endowmentViolation": 0
+      },
+      "theoremScope": {
+        "fixedMitigationBudget": true,
+        "exAnteRiskConstraint": true,
+        "interpretation": "A common state, prior, action menu, mitigation quota, and ex ante loss constraint are required for the Blackwell comparison."
+      },
+      "q": 0.8,
+      "closedFormResidualRisk": 0.1
+    }
+  ]
+}

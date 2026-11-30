@@ -1,12 +1,13 @@
 {
   "name": "economics-langlands",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
-  "description": "Open economics discovery workspace: theorem-transfer obligations, source-linked questions and collaborative research tasks",
+  "description": "Open economics research with theorem-transfer obligations, reproducible proved cases and collaborative research tasks",
   "scripts": {
     "prepare:radar": "node scripts/prepare-radar.mjs",
-    "validate": "node scripts/validate.mjs",
+    "validate": "node scripts/validate.mjs && node scripts/reproduce-reserve-information.mjs --check",
+    "reproduce:reserve-info": "node scripts/reproduce-reserve-information.mjs",
     "pretest": "npm run prepare:radar",
     "test": "node --test tests/*.test.mjs",
     "prebuild": "npm run prepare:radar",
