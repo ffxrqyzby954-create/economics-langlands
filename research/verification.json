@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "release": "0.1.0",
+  "recordedAt": "2026-11-30T12:09:30Z",
+  "environment": {
+    "node": "v24.22.3",
+    "python": "3.12.14"
+  },
+  "automatedChecks": [
+    {
+      "command": "npm run validate",
+      "exitCode": 0,
+      "records": 29,
+      "scope": "Stable identifiers, exact dependency versions, citation references, typed dependency graph and formal-status claims"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 35,
+      "passed": 35,
+      "failed": 0,
+      "scope": "Model computations, state-action-law transfer, independently enumerated optimizer values, distribution guards, data chronology, and actual Git revision gate"
+    },
+    {
+      "command": "python3 -m unittest discover -s empirical -p 'test_*.py' -v",
+      "exitCode": 0,
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "scope": "Frozen real-data provenance, chronology, optimization, transfer and guard diagnostics"
+    }
+  ],
+  "browserChecks": {
+    "environment": "Managed browser at local HTTP preview",
+    "observedPassed": [
+      "Atlas and research-object navigation",
+      "Budget slider changed allocation and numerical results",
+      "Finite matrix transfer witness with joint-law residual 5.55e-17",
+      "154 KaTeX expressions rendered with no math-error elements",
+      "Formal uncompiled status visible",
+      "Dependency impact traced from an empirical transport assumption",
+      "Explicitly labelled local QA feedback created and removed"
+    ],
+    "notPerformed": [
+      "Mobile viewport visual audit",
+      "External user study",
+      "Cross-browser compatibility survey"
+    ]
+  },
+  "formal": {
+    "compiled": false,
+    "observedAxioms": null,
+    "reason": "Lean, Lake and Elan are absent; both formal checker commands returned the documented unavailable-toolchain exit code 2."
+  },
+  "scopeLimits": [
+    "Tests do not certify mathematical originality or replace independent proof review.",
+    "The PR gate enforces recorded review obligations, not the identity or quality of a declared reviewer.",
+    "No remote GitHub Actions run, branch protection, GitHub Pages deployment or external user feedback is claimed here."
+  ],
+  "dataSha256": "d93c0d3a7a77ef83c3af14e46032bb1d02ae3a512b22ab94159a8ca226fcf708"
+}

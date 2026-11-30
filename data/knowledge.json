@@ -1,0 +1,1649 @@
+{
+  "schemaVersion": "1.0.0",
+  "project": {
+    "title": "Economics Langlands",
+    "subtitle": "An Open Architecture for Economic Knowledge",
+    "release": "0.1.0",
+    "date": "2026-11-30",
+    "language": "en",
+    "repository": "ffxrqyzby954-create/economics-langlands",
+    "pagesUrl": null,
+    "aiDisclosure": "Zhouding Liu supplied the research objective and constraints. An OpenAI assistant drafted code, exposition, literature synthesis and computational checks. No independent human peer review or external user study is claimed.",
+    "publicationScope": "This prototype contains new implementation and a self-contained classical demonstration. The private Langlands research manuscript is not redistributed."
+  },
+  "sources": [
+    {
+      "id": "blackwell1951",
+      "title": "Comparison of Experiments",
+      "authors": "David Blackwell",
+      "year": 1951,
+      "url": "https://digicoll.lib.berkeley.edu/record/112749",
+      "kind": "original-paper",
+      "note": "Primary Berkeley symposium record. Constructive garbling direction used; the reverse characterization is not reproved here."
+    },
+    {
+      "id": "macrodata",
+      "title": "United States Macroeconomic data",
+      "authors": "statsmodels contributors",
+      "year": 2024,
+      "url": "https://www.statsmodels.org/v0.14.4/datasets/generated/macrodata.html",
+      "kind": "official-dataset-documentation",
+      "note": "Public-domain macroeconomic snapshot; revised data, not release-time vintages."
+    },
+    {
+      "id": "macrodata-source",
+      "title": "macrodata.csv at statsmodels v0.14.4",
+      "authors": "statsmodels contributors",
+      "year": 2024,
+      "url": "https://raw.githubusercontent.com/statsmodels/statsmodels/v0.14.4/statsmodels/datasets/macrodata/macrodata.csv",
+      "kind": "version-pinned-data",
+      "note": "The exact archived bytes are hashed in empirical/provenance.json."
+    },
+    {
+      "id": "github-pages",
+      "title": "Using custom workflows with GitHub Pages",
+      "authors": "GitHub",
+      "year": 2026,
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
+      "kind": "official-documentation",
+      "note": "Deployment configuration, not a claim of a successful deployment."
+    },
+    {
+      "id": "SRC-BLACKWELL-1953",
+      "title": "Equivalent Comparisons of Experiments",
+      "authors": "David Blackwell",
+      "year": 1953,
+      "url": "https://projecteuclid.org/journals/annals-of-mathematical-statistics/volume-24/issue-2/Equivalent-Comparisons-of-Experiments/10.1214/aoms/1177729032.full",
+      "kind": "original-paper",
+      "note": "The Annals of Mathematical Statistics. Classical theorem attribution. Primary endpoint identified; full article blocked by security interstitial. Forward transfer reproved independently."
+    },
+    {
+      "id": "SRC-HANSEN-RICHARD-1987",
+      "title": "The Role of Conditioning Information in Deducing Testable Restrictions Implied by Dynamic Asset Pricing Models",
+      "authors": "Lars Peter Hansen, Scott F. Richard",
+      "year": 1987,
+      "url": "https://larspeterhansen.org/lph_research/the-role-of-conditioning-information-in-deducing-testable-restrictions-implied-by-dynamic-asset-pricing-models/",
+      "kind": "original-paper",
+      "note": "Econometrica. Information and asset-pricing precedent. Author page/abstract read; original scanned PDF accessed."
+    },
+    {
+      "id": "SRC-ALONSO-MATOUSCHEK-2008",
+      "title": "Optimal Delegation",
+      "authors": "Ricardo Alonso, Niko Matouschek",
+      "year": 2008,
+      "url": "https://academic.oup.com/restud/article-abstract/75/1/259/1628872",
+      "kind": "original-paper",
+      "note": "Review of Economic Studies. Decision rights and incentive boundary. Publisher abstract and author manuscript indexed; direct full text retrieval blocked."
+    },
+    {
+      "id": "SRC-CREMER-1982",
+      "title": "A simple proof of Blackwell's comparison of experiments theorem",
+      "authors": "Jacques Crémer",
+      "year": 1982,
+      "url": "https://www.sciencedirect.com/science/article/pii/0022053182900400",
+      "kind": "original-paper",
+      "note": "Journal of Economic Theory. Existing proof simplification and theorem transfer. Publisher abstract indexed; direct full text retrieval blocked."
+    },
+    {
+      "id": "SRC-BIKHCHANDANI-OBARA-2017",
+      "title": "Mechanism design with information acquisition",
+      "authors": "Sushil Bikhchandani, Ichiro Obara",
+      "year": 2017,
+      "url": "https://link.springer.com/article/10.1007/s00199-016-0964-5",
+      "kind": "original-paper",
+      "note": "Economic Theory. Endogenous information and implementation boundary. Publisher page and original 30-page manuscript accessed; introduction, examples and semi-robust lottery proposition inspected."
+    },
+    {
+      "id": "SRC-AGHION-TIROLE-1997",
+      "title": "Formal and Real Authority in Organizations",
+      "authors": "Philippe Aghion, Jean Tirole",
+      "year": 1997,
+      "url": "https://www.journals.uchicago.edu/doi/10.1086/262063",
+      "kind": "original-paper",
+      "note": "Journal of Political Economy. Authority and actual implementability. Publisher abstract and metadata read; full proof text not reviewed."
+    },
+    {
+      "id": "SRC-FERSON-SIEGEL-2001",
+      "title": "The Efficient Use of Conditioning Information in Portfolios",
+      "authors": "Wayne E. Ferson, Andrew F. Siegel",
+      "year": 2001,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/0022-1082.00351",
+      "kind": "original-paper",
+      "note": "The Journal of Finance. Signal-contingent portfolio frontier precedent. Publisher abstract, metadata and reference list read. Issue year 2001; online publication metadata 2002."
+    },
+    {
+      "id": "SRC-SZKUP-TREVINO-2026",
+      "title": "Selection through information acquisition in coordination games",
+      "authors": "Michal Szkup, Isabel Trevino",
+      "year": 2026,
+      "url": "https://link.springer.com/article/10.1007/s00199-025-01658-0",
+      "kind": "original-paper",
+      "note": "Economic Theory. Recent experimental warning about endogenous information selection. Publisher abstract, references, dates and licence read. First online 2025-06-12, issue 2026."
+    }
+  ],
+  "records": [
+    {
+      "id": "EL-INS-001",
+      "type": "Economic Insight",
+      "title": "When does better information improve allocation?",
+      "summary": "A decision maker can reuse a coarse-information policy after seeing a finer signal. The economic content is whether that reuse preserves the budget and the right to implement the same actions.",
+      "version": "1.0.0",
+      "status": "active-study",
+      "claimOrigin": "classical-question",
+      "requires": [],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Information economics",
+        "Resource allocation"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "A treasury or organization buys a decision, not a signal in isolation. More information expands its options only if the old decision remains legal and affordable. This study follows that claim from a proof to an auditable historical reserve-allocation exercise.",
+        "mathematical": "A decision maker can reuse a coarse-information policy after seeing a finer signal. The economic content is whether that reuse preserves the budget and the right to implement the same actions."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-AXI-001",
+      "type": "Axiom",
+      "title": "Probability and finite randomization",
+      "summary": "Finite probabilities are nonnegative and sum to one. Random choices are interpreted as permitted lotteries, with ordinary real-number arithmetic.",
+      "version": "1.0.0",
+      "status": "declared-foundation",
+      "claimOrigin": "standard-foundation",
+      "requires": [],
+      "sources": [],
+      "tags": [
+        "Foundations"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Finite probabilities are nonnegative and sum to one. Random choices are interpreted as permitted lotteries, with ordinary real-number arithmetic.",
+        "mathematical": "For a finite set X, \\(\\Delta(X)=\\{p\\in\\mathbb R_+^X:\\sum_xp_x=1\\}\\). These are explicit modeling foundations, not empirical laws."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-OBJ-001",
+      "type": "Economic Object",
+      "title": "An experiment and a decision rule",
+      "summary": "An experiment maps a state to a distribution of observed signals. A decision rule maps a signal to a lottery over actions.",
+      "version": "1.0.0",
+      "status": "specified",
+      "claimOrigin": "established-definition",
+      "requires": [
+        {
+          "id": "EL-AXI-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Information economics"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "An experiment maps a state to a distribution of observed signals. A decision rule maps a signal to a lottery over actions.",
+        "mathematical": "\\(E\\in\\mathbb R_+^{\\Theta\\times S}\\), \\(\\pi\\in\\mathbb R_+^{S\\times A}\\); every row sums to one. A fixed prior \\(\\mu\\) induces \\(P_E^\\pi(\\theta,a)=\\mu_\\theta\\sum_s E_{\\theta s}\\pi_{sa}\\)."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-OBJ-002",
+      "type": "Economic Object",
+      "title": "A budgeted reserve decision",
+      "summary": "Choose a reserve probability in [0,1]. A contraction yields normalized protection benefit one; holding reserves costs c.",
+      "version": "1.0.0",
+      "status": "specified",
+      "claimOrigin": "demonstration-model",
+      "requires": [
+        {
+          "id": "EL-AXI-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Resource allocation"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "This is a stylized allocation problem with normalized payoffs. It is not a traded asset, a return series, or a recommendation to hold cash. It isolates the value of information under a common expected resource budget.",
+        "mathematical": "\\(\\theta\\in\\{0,1\\}\\), \\(a\\in\\{0,1\\}\\), \\(u(\\theta,a)=a(\\theta-c)\\), \\(\\mathbb E[a]\\le b\\). A policy probability \\(\\pi_s\\in[0,1]\\) is a lottery over these two actions, or an aggregate share under a linear-payoff interpretation."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-ASM-001",
+      "type": "Assumption",
+      "title": "The same state and prior",
+      "summary": "Both compared experiments describe the same state space and the same prior distribution.",
+      "version": "1.0.0",
+      "status": "model-assumption",
+      "claimOrigin": "explicit-assumption",
+      "requires": [
+        {
+          "id": "EL-AXI-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Information economics"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Both compared experiments describe the same state space and the same prior distribution.",
+        "mathematical": "Both compared experiments describe the same state space and the same prior distribution."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-ASM-002",
+      "type": "Assumption",
+      "title": "The old policy remains executable",
+      "summary": "The decision maker may ignore information, apply a state-independent garbling and use the same permitted randomization.",
+      "version": "1.0.0",
+      "status": "model-assumption",
+      "claimOrigin": "explicit-assumption",
+      "requires": [
+        {
+          "id": "EL-OBJ-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Implementation rights"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Seeing more does not force a new action. A privacy rule, institutional mandate, additional observer or strategic opponent may invalidate this assumption. Private randomization must actually be allowed.",
+        "mathematical": "The decision maker may ignore information, apply a state-independent garbling and use the same permitted randomization."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-ASM-003",
+      "type": "Assumption",
+      "title": "Common ex ante constraints",
+      "summary": "The feasible set depends on the joint distribution of state and action in the same way in both models.",
+      "version": "1.0.0",
+      "status": "model-assumption",
+      "claimOrigin": "explicit-assumption",
+      "requires": [
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Resource allocation",
+        "Failure boundary"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The feasible set depends on the joint distribution of state and action in the same way in both models.",
+        "mathematical": "There is a single set \\(\\mathcal C\\subseteq\\Delta(\\Theta\\times A)\\). A policy is feasible exactly when \\(P_E^\\pi\\in\\mathcal C\\). Expected budgets are included; new signal-conditional obligations are not."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-ASM-004",
+      "type": "Assumption",
+      "title": "Historical distribution transport",
+      "summary": "The empirical study treats the fitted training law as useful for later quarters. This is an empirical assumption, separate from the theorem.",
+      "version": "1.0.0",
+      "status": "under-diagnostic-review",
+      "claimOrigin": "empirical-assumption",
+      "requires": [
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Empirical scope"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The mathematical comparison uses one probability law. Estimated signals, revised data and a changing business cycle may change that law. We measure the resulting drift instead of declaring the theorem falsified.",
+        "mathematical": "The empirical study treats the fitted training law as useful for later quarters. This is an empirical assumption, separate from the theorem."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-DEF-001",
+      "type": "Definition",
+      "title": "Garbling and policy lifting",
+      "summary": "A coarse experiment F is simulated by E through one state-independent stochastic matrix G.",
+      "version": "1.0.0",
+      "status": "specified",
+      "claimOrigin": "established-definition",
+      "requires": [
+        {
+          "id": "EL-OBJ-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-ASM-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Information economics",
+        "Correspondence"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "A coarse experiment F is simulated by E through one state-independent stochastic matrix G.",
+        "mathematical": "\\(F=EG\\), \\(G\\in\\mathbb R_+^{S\\times T}\\). The policy lift is \\(T_G(\\pi)=G\\pi\\). One kernel serves every state and every downstream coarse policy."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-THM-001",
+      "type": "Theorem",
+      "title": "The state–action law is preserved",
+      "summary": "Every coarse-signal policy has a lifted fine-signal policy with exactly the same joint distribution of state and action.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "classical-result",
+      "requires": [
+        {
+          "id": "EL-DEF-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-ASM-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Information economics",
+        "Proof"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Every coarse-signal policy has a lifted fine-signal policy with exactly the same joint distribution of state and action.",
+        "mathematical": "If \\(F=EG\\), then \\(P_F^\\pi=P_E^{G\\pi}\\). Indeed, \\(\\mu_\\theta\\sum_t F_{\\theta t}\\pi_{ta}=\\mu_\\theta\\sum_s E_{\\theta s}\\sum_tG_{st}\\pi_{ta}\\). Also \\(T_{G_1}(T_{G_2}(\\pi))=T_{G_1G_2}(\\pi)\\). This is the constructive direction of Blackwell comparison, not a new discovery."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "research/transfer_research.md"
+    },
+    {
+      "id": "EL-COR-001",
+      "type": "Correspondence",
+      "title": "Information comparison to feasible allocation",
+      "summary": "Garbling becomes an executable policy transformation that preserves the budget, payoff law and all shared law-based constraints.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "classical-application",
+      "requires": [
+        {
+          "id": "EL-THM-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-ASM-003",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Information economics",
+        "Resource allocation"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Garbling becomes an executable policy transformation that preserves the budget, payoff law and all shared law-based constraints.",
+        "mathematical": "Source: finite Bayesian experiments. Target: budgeted reserve decisions. Map: \\(\\pi\\mapsto G\\pi\\). Preserved: \\(P(\\theta,a)\\), expected payoff and ex ante usage. Composition: matrix multiplication. Not preserved without additional hypotheses: private incentives, new interim constraints, information costs, or equilibrium selection."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "research/transfer_research.md"
+    },
+    {
+      "id": "EL-THM-002",
+      "type": "Theorem",
+      "title": "The constrained value cannot decrease",
+      "summary": "Under the shared feasibility set, the fine experiment achieves at least the coarse experiment’s optimal value.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "derived-classical-corollary",
+      "requires": [
+        {
+          "id": "EL-COR-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "blackwell1951"
+      ],
+      "tags": [
+        "Resource allocation",
+        "Proof"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Under the shared feasibility set, the fine experiment achieves at least the coarse experiment’s optimal value.",
+        "mathematical": "\\(V(E;\\mathcal C)=\\sup_{\\pi:P_E^\\pi\\in\\mathcal C}U(P_E^\\pi)\\ge V(F;\\mathcal C)\\). The feasible laws for F form a subset of those for E. No convexity of \\(\\mathcal C\\) is needed for this exact inclusion. Optimizing an estimated law does not create a held-out performance guarantee."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "research/transfer_research.md"
+    },
+    {
+      "id": "EL-ASM-005",
+      "type": "Assumption",
+      "title": "A feasible fallback with slack",
+      "summary": "An approximate transfer needs a permitted fallback policy whose expected cost is strictly below the budget.",
+      "version": "1.0.0",
+      "status": "model-assumption",
+      "claimOrigin": "explicit-assumption",
+      "requires": [
+        {
+          "id": "EL-ASM-003",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Robustness"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "An approximate transfer needs a permitted fallback policy whose expected cost is strictly below the budget.",
+        "mathematical": "For expected cost in [0,1], the fallback satisfies \\(C(\\pi_0)\\le b-\\sigma\\), \\(\\sigma>0\\). Convex mixing of policies must be permitted. The exact law theorem does not require this extra hypothesis."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-THM-003",
+      "type": "Theorem",
+      "title": "Repair an approximate transfer",
+      "summary": "A quantified simulation error and a strictly feasible fallback give an explicit budget-safe mixture, with a stated welfare-loss bound.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "derived-proposition-novelty-unverified",
+      "requires": [
+        {
+          "id": "EL-THM-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-ASM-005",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Robustness",
+        "Proof"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "A quantified simulation error and a strictly feasible fallback give an explicit budget-safe mixture, with a stated welfare-loss bound.",
+        "mathematical": "Let \\(\\delta=\\sum_\\theta\\mu_\\theta\\operatorname{TV}(F_\\theta,(EG)_\\theta)\\). For unit-span cost, choose \\(\\lambda=\\delta/(\\sigma+\\delta)\\) and mix \\((1-\\lambda)G\\pi+\\lambda\\pi_0\\). Expected cost is at most b. If the payoff span is R, value is at least \\((1-\\lambda)(U_F(\\pi)-R\\delta)+\\lambda U_E(\\pi_0)\\). This is an elementary derived guarantee; research novelty has not been established."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "research/transfer_research.md"
+    },
+    {
+      "id": "EL-THM-004",
+      "type": "Theorem",
+      "title": "A distribution-shift budget guard",
+      "summary": "Scale a training-feasible reserve policy by b/(b+ρ). It remains budget-feasible for any later signal law within total variation ρ.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "derived-proposition-novelty-unverified",
+      "requires": [
+        {
+          "id": "EL-ASM-003",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Robustness",
+        "Resource allocation"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Scale a training-feasible reserve policy by b/(b+ρ). It remains budget-feasible for any later signal law within total variation ρ.",
+        "mathematical": "If \\(p\\cdot\\pi\\le b\\), \\(0\\le\\pi_s\\le1\\) and \\(\\operatorname{TV}(p,q)\\le\\rho\\), then \\(q\\cdot\\pi\\le b+\\rho\\). Therefore \\(\\widetilde\\pi=b\\pi/(b+\\rho)\\) satisfies \\(q\\cdot\\widetilde\\pi\\le b\\). If b=ρ=0 choose zero reserve. The bound concerns the true law; a small empirical TV distance alone is not a population certificate."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "docs/study.md"
+    },
+    {
+      "id": "EL-THM-005",
+      "type": "Theorem",
+      "title": "When better information changes the optimal decision",
+      "summary": "Extra information has strictly positive allocation value exactly when it crosses the resource-adjusted decision threshold at every coarse-optimal shadow price.",
+      "version": "1.0.0",
+      "status": "proved-in-note",
+      "claimOrigin": "derived-proposition-novelty-unverified",
+      "requires": [
+        {
+          "id": "EL-THM-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Information economics",
+        "Resource allocation",
+        "Comparative statics"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Improving a prediction does not always improve a decision. The extra detail must separate cases that should receive different actions at the relevant cost plus the shadow price of scarce reserves. The budget can change which information is economically valuable.",
+        "mathematical": "For \\(0<b<1\\), \\(V_S=\\min_{\\lambda\\ge0}\\{\\lambda b+\\mathbb E[(p_S-c-\\lambda)_+]\\}\\). Let \\(J(\\lambda)=\\mathbb E[(p_X-c-\\lambda)_+]-\\mathbb E[(p_Y-c-\\lambda)_+]\\). Then \\(V_X=V_Y\\) iff some coarse-optimal \\(\\lambda\\) has \\(J(\\lambda)=0\\). A zero gap means that no positive-mass coarse cell contains fine posteriors on both sides of \\(c+\\lambda\\). Full proof: Proposition T3."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "proofPath": "research/transfer_research.md"
+    },
+    {
+      "id": "EL-CEX-001",
+      "type": "Counterexample",
+      "title": "Information acquisition can be too expensive",
+      "summary": "A costless information order is not a net-value order when purchasing the richer experiment costs more.",
+      "version": "1.0.0",
+      "status": "explicit-counterexample",
+      "claimOrigin": "classical-boundary",
+      "requires": [
+        {
+          "id": "EL-THM-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Failure boundary"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "A costless information order is not a net-value order when purchasing the richer experiment costs more.",
+        "mathematical": "A fair binary state pays 1 for a correct guess. No signal gives 1/2; a perfect signal gives 1. Charge 0.6 for the perfect signal: net value is 0.4 < 0.5. The failed premise is a common cost/feasibility comparison."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-CEX-002",
+      "type": "Counterexample",
+      "title": "An ex ante budget is not an interim budget",
+      "summary": "Preserving a joint law does not enforce a new constraint conditional on each fine signal.",
+      "version": "1.0.0",
+      "status": "explicit-counterexample",
+      "claimOrigin": "boundary-example",
+      "requires": [
+        {
+          "id": "EL-THM-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Failure boundary",
+        "Implementation rights"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Preserving a joint law does not enforce a new constraint conditional on each fine signal.",
+        "mathematical": "Let \\(\\theta\\) be fair and a=1 always. Its resource cost is \\(c(\\theta,a)=\\theta a\\). With no signal, the expected cost is 1/2. Reveal \\(\\theta\\): the same law still costs 1/2 ex ante, but in signal \\(\\theta=1\\) its conditional cost is 1, violating a new interim cap of 1/2. The common feasibility assumption has changed."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-IMP-001",
+      "type": "Implementation",
+      "title": "A deterministic fractional-knapsack solver",
+      "summary": "Rank signal cells by posterior contraction probability minus reserve cost, then fill the expected resource budget.",
+      "version": "1.0.0",
+      "status": "implemented",
+      "claimOrigin": "standard-algorithm-application",
+      "requires": [
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-THM-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Algorithm"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Rank signal cells by posterior contraction probability minus reserve cost, then fill the expected resource budget.",
+        "mathematical": "Optimize \\(\\sum_s\\pi_s[p(s,1)-cp(s)]\\) subject to \\(\\sum_sp(s)\\pi_s\\le b\\), \\(0\\le\\pi_s\\le1\\). Sort by \\(p(1\\mid s)-c\\), ignore nonpositive gains, allocate until b is exhausted. Complexity \\(O(m\\log m)\\). Ties use the stable signal index."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "codePath": "core.mjs"
+    },
+    {
+      "id": "EL-IMP-002",
+      "type": "Implementation",
+      "title": "The transfer witness checker",
+      "summary": "Enter stochastic matrices, lift a decision rule and compare both state–action laws numerically.",
+      "version": "1.0.0",
+      "status": "implemented",
+      "claimOrigin": "project-implementation",
+      "requires": [
+        {
+          "id": "EL-COR-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Algorithm",
+        "Proof"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Enter stochastic matrices, lift a decision rule and compare both state–action laws numerically.",
+        "mathematical": "The exact symbolic proof and floating-point residual are displayed separately. A small residual checks this input instance; it is not a proof of the universal theorem."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "codePath": "core.mjs"
+    },
+    {
+      "id": "EL-EVI-001",
+      "type": "Evidence",
+      "title": "A public U.S. macroeconomic snapshot",
+      "summary": "203 quarterly observations, 1959Q1–2009Q3, from the statsmodels macrodata dataset.",
+      "version": "1.0.0",
+      "status": "data-provenance-recorded",
+      "claimOrigin": "public-secondary-dataset",
+      "requires": [
+        {
+          "id": "EL-OBJ-002",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "macrodata",
+        "macrodata-source"
+      ],
+      "tags": [
+        "Real data"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The data are real, but the economic payoff is a stylized normalized utility. The snapshot contains revised historical values, not release-time vintages. No asset return or causal treatment effect is inferred.",
+        "mathematical": "203 quarterly observations, 1959Q1–2009Q3, from the statsmodels macrodata dataset."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "dataPath": "empirical/macrodata.csv"
+    },
+    {
+      "id": "EL-EVI-002",
+      "type": "Evidence",
+      "title": "Chronological held-out policy evaluation",
+      "summary": "Fit a nested four-signal / two-signal model before a fixed holdout period and evaluate both frozen policies.",
+      "version": "1.0.0",
+      "status": "computed",
+      "claimOrigin": "historical-predictive-illustration",
+      "requires": [
+        {
+          "id": "EL-EVI-001",
+          "version": "1.0.0",
+          "role": "data"
+        },
+        {
+          "id": "EL-IMP-001",
+          "version": "1.0.0",
+          "role": "implementation"
+        },
+        {
+          "id": "EL-ASM-004",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [
+        "macrodata"
+      ],
+      "tags": [
+        "Real data",
+        "Reproducibility"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Fit a nested four-signal / two-signal model before a fixed holdout period and evaluate both frozen policies.",
+        "mathematical": "Fit a nested four-signal / two-signal model before a fixed holdout period and evaluate both frozen policies."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "dataPath": "data/empirical.json"
+    },
+    {
+      "id": "EL-FBK-001",
+      "type": "Feedback",
+      "title": "Observed budget drift",
+      "summary": "The historical holdout uses more expected reserves than the training budget for the fitted unguarded policies. This is a computed diagnostic, not an external user report.",
+      "version": "1.0.0",
+      "status": "computed-diagnostic",
+      "claimOrigin": "AI-computational-audit",
+      "requires": [
+        {
+          "id": "EL-EVI-002",
+          "version": "1.0.0",
+          "role": "evidence"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Revision",
+        "Real data"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The theorem compares feasible policies under one law. The holdout law differs. Classify this result as distribution transport / model assumption failure, then revisit budget enforcement. It is not a mathematical counterexample.",
+        "mathematical": "The historical holdout uses more expected reserves than the training budget for the fitted unguarded policies. This is a computed diagnostic, not an external user report."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "feedbackKind": "model-assumption-failure",
+      "isTestFeedback": false,
+      "isExternalUserFeedback": false
+    },
+    {
+      "id": "EL-REV-001",
+      "type": "Revision",
+      "title": "Propose a distribution-shift guard",
+      "summary": "Associate the observed budget drift with a candidate robust guard and explicitly retest its sufficient condition.",
+      "version": "1.0.0",
+      "status": "candidate-revision",
+      "claimOrigin": "AI-assisted-revision",
+      "requires": [
+        {
+          "id": "EL-FBK-001",
+          "version": "1.0.0",
+          "role": "evidence"
+        },
+        {
+          "id": "EL-THM-004",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Revision",
+        "Robustness"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The illustrative radius is ρ=0.10. Its population condition is not established. Even an observed budget improvement does not validate the radius. A prospective data-vintage study and a prespecified uncertainty set remain open.",
+        "mathematical": "Associate the observed budget drift with a candidate robust guard and explicitly retest its sufficient condition."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-IMP-003",
+      "type": "Implementation",
+      "title": "Guarded reserve policy",
+      "summary": "Apply the budget scaling rule to the fitted policy.",
+      "version": "1.0.0",
+      "status": "implemented",
+      "claimOrigin": "project-implementation",
+      "requires": [
+        {
+          "id": "EL-IMP-001",
+          "version": "1.0.0",
+          "role": "implementation"
+        },
+        {
+          "id": "EL-THM-004",
+          "version": "1.0.0",
+          "role": "mathematical"
+        },
+        {
+          "id": "EL-REV-001",
+          "version": "1.0.0",
+          "role": "workflow"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Algorithm",
+        "Revision"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Apply the budget scaling rule to the fitted policy.",
+        "mathematical": "Apply the budget scaling rule to the fitted policy."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "codePath": "core.mjs"
+    },
+    {
+      "id": "EL-EVI-003",
+      "type": "Evidence",
+      "title": "Retest the guarded policy",
+      "summary": "Report the guard’s held-out payoff, reserve usage and observed TV condition together.",
+      "version": "1.0.0",
+      "status": "computed",
+      "claimOrigin": "historical-sensitivity-analysis",
+      "requires": [
+        {
+          "id": "EL-EVI-001",
+          "version": "1.0.0",
+          "role": "data"
+        },
+        {
+          "id": "EL-IMP-003",
+          "version": "1.0.0",
+          "role": "implementation"
+        },
+        {
+          "id": "EL-ASM-004",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Revision",
+        "Real data"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "This is a retrospective replay. Passing the realized budget on one holdout sample does not prove a uniform or prospective guarantee.",
+        "mathematical": "Report the guard’s held-out payoff, reserve usage and observed TV condition together."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      },
+      "dataPath": "data/empirical.json"
+    },
+    {
+      "id": "EL-INS-002",
+      "type": "Economic Insight",
+      "title": "Can the transfer preserve private incentives?",
+      "summary": "Extend the finite single-agent witness to a multi-agent model while preserving information sets, ownership and all admissible deviations.",
+      "version": "1.0.0",
+      "status": "open-problem",
+      "claimOrigin": "research-question",
+      "requires": [],
+      "sources": [],
+      "tags": [
+        "Mechanism design"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "A shared state–action law for one fixed policy is insufficient for incentive compatibility. A successful extension must preserve every relevant deviation and its information constraints. No general solution is claimed.",
+        "mathematical": "Extend the finite single-agent witness to a multi-agent model while preserving information sets, ownership and all admissible deviations."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-INS-003",
+      "type": "Economic Insight",
+      "title": "Can the guard be calibrated prospectively?",
+      "summary": "Build a vintage-aware, prespecified uncertainty set for a deployment period, and check welfare relative to reasonable alternative budget rules.",
+      "version": "1.0.0",
+      "status": "open-problem",
+      "claimOrigin": "research-question",
+      "requires": [
+        {
+          "id": "EL-EVI-003",
+          "version": "1.0.0",
+          "role": "data"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Empirical scope",
+        "Robustness"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "Build a vintage-aware, prespecified uncertainty set for a deployment period, and check welfare relative to reasonable alternative budget rules.",
+        "mathematical": "Build a vintage-aware, prespecified uncertainty set for a deployment period, and check welfare relative to reasonable alternative budget rules."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    },
+    {
+      "id": "EL-INS-004",
+      "type": "Economic Insight",
+      "title": "Formalize the stochastic specialization",
+      "summary": "Complete the finite stochastic-kernel theorem and the economic feasibility bridge in a compatible Mathlib environment.",
+      "version": "1.0.0",
+      "status": "open-problem",
+      "claimOrigin": "formal-proof-obligation",
+      "requires": [
+        {
+          "id": "EL-THM-001",
+          "version": "1.0.0",
+          "role": "mathematical"
+        }
+      ],
+      "sources": [],
+      "tags": [
+        "Formal proof"
+      ],
+      "contributions": [
+        {
+          "actor": "Zhouding Liu",
+          "role": "research-direction",
+          "scope": "Project question and architecture requirements"
+        },
+        {
+          "actor": "OpenAI assistant",
+          "role": "AI-assisted-development",
+          "scope": "Literature synthesis, proof exposition, implementation and computational audit; no independent human review"
+        }
+      ],
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-30",
+          "change": "Initial auditable record"
+        }
+      ],
+      "views": {
+        "economic": "The optional Lean file proves only an abstract transport scaffold if successfully compiled. The full kernel theorem and the empirical solver are separate obligations; no completed formal verification is claimed here.",
+        "mathematical": "Complete the finite stochastic-kernel theorem and the economic feasibility bridge in a compatible Mathlib environment."
+      },
+      "formal": {
+        "status": "not-formalized",
+        "openObligations": [
+          "This economic record has no complete Lean verification."
+        ]
+      }
+    }
+  ]
+}

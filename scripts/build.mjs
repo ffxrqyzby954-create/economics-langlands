@@ -1,0 +1,17 @@
+import {cp,mkdir,rm,readFile,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createHash} from 'node:crypto';
+const root=resolve(import.meta.dirname,'..'), out=resolve(root,'dist');
+await rm(out,{recursive:true,force:true}); await mkdir(out,{recursive:true});
+await cp(resolve(root,'src'),out,{recursive:true});
+await cp(resolve(root,'data'),resolve(out,'data'),{recursive:true});
+for(const directory of ['docs','research','empirical','formal']) {
+  try {await cp(resolve(root,directory),resolve(out,directory),{recursive:true,filter:p=>!p.includes('__pycache__')});} catch(e) {if(e.code!=='ENOENT')throw e;}
+}
+for(const file of ['README.md','CONTRIBUTING.md','CITATION.cff','LICENSE']) await cp(resolve(root,file),resolve(out,file));
+const sourceHashes={};
+for(const file of ['src/core.mjs','src/app.mjs','src/lab.mjs','data/knowledge.json','empirical/run_experiment.py','empirical/macrodata.csv']) sourceHashes[file]=createHash('sha256').update(await readFile(resolve(root,file))).digest('hex');
+await writeFile(resolve(out,'data/build-info.json'),JSON.stringify({release:'0.1.0',sourceHashes},null,2)+'\n');
+await writeFile(resolve(out,'.nojekyll'),'');
+const db=JSON.parse(await readFile(resolve(root,'data/knowledge.json'),'utf8'));
+console.log(`Built static site: ${db.records.length} linked records; all routes use relative assets.`);

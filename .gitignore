@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.tar.gz
+*.zip
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+!/.env.example
+.openai/local*
+qa/

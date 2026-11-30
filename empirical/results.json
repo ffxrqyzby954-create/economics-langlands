@@ -1,0 +1,1366 @@
+{
+  "study_id": "EL-STUDY-001",
+  "schema_version": "1.0.0",
+  "experiment_version": "1.1.0",
+  "title": "Information coarsening and constrained reserve allocation",
+  "evidence_class": "historical_predictive_illustration",
+  "causal_identification": false,
+  "real_time_backtest": false,
+  "provenance": {
+    "file": "macrodata.csv",
+    "sha256": "d93c0d3a7a77ef83c3af14e46032bb1d02ae3a512b22ab94159a8ca226fcf708",
+    "bytes": 17829,
+    "raw_url": "https://raw.githubusercontent.com/statsmodels/statsmodels/v0.14.4/statsmodels/datasets/macrodata/macrodata.csv",
+    "documentation_url": "https://www.statsmodels.org/stable/datasets/generated/macrodata.html",
+    "version": "statsmodels v0.14.4 dataset",
+    "original_snapshot_accessed": "2009-12-15",
+    "source_commit": "054a626210d919ebdd6296fa6b8d895f767bd544",
+    "retrieved_date": "2026-11-30",
+    "original_sources": [
+      "Federal Reserve Bank of St. Louis (FRED)",
+      "U.S. Bureau of Labor Statistics"
+    ],
+    "license": "Public domain, as stated by the dataset publisher",
+    "raw_rows": 203,
+    "raw_start": "1959Q1",
+    "raw_end": "2009Q3",
+    "variables_used": [
+      "year",
+      "quarter",
+      "realgdp",
+      "unemp"
+    ],
+    "script_sha256": "7eb255c3ab01e60b2a900e7097280d0709c16fd0609651676da2bf3aba9f0159"
+  },
+  "specification": {
+    "target": "GDP contraction in target quarter q: realgdp[q] < realgdp[q-1]",
+    "signals": "GDP growth and unemployment change at q-2; q-3 supplies their differences",
+    "fine_signal_labels": [
+      "Faster growth / non-rising unemployment",
+      "Faster growth / rising unemployment",
+      "Slower growth / non-rising unemployment",
+      "Slower growth / rising unemployment"
+    ],
+    "coarse_signal_labels": [
+      "Faster growth",
+      "Slower growth"
+    ],
+    "coarsening_map": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "growth_cutoff_percent": 0.8121469822627514,
+    "growth_cutoff_rule": "Training-sample median only; slower includes equality",
+    "unemployment_cutoff": "Strictly positive change = rising",
+    "pseudocount_per_state_fine_signal_cell": 0.5,
+    "cost": 0.1,
+    "budget": 0.25,
+    "utility": "a * (state - cost)",
+    "budget_constraint": "sum_s P_training_smoothed(s) * a_s <= budget",
+    "decision": "a_s in [0,1] is a reserve share or randomized binary action probability",
+    "interpretation": "Normalized stylized reserve benefit, not market returns or estimated welfare",
+    "train_start": "1959Q4",
+    "train_end": "1994Q3",
+    "train_n": 140,
+    "test_start": "1995Q1",
+    "test_end": "2009Q3",
+    "test_n": 59,
+    "embargoed_targets": [
+      "1994Q4"
+    ],
+    "train_contractions": 20,
+    "test_contractions": 7,
+    "fitted_once": true,
+    "hyperparameter_search": false
+  },
+  "training_law": {
+    "fine_joint": [
+      [
+        0.3993055555555556,
+        0.03819444444444445
+      ],
+      [
+        0.059027777777777776,
+        0.003472222222222222
+      ],
+      [
+        0.1840277777777778,
+        0.04513888888888889
+      ],
+      [
+        0.2048611111111111,
+        0.06597222222222222
+      ]
+    ],
+    "coarse_joint": [
+      [
+        0.45833333333333337,
+        0.04166666666666667
+      ],
+      [
+        0.3888888888888889,
+        0.1111111111111111
+      ]
+    ],
+    "fine_counts": [
+      [
+        57,
+        5
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        26,
+        6
+      ],
+      [
+        29,
+        9
+      ]
+    ],
+    "prior": [
+      0.8472222222222222,
+      0.1527777777777778
+    ]
+  },
+  "holdout_law": {
+    "fine_joint": [
+      [
+        0.3220338983050847,
+        0.0
+      ],
+      [
+        0.03389830508474576,
+        0.01694915254237288
+      ],
+      [
+        0.3389830508474576,
+        0.0
+      ],
+      [
+        0.1864406779661017,
+        0.1016949152542373
+      ]
+    ],
+    "coarse_joint": [
+      [
+        0.3559322033898305,
+        0.01694915254237288
+      ],
+      [
+        0.5254237288135593,
+        0.1016949152542373
+      ]
+    ],
+    "fine_counts": [
+      [
+        19,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        11,
+        6
+      ]
+    ],
+    "prior": [
+      0.8813559322033898,
+      0.11864406779661017
+    ],
+    "smoothing": "none; held out and never used by fitting"
+  },
+  "policies": {
+    "fine": {
+      "allocation_by_signal": [
+        0.0,
+        0.0,
+        0.0,
+        0.9230769230769231
+      ],
+      "training_law": {
+        "utility": 0.0358974358974359,
+        "allocation": 0.25,
+        "covered_contractions": 0.0608974358974359
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.03428571428571429,
+        "allocation": 0.25054945054945055,
+        "budget_excess": 0.0005494505494505475,
+        "contraction_coverage": 0.4153846153846154
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.06727509778357237,
+        "allocation": 0.26597131681877445,
+        "budget_excess": 0.01597131681877445,
+        "contraction_coverage": 0.7912087912087912
+      }
+    },
+    "coarse": {
+      "allocation_by_signal": [
+        0.0,
+        0.5
+      ],
+      "training_law": {
+        "utility": 0.03055555555555555,
+        "allocation": 0.25,
+        "covered_contractions": 0.05555555555555555
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.02857142857142857,
+        "allocation": 0.25,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.375
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.01949152542372881,
+        "allocation": 0.3135593220338983,
+        "budget_excess": 0.0635593220338983,
+        "contraction_coverage": 0.42857142857142855
+      }
+    },
+    "transferred_coarse": {
+      "allocation_by_signal": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "training_law": {
+        "utility": 0.03055555555555555,
+        "allocation": 0.25,
+        "covered_contractions": 0.05555555555555555
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.02857142857142857,
+        "allocation": 0.25,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.375
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.01949152542372881,
+        "allocation": 0.3135593220338983,
+        "budget_excess": 0.0635593220338983,
+        "contraction_coverage": 0.42857142857142855
+      }
+    },
+    "no_information": {
+      "allocation_by_signal": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "training_law": {
+        "utility": 0.013194444444444446,
+        "allocation": 0.25,
+        "covered_contractions": 0.03819444444444445
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.010714285714285714,
+        "allocation": 0.25,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.25
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.004661016949152542,
+        "allocation": 0.25,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.25
+      }
+    },
+    "no_reserve": {
+      "allocation_by_signal": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "training_law": {
+        "utility": 0.0,
+        "allocation": 0.0,
+        "covered_contractions": 0.0
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.0,
+        "allocation": 0.0,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.0
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.0,
+        "allocation": 0.0,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.0
+      }
+    },
+    "guarded_fine": {
+      "allocation_by_signal": [
+        0.0,
+        0.0,
+        0.0,
+        0.6593406593406594
+      ],
+      "training_law": {
+        "utility": 0.025641025641025644,
+        "allocation": 0.17857142857142858,
+        "covered_contractions": 0.0434981684981685
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.024489795918367353,
+        "allocation": 0.17896389324960757,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.29670329670329676
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.04805364127398026,
+        "allocation": 0.18997951201341035,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.565149136577708
+      }
+    },
+    "guarded_coarse": {
+      "allocation_by_signal": [
+        0.0,
+        0.35714285714285715
+      ],
+      "training_law": {
+        "utility": 0.02182539682539682,
+        "allocation": 0.17857142857142858,
+        "covered_contractions": 0.03968253968253968
+      },
+      "training_observed": {
+        "n": 140,
+        "utility": 0.020408163265306124,
+        "allocation": 0.17857142857142858,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.2678571428571429
+      },
+      "holdout": {
+        "n": 59,
+        "utility": 0.013922518159806295,
+        "allocation": 0.22397094430992737,
+        "budget_excess": 0.0,
+        "contraction_coverage": 0.30612244897959184
+      }
+    }
+  },
+  "diagnostics": {
+    "exact_transfer_max_absolute_error": 0.0,
+    "identity_errors": {
+      "utility": 0.0,
+      "allocation": 0.0,
+      "covered_contractions": 0.0
+    },
+    "training_law_fine_minus_coarse": 0.005341880341880351,
+    "holdout_fine_minus_coarse": 0.04778357235984355,
+    "holdout_difference_exploratory_95pct_block_interval": [
+      0.014015645371577576,
+      0.09504563233376793
+    ],
+    "block_length_quarters": 4,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261130,
+    "interval_scope": "Descriptive circular block bootstrap of paired holdout scores, conditional on fitted policies; not a causal or finite-sample confidence guarantee"
+  },
+  "revision_demo": {
+    "kind": "computed_data_diagnostic_and_retrospective_replay",
+    "external_user_feedback": false,
+    "trigger": "Fixed train-calibrated policies exceed their expected reserve budget on the empirical holdout distribution",
+    "classification": "distribution_change_or_model_scope_failure; not a mathematical counterexample",
+    "proposal": "Scale each fitted reserve policy by budget / (budget + radius)",
+    "radius": 0.1,
+    "scale": 0.7142857142857143,
+    "radius_selection": "Illustrative 0.10 default; not optimized for holdout, and introduced after inspecting the base-policy budget diagnostic",
+    "sufficient_condition": "TV(target signal law, fitted training signal law) <= radius",
+    "derivation": "For 0<=a<=1, target E[a] <= training E[a]+TV <= budget+radius; scaling gives target expected allocation <= budget",
+    "empirical_signal_tv": {
+      "fine": 0.1271186440677966,
+      "coarse": 0.12711864406779655
+    },
+    "condition_holds_for_empirical_law": {
+      "fine": false,
+      "coarse": false
+    },
+    "status": "candidate_revision_replayed; population_radius_unverified; no_prospective_validation",
+    "scope": "The empirical TV diagnostic compares two finite laws; it is not a bound on unknown future distributions"
+  },
+  "limitations": [
+    "The 2009 snapshot contains revisions; calendar lagging is not a real-time vintage reconstruction.",
+    "This is a small, single-country historical illustration with 59 holdout quarters.",
+    "GDP contraction is one negative quarter, not an NBER recession classification.",
+    "Reserve payoffs and costs are normalized assumptions, not observed asset returns or measured social welfare.",
+    "The budget is imposed under the smoothed training law; fixed policies can exceed it under a shifted holdout distribution.",
+    "Blackwell dominance concerns attainable policies under the same law, not the out-of-sample ordering of separately estimated optimizers.",
+    "Risk estimates are coarse and stationary; unmodeled regime changes and model selection uncertainty remain.",
+    "No real external user feedback or causal effect has been observed in this study."
+  ],
+  "holdout_predictions": [
+    {
+      "quarter": "1995Q1",
+      "year": 1995,
+      "feature_quarter": "1994Q3",
+      "gdp_growth_feature": 0.6441058930614307,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.24532442981257674,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1995Q2",
+      "year": 1995,
+      "feature_quarter": "1994Q4",
+      "gdp_growth_feature": 1.1105996222719128,
+      "unemployment_change_feature": -0.40000000000000036,
+      "target_growth": 0.2149631695106624,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1995Q3",
+      "year": 1995,
+      "feature_quarter": "1995Q1",
+      "gdp_growth_feature": 0.24532442981257674,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.8404509706713359,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1995Q4",
+      "year": 1995,
+      "feature_quarter": "1995Q2",
+      "gdp_growth_feature": 0.2149631695106624,
+      "unemployment_change_feature": 0.20000000000000018,
+      "target_growth": 0.6972174455337043,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1996Q1",
+      "year": 1996,
+      "feature_quarter": "1995Q3",
+      "gdp_growth_feature": 0.8404509706713359,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 0.6850077986558567,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1996Q2",
+      "year": 1996,
+      "feature_quarter": "1995Q4",
+      "gdp_growth_feature": 0.6972174455337043,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 1.7287850101025182,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1996Q3",
+      "year": 1996,
+      "feature_quarter": "1996Q1",
+      "gdp_growth_feature": 0.6850077986558567,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.8698474293540759,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1996Q4",
+      "year": 1996,
+      "feature_quarter": "1996Q2",
+      "gdp_growth_feature": 1.7287850101025182,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 1.0915831048114333,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1997Q1",
+      "year": 1997,
+      "feature_quarter": "1996Q3",
+      "gdp_growth_feature": 0.8698474293540759,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.7691146523654213,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1997Q2",
+      "year": 1997,
+      "feature_quarter": "1996Q4",
+      "gdp_growth_feature": 1.0915831048114333,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 1.482645518136061,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1997Q3",
+      "year": 1997,
+      "feature_quarter": "1997Q1",
+      "gdp_growth_feature": 0.7691146523654213,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 1.2551135113115786,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1997Q4",
+      "year": 1997,
+      "feature_quarter": "1997Q2",
+      "gdp_growth_feature": 1.482645518136061,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.7671853052229949,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1998Q1",
+      "year": 1998,
+      "feature_quarter": "1997Q3",
+      "gdp_growth_feature": 1.2551135113115786,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.944671698334898,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1998Q2",
+      "year": 1998,
+      "feature_quarter": "1997Q4",
+      "gdp_growth_feature": 0.7671853052229949,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.8992198190217682,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1998Q3",
+      "year": 1998,
+      "feature_quarter": "1998Q1",
+      "gdp_growth_feature": 0.944671698334898,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 1.3194658140052606,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1998Q4",
+      "year": 1998,
+      "feature_quarter": "1998Q2",
+      "gdp_growth_feature": 0.8992198190217682,
+      "unemployment_change_feature": -0.1999999999999993,
+      "target_growth": 1.7309680217047818,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1999Q1",
+      "year": 1999,
+      "feature_quarter": "1998Q3",
+      "gdp_growth_feature": 1.3194658140052606,
+      "unemployment_change_feature": 0.09999999999999964,
+      "target_growth": 0.8908240007803769,
+      "state": 0,
+      "fine_signal": 1,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1999Q2",
+      "year": 1999,
+      "feature_quarter": "1998Q4",
+      "gdp_growth_feature": 1.7309680217047818,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.7817055065290512,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1999Q3",
+      "year": 1999,
+      "feature_quarter": "1999Q1",
+      "gdp_growth_feature": 0.8908240007803769,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 1.2716620824183789,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "1999Q4",
+      "year": 1999,
+      "feature_quarter": "1999Q2",
+      "gdp_growth_feature": 0.7817055065290512,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 1.7961325755454283,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2000Q1",
+      "year": 2000,
+      "feature_quarter": "1999Q3",
+      "gdp_growth_feature": 1.2716620824183789,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.261388560677811,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2000Q2",
+      "year": 2000,
+      "feature_quarter": "1999Q4",
+      "gdp_growth_feature": 1.7961325755454283,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 1.950639696808243,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2000Q3",
+      "year": 2000,
+      "feature_quarter": "2000Q1",
+      "gdp_growth_feature": 0.261388560677811,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.08360828227393924,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2000Q4",
+      "year": 2000,
+      "feature_quarter": "2000Q2",
+      "gdp_growth_feature": 1.950639696808243,
+      "unemployment_change_feature": -0.10000000000000009,
+      "target_growth": 0.5917446487431866,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2001Q1",
+      "year": 2001,
+      "feature_quarter": "2000Q3",
+      "gdp_growth_feature": 0.08360828227393924,
+      "unemployment_change_feature": 0.10000000000000009,
+      "target_growth": -0.3297265421529083,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2001Q2",
+      "year": 2001,
+      "feature_quarter": "2000Q4",
+      "gdp_growth_feature": 0.5917446487431866,
+      "unemployment_change_feature": -0.10000000000000009,
+      "target_growth": 0.6557393882061335,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2001Q3",
+      "year": 2001,
+      "feature_quarter": "2001Q1",
+      "gdp_growth_feature": -0.3297265421529083,
+      "unemployment_change_feature": 0.30000000000000027,
+      "target_growth": -0.2741650852663424,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2001Q4",
+      "year": 2001,
+      "feature_quarter": "2001Q2",
+      "gdp_growth_feature": 0.6557393882061335,
+      "unemployment_change_feature": 0.20000000000000018,
+      "target_growth": 0.3531987222306743,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2002Q1",
+      "year": 2002,
+      "feature_quarter": "2001Q3",
+      "gdp_growth_feature": -0.2741650852663424,
+      "unemployment_change_feature": 0.39999999999999947,
+      "target_growth": 0.8588655593328998,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2002Q2",
+      "year": 2002,
+      "feature_quarter": "2001Q4",
+      "gdp_growth_feature": 0.3531987222306743,
+      "unemployment_change_feature": 0.7000000000000002,
+      "target_growth": 0.5306037671804598,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2002Q3",
+      "year": 2002,
+      "feature_quarter": "2002Q1",
+      "gdp_growth_feature": 0.8588655593328998,
+      "unemployment_change_feature": 0.20000000000000018,
+      "target_growth": 0.4997066411758011,
+      "state": 0,
+      "fine_signal": 1,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2002Q4",
+      "year": 2002,
+      "feature_quarter": "2002Q2",
+      "gdp_growth_feature": 0.5306037671804598,
+      "unemployment_change_feature": 0.09999999999999964,
+      "target_growth": 0.02064428449100042,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2003Q1",
+      "year": 2003,
+      "feature_quarter": "2002Q3",
+      "gdp_growth_feature": 0.4997066411758011,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.4051703862391509,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2003Q2",
+      "year": 2003,
+      "feature_quarter": "2002Q4",
+      "gdp_growth_feature": 0.02064428449100042,
+      "unemployment_change_feature": 0.09999999999999964,
+      "target_growth": 0.7975995505339784,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2003Q3",
+      "year": 2003,
+      "feature_quarter": "2003Q1",
+      "gdp_growth_feature": 0.4051703862391509,
+      "unemployment_change_feature": 0.10000000000000053,
+      "target_growth": 1.6761217122227778,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2003Q4",
+      "year": 2003,
+      "feature_quarter": "2003Q2",
+      "gdp_growth_feature": 0.7975995505339784,
+      "unemployment_change_feature": 0.2999999999999998,
+      "target_growth": 0.8994709127699396,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2004Q1",
+      "year": 2004,
+      "feature_quarter": "2003Q3",
+      "gdp_growth_feature": 1.6761217122227778,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 0.7042040080821765,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2004Q2",
+      "year": 2004,
+      "feature_quarter": "2003Q4",
+      "gdp_growth_feature": 0.8994709127699396,
+      "unemployment_change_feature": -0.2999999999999998,
+      "target_growth": 0.7107328451750217,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2004Q3",
+      "year": 2004,
+      "feature_quarter": "2004Q1",
+      "gdp_growth_feature": 0.7042040080821765,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.734536899108873,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2004Q4",
+      "year": 2004,
+      "feature_quarter": "2004Q2",
+      "gdp_growth_feature": 0.7107328451750217,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 0.8676288347420291,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2005Q1",
+      "year": 2005,
+      "feature_quarter": "2004Q3",
+      "gdp_growth_feature": 0.734536899108873,
+      "unemployment_change_feature": -0.1999999999999993,
+      "target_growth": 0.9978097193923618,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2005Q2",
+      "year": 2005,
+      "feature_quarter": "2004Q4",
+      "gdp_growth_feature": 0.8676288347420291,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 0.4262128480890581,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2005Q3",
+      "year": 2005,
+      "feature_quarter": "2005Q1",
+      "gdp_growth_feature": 0.9978097193923618,
+      "unemployment_change_feature": -0.10000000000000053,
+      "target_growth": 0.7596245015406122,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2005Q4",
+      "year": 2005,
+      "feature_quarter": "2005Q2",
+      "gdp_growth_feature": 0.4262128480890581,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.5167957841397897,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2006Q1",
+      "year": 2006,
+      "feature_quarter": "2005Q3",
+      "gdp_growth_feature": 0.7596245015406122,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 1.3118122876695004,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2006Q2",
+      "year": 2006,
+      "feature_quarter": "2005Q4",
+      "gdp_growth_feature": 0.5167957841397897,
+      "unemployment_change_feature": -0.09999999999999964,
+      "target_growth": 0.3602061267249823,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2006Q3",
+      "year": 2006,
+      "feature_quarter": "2006Q1",
+      "gdp_growth_feature": 1.3118122876695004,
+      "unemployment_change_feature": -0.20000000000000018,
+      "target_growth": 0.026646172617517117,
+      "state": 0,
+      "fine_signal": 0,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2006Q4",
+      "year": 2006,
+      "feature_quarter": "2006Q2",
+      "gdp_growth_feature": 0.3602061267249823,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 0.7308623625203348,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2007Q1",
+      "year": 2007,
+      "feature_quarter": "2006Q3",
+      "gdp_growth_feature": 0.026646172617517117,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 0.3003059794977059,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2007Q2",
+      "year": 2007,
+      "feature_quarter": "2006Q4",
+      "gdp_growth_feature": 0.7308623625203348,
+      "unemployment_change_feature": -0.2999999999999998,
+      "target_growth": 0.7944792865228534,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2007Q3",
+      "year": 2007,
+      "feature_quarter": "2007Q1",
+      "gdp_growth_feature": 0.3003059794977059,
+      "unemployment_change_feature": 0.09999999999999964,
+      "target_growth": 0.8870963649815433,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2007Q4",
+      "year": 2007,
+      "feature_quarter": "2007Q2",
+      "gdp_growth_feature": 0.7944792865228534,
+      "unemployment_change_feature": 0.0,
+      "target_growth": 0.5265327383778606,
+      "state": 0,
+      "fine_signal": 2,
+      "coarse_signal": 1,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2008Q1",
+      "year": 2008,
+      "feature_quarter": "2007Q3",
+      "gdp_growth_feature": 0.8870963649815433,
+      "unemployment_change_feature": 0.20000000000000018,
+      "target_growth": -0.18208906428369698,
+      "state": 1,
+      "fine_signal": 1,
+      "coarse_signal": 0,
+      "fine_allocation": 0.0,
+      "coarse_allocation": 0.0,
+      "guarded_fine_allocation": 0.0,
+      "guarded_coarse_allocation": 0.0,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2008Q2",
+      "year": 2008,
+      "feature_quarter": "2007Q4",
+      "gdp_growth_feature": 0.5265327383778606,
+      "unemployment_change_feature": 0.09999999999999964,
+      "target_growth": 0.36209687162995774,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2008Q3",
+      "year": 2008,
+      "feature_quarter": "2008Q1",
+      "gdp_growth_feature": -0.18208906428369698,
+      "unemployment_change_feature": 0.10000000000000053,
+      "target_growth": -0.6758419847955222,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2008Q4",
+      "year": 2008,
+      "feature_quarter": "2008Q2",
+      "gdp_growth_feature": 0.36209687162995774,
+      "unemployment_change_feature": 0.5,
+      "target_growth": -1.3709980036924252,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2009Q1",
+      "year": 2009,
+      "feature_quarter": "2008Q3",
+      "gdp_growth_feature": -0.6758419847955222,
+      "unemployment_change_feature": 0.5999999999999996,
+      "target_growth": -1.64747616786588,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2009Q2",
+      "year": 2009,
+      "feature_quarter": "2008Q4",
+      "gdp_growth_feature": -1.3709980036924252,
+      "unemployment_change_feature": 0.9000000000000004,
+      "target_growth": -0.1849535140471259,
+      "state": 1,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    },
+    {
+      "quarter": "2009Q3",
+      "year": 2009,
+      "feature_quarter": "2009Q1",
+      "gdp_growth_feature": -1.64747616786588,
+      "unemployment_change_feature": 1.1999999999999993,
+      "target_growth": 0.6885786339329014,
+      "state": 0,
+      "fine_signal": 3,
+      "coarse_signal": 1,
+      "fine_allocation": 0.9230769230769231,
+      "coarse_allocation": 0.5,
+      "guarded_fine_allocation": 0.6593406593406594,
+      "guarded_coarse_allocation": 0.35714285714285715,
+      "baseline_allocation": 0.25
+    }
+  ]
+}

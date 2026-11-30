@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "id": "EL-FORMAL-001",
+  "version": "0.1.0",
+  "status": "not_compiled",
+  "compiled": false,
+  "ci_run_url": null,
+  "compiler_output": null,
+  "reason": "No lean, lake, or elan executable was available in the authoring environment.",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "mathlib_tag": "v4.36.0",
+  "scope": [
+    "Abstract exact-policy simulation composition and feasible-threshold transfer",
+    "Source adapter for existing Mathlib kernel composition and Markov-policy closure; uncompiled"
+  ],
+  "completed_checks": [
+    "Executable availability inspected",
+    "Primary upstream toolchain and license files read",
+    "Source scan found no unproved placeholder or added axiom declaration",
+    "Rechecked the exact pinned kernel associativity signature; added explicit Markov assumptions for economic normalization and refreshed source hashes"
+  ],
+  "axioms_observed": null,
+  "permitted_standard_axioms_mathlib_adapter": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "open_obligations": [
+    "Compile both packages on the pinned toolchain",
+    "Inspect actual theorem axiom dependencies",
+    "Formalize finite stochastic-matrix construction and state-action law",
+    "Formalize numerical optimizer correctness separately",
+    "Formalize incentive-sensitive restrictions before claiming preservation"
+  ],
+  "novelty": "Elementary interface lemmas and an adapter to an existing Mathlib theorem; no originality claim.",
+  "ai_disclosure": "Code and audit drafted by an OpenAI assistant; no human proof review or successful compilation is claimed."
+}

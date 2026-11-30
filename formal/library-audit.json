@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-11-30",
+  "method": "Primary repository metadata, manifests, license files, and selected definition files were read. No third-party library was built locally.",
+  "toolchain_choice": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "lean_release_url": "https://github.com/leanprover/lean4/releases/tag/v4.36.0",
+    "mathlib_tag": "v4.36.0",
+    "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "mathlib_license": "Apache-2.0",
+    "mathlib_master_observed_toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "compatibility_status": "matching version files verified; local build not run"
+  },
+  "libraries": [
+    {
+      "name": "Econlib",
+      "repository": "https://github.com/danlyng/Econlib",
+      "commit": "d7bd9477476cade1c6695c8891746048ceddc52f",
+      "lean_version": "v4.29.0",
+      "mathlib_version": "v4.29.0",
+      "license": "Apache-2.0",
+      "archived": false,
+      "inspected_file": "Econlib/MechanismDesign/InformationDesign/Persuasion/Finite/Basic.lean",
+      "inspected_blob": "134c1fb8bd65e3e55ba6bc89a77394d4b1a86145",
+      "definitions_observed": [
+        "SignalStructure",
+        "signalLaw",
+        "BayesPlausible",
+        "concaveClosure"
+      ],
+      "reuse_candidate": "Finite signals and Bayes-plausible persuasion primitives",
+      "caveat": "Persuasion sender commitment and receiver response require their own semantics. README completeness claims were not independently verified. Toolchain differs from this prototype.",
+      "integration_status": "reviewed_not_imported"
+    },
+    {
+      "name": "EconCSLib",
+      "repository": "https://github.com/gametheoryinlean/EconCSLib",
+      "commit": "7cf3a05abbad108bdda61e018444aa58995e47cc",
+      "lean_version": "v4.30.0",
+      "mathlib_version": "v4.30.0",
+      "license": "Apache-2.0",
+      "archived": false,
+      "inspected_file": "EconCSLib/GameTheory/StrategicGame/Basic.lean",
+      "inspected_blob": "64eeaa45fcf947d2265c67de5601af59cd2f438e",
+      "definitions_observed": [
+        "StrategicGame",
+        "StrategicGame.Profile",
+        "StrategicGame.deviate",
+        "StrategicGame.welfare"
+      ],
+      "reuse_candidate": "Explicit game-bound profiles and unilateral deviations",
+      "caveat": "Useful for preserving genuine incentives; public source inspection is not a whole-library compilation or semantic audit. Toolchain differs from this prototype.",
+      "integration_status": "reviewed_not_imported"
+    },
+    {
+      "name": "MathEconLib",
+      "repository": "https://github.com/metroncorp/econmathlib",
+      "commit": "4323615829030db79341f08a2046b4e73c583fdf",
+      "lean_version": "v4.35.0",
+      "mathlib_version": "v4.35.0",
+      "license": "Apache-2.0",
+      "archived": false,
+      "inspected_file": "MathEconLib/Probability/FinDist/Basic.lean",
+      "inspected_blob": "748b412551545a359c0ee4e1c60df1734075a938",
+      "definitions_observed": [
+        "FinDist",
+        "FinDist.pmf",
+        "FinDist.nonneg",
+        "FinDist.sum_one"
+      ],
+      "reuse_candidate": "Finite distributions implemented through Mathlib's standard simplex",
+      "caveat": "The repository advertises another canonical project name; this audit identifies only the exact repository actually inspected. Toolchain differs from this prototype.",
+      "integration_status": "reviewed_not_imported"
+    }
+  ],
+  "existing_mathlib_reuse": {
+    "file": "Mathlib/Probability/Kernel/Composition/Comp.lean",
+    "tag": "v4.36.0",
+    "blob_sha": "ae5ad888bf3733ec55c067b0807c11cf8c4043cd",
+    "declaration": "ProbabilityTheory.Kernel.comp_assoc",
+    "documentation": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Kernel/Composition/Comp.html",
+    "integration_status": "source_adapter_authored_not_compiled",
+    "signature_audit": {
+      "source_url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Probability/Kernel/Composition/Comp.lean",
+      "source_blob_sha": "ae5ad888bf3733ec55c067b0807c11cf8c4043cd",
+      "result": "The pinned comp_assoc declaration and its surrounding variable scope bind arbitrary kernels; no IsSFiniteKernel or IsMarkovKernel instance appears in that signature.",
+      "adapter_scope": "The economic adapter explicitly restricts K, G and D to Markov kernels; normalization of Q follows from Q = G.comp K. A separate lift_is_markov declaration checks closure under composition when compiled.",
+      "compiled": false,
+      "audited_theorems_expected": 3
+    }
+  },
+  "compatibility_policy": "Do not combine moving main branches or silently mix incompatible Lean/Mathlib pins. Preserve licenses and attribution for copied source; compile one selected adapter before adding a dependency edge.",
+  "coverage_limit": "Targeted ecosystem audit, not an exhaustive survey. No assertion that every advertised result is correct or machine-checked in this environment. Lean 3 code was not imported."
+}

@@ -1,0 +1,57 @@
+name: Proof issue or counterexample
+description: Report a precise proof gap, semantic mismatch, or possible counterexample.
+title: "[Proof] "
+body:
+  - type: input
+    id: object-version
+    attributes:
+      label: Object ID and exact version
+      placeholder: "EL-THM-001 @ 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: source-version
+    attributes:
+      label: Code/proof commit and data version if relevant
+      description: Include file paths and immutable hashes; say not applicable for fields that do not apply.
+    validations:
+      required: true
+  - type: dropdown
+    id: classification
+    attributes:
+      label: What kind of concern is this?
+      options:
+        - Possible mathematical proof gap
+        - Possible counterexample within the stated assumptions
+        - Missing or changed model assumption
+        - Formal statement differs from the economic claim
+        - Formal compilation or axiom dependency issue
+        - Uncertain; needs triage
+    validations:
+      required: true
+  - type: textarea
+    id: exact-step
+    attributes:
+      label: Exact statement or proof step
+      description: Give the formula, assumptions and the first unsupported inference. Distinguish a suspected gap from a demonstrated contradiction.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal proof, counterexample or reproduction
+      description: Supply all values and hypotheses. For Lean, include the toolchain, libraries, command and actual output. Do not post private unpublished material without permission.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential downstream objects
+      description: Identify affected IDs and versions if known. A review requirement does not by itself establish that they are false.
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Contribution and AI assistance
+      description: Credit the discoverer, proof or counterexample author, and any AI assistance. State which checks actually ran.
+    validations:
+      required: true

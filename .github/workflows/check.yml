@@ -1,0 +1,36 @@
+name: Research and application checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.12"
+      - name: Validate research objects and dependency pins
+        run: npm run validate
+      - name: Require downstream revalidation for research revisions
+        if: github.event_name == 'pull_request'
+        env:
+          RESEARCH_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/revision-impact.mjs --base "$RESEARCH_BASE_SHA"
+      - name: Test application and mathematical operations
+        run: npm test
+      - name: Test empirical reproduction using the standard library
+        run: python3 -m unittest discover -s empirical -p 'test_*.py' -v
+      - name: Build static artifact
+        run: npm run build

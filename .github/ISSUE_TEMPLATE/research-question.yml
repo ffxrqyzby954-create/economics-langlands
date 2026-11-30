@@ -1,0 +1,53 @@
+name: Economic question or theorem transfer
+description: Propose a precise economic problem, correspondence, or research task.
+title: "[Research] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Economic question and why it matters
+      description: Describe the mechanism or decision problem before naming a mathematical tool.
+    validations:
+      required: true
+  - type: input
+    id: object-version
+    attributes:
+      label: Related object IDs and exact versions
+      placeholder: "EL-INS-001 @ 1.0.0; or new object"
+    validations:
+      required: true
+  - type: textarea
+    id: correspondence
+    attributes:
+      label: Proposed correspondence or contribution
+      description: Give source and target objects, assumptions, translation map, preserved operations, desired conclusion, and a failure boundary. State what is still unknown.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Existing literature and nearest results
+      description: Link primary sources and explain which part is established and which part you propose.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducibility
+    attributes:
+      label: Code, data and reproducibility context
+      description: Supply the exact commit/file hash and dataset version/hash if relevant; write not applicable otherwise.
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Contribution and AI assistance
+      description: Identify the question/model/proof/code/data contributions separately. Disclose material AI assistance and independent checks, or state none.
+    validations:
+      required: true
+  - type: checkboxes
+    id: submission-rights
+    attributes:
+      label: Permission to share
+      options:
+        - label: I have permission to share the submitted material and have identified relevant third-party sources or restrictions.
+          required: true

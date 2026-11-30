@@ -1,0 +1,70 @@
+name: Empirical anomaly or implementation feedback
+description: Submit a traceable data, model, code, or institutional observation.
+title: "[Evidence] "
+body:
+  - type: input
+    id: object-version
+    attributes:
+      label: Object IDs and exact versions
+      placeholder: "EL-EVI-002 @ 1.0.0; EL-IMP-001 @ 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: code-version
+    attributes:
+      label: Code commit or file hash
+      description: Include the release and browser/runtime version if reporting a website issue.
+    validations:
+      required: true
+  - type: textarea
+    id: data-version
+    attributes:
+      label: Data source, sample, version and hash
+      description: Identify timing/vintage and transformations. If no data were involved, say so. Do not submit private personal data.
+    validations:
+      required: true
+  - type: dropdown
+    id: report-origin
+    attributes:
+      label: Origin of this observation
+      options:
+        - Real use or independent reproduction
+        - Computed historical diagnostic
+        - Simulation
+        - Deliberately injected workflow test
+        - Hypothesis; not yet observed
+    validations:
+      required: true
+  - type: dropdown
+    id: classification
+    attributes:
+      label: Initial diagnosis
+      options:
+        - Model assumption or distribution shift
+        - Parameter estimation
+        - Data quality or timing
+        - Algorithm or software implementation
+        - Institutional constraint or environmental change
+        - Missing economic mechanism
+        - Uncertain; needs triage
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Settings, expected outcome and actual outcome
+      description: Include minimal steps, parameter values, command output and benchmark comparison. State what was measured rather than inferring causation from a correlation or backtest.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-revision
+    attributes:
+      label: Suggested diagnostic or revision
+      description: Identify the assumption, data operation or code path to recheck; do not silently replace the canonical theory.
+  - type: textarea
+    id: contribution
+    attributes:
+      label: Contribution and AI assistance
+      description: Credit the user/reproducer/data contributor and disclose AI use and the checks actually performed.
+    validations:
+      required: true

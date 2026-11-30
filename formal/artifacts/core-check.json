@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "package": "core",
+  "checked_at_utc": "2026-11-30T12:02:30.857143+00:00",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "source_sha256": {
+    "AxiomAudit.lean": "8684cdf728f246debecfbc3d185f64df69f5959cf69731cb5ef505c6a538e832",
+    "EconLanglands.lean": "0566bc5b20f924584ffd8da20b4c5caed8cd8c8932da3235f6f10502e2fe8494"
+  },
+  "compiled": false,
+  "compile_status": "blocked_missing_toolchain",
+  "axioms_status": "not_run",
+  "axioms_observed": null,
+  "axioms_allowed": [],
+  "audited_theorem_count": 0,
+  "commands_run": [],
+  "source_scan": {
+    "passed": true,
+    "findings": [],
+    "scope": "advisory lexical scan; not a kernel check"
+  },
+  "reason": "Lake/Lean is not installed in this environment. No compilation took place."
+}

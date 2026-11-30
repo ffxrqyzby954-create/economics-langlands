@@ -1,0 +1,386 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:economics-langlands:record-schema:1.0.0",
+  "title": "Economics Langlands research record",
+  "description": "One versioned knowledge object. Referential integrity, source resolution, dependency type compatibility and acyclicity require the repository semantic validator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "summary",
+    "version",
+    "status",
+    "claimOrigin",
+    "requires",
+    "contributions",
+    "history"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EL-[A-Z]{3}-\\d{3}$"
+    },
+    "type": {
+      "enum": [
+        "Economic Insight",
+        "Economic Object",
+        "Assumption",
+        "Axiom",
+        "Definition",
+        "Theorem",
+        "Correspondence",
+        "Counterexample",
+        "Implementation",
+        "Evidence",
+        "Feedback",
+        "Revision"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claimOrigin": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Explicit origin: established result, derived observation, new conjecture, project implementation, empirical observation or another truthful scope."
+    },
+    "requires": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/dependency"
+      },
+      "description": "Typed edges to exact object versions. Graph constraints are checked separately."
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "contributions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/contribution"
+      }
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/historyEntry"
+      }
+    },
+    "views": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "economic": {
+          "type": "string"
+        },
+        "mathematical": {
+          "type": "string"
+        },
+        "formal": {
+          "type": "string"
+        }
+      }
+    },
+    "formal": {
+      "$ref": "#/$defs/formalEvidence"
+    },
+    "revalidation": {
+      "$ref": "#/$defs/revalidationDeclaration"
+    },
+    "proofPath": {
+      "type": "string",
+      "minLength": 1
+    },
+    "codePath": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataPath": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feedbackKind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "isTestFeedback": {
+      "type": "boolean"
+    },
+    "isExternalUserFeedback": {
+      "type": "boolean"
+    }
+  },
+  "$defs": {
+    "revalidationDeclaration": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "An attributable review claim for this exact record version. The revision gate checks scope and freshness, not reviewer identity or mathematical truth. No declaration is invented by the gate.",
+      "required": ["recordVersion", "roots", "reviewer", "date", "note"],
+      "properties": {
+        "recordVersion": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "roots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "version"],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^EL-[A-Z]{3}-\\d{3}$"
+              },
+              "version": {
+                "type": ["string", "null"],
+                "pattern": "^\\d+\\.\\d+\\.\\d+$",
+                "description": "Exact current source version, or null to acknowledge a removed source record."
+              }
+            }
+          }
+        },
+        "reviewer": { "type": "string", "minLength": 1 },
+        "date": { "type": "string", "format": "date" },
+        "note": { "type": "string", "minLength": 1 }
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "version",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^EL-[A-Z]{3}-\\d{3}$"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "role": {
+          "enum": [
+            "mathematical",
+            "model",
+            "implementation",
+            "data",
+            "evidence",
+            "workflow"
+          ]
+        }
+      }
+    },
+    "contribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "actor",
+        "role",
+        "scope"
+      ],
+      "properties": {
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "source": {
+          "type": "string"
+        },
+        "aiDisclosure": {
+          "type": "string"
+        }
+      }
+    },
+    "historyEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "date",
+        "change"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "change": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+        },
+        "reviewer": {
+          "type": "string"
+        }
+      }
+    },
+    "formalEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "openObligations"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "openObligations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "runUrl": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{40}([a-f0-9]{24})?$"
+        },
+        "toolchain": {
+          "type": "string"
+        },
+        "libraryVersion": {
+          "type": "string"
+        },
+        "sourcePath": {
+          "type": "string"
+        },
+        "axiomAudit": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": [
+            "status",
+            "observed"
+          ],
+          "properties": {
+            "status": {
+              "const": "passed"
+            },
+            "observed": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "allowed": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "logPath": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "runUrl",
+              "commit",
+              "axiomAudit"
+            ],
+            "properties": {
+              "openObligations": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "Feedback"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "required": [
+          "feedbackKind",
+          "isTestFeedback",
+          "isExternalUserFeedback"
+        ]
+      }
+    }
+  ]
+}

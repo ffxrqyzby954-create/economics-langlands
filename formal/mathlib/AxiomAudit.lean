@@ -1,0 +1,5 @@
+import EconLanglandsMathlib
+
+#print axioms EconLanglandsMathlib.lift_is_markov
+#print axioms EconLanglandsMathlib.lift_preserves_action_kernel
+#print axioms EconLanglandsMathlib.lift_preserves_constraint

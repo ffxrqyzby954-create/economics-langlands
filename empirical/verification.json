@@ -1,0 +1,29 @@
+{
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "run_experiment.py"
+      ],
+      "cwd": "empirical",
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_experiment.py"
+      ],
+      "cwd": "empirical",
+      "exit_code": 0,
+      "tests": 4
+    }
+  ],
+  "scope": "Python numerical, data provenance, chronology and algorithm verification; no Lean or causal verification",
+  "data_sha256": "d93c0d3a7a77ef83c3af14e46032bb1d02ae3a512b22ab94159a8ca226fcf708",
+  "script_sha256": "7eb255c3ab01e60b2a900e7097280d0709c16fd0609651676da2bf3aba9f0159",
+  "results_sha256": "fe5def79f89cbc138a455d1fa8fdbee553b1e5677b9595394cc246b0e63e7496",
+  "verified_date_utc": "2026-11-30"
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this software release for the research infrastructure; cite the original authors separately for their mathematical results, economic insights, and data. See the contribution records for AI assistance and role-specific credit."
+type: software
+title: "Economics Langlands: An Open Architecture for Economic Knowledge"
+version: 0.1.0
+date-released: 2026-11-30
+authors:
+  - family-names: Liu
+    given-names: Zhouding
+abstract: "A static, versioned research workspace connecting economic insights, assumptions, theorem correspondences, executable models, evidence, feedback, and revisions. The initial demonstration is based on classical information comparison and constrained allocation; the wider correspondence programme remains open."
+keywords:
+  - economics
+  - information economics
+  - reproducible research
+  - theorem transfer
+  - research infrastructure
+license: MIT

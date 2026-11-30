@@ -1,2 +1,133 @@
-# economics-langlands
-Open research infrastructure for economics: theorem transfer, reproducible models, evidence, and revision.
+# Economics Langlands
+
+**An Open Architecture for Economic Knowledge**
+
+A static research workspace connecting economic insights, assumptions, theorems,
+cross-domain correspondences, executable models, evidence, feedback, and revisions.
+The first demonstration follows a finite information comparison into a constrained
+reserve-allocation problem and a reproducible historical macroeconomic exercise.
+
+This release is a bounded prototype. Its classical theorem demonstration is not
+the completion of a general Economics Langlands correspondence, and no claim of
+an original Blackwell theorem is made. The research records distinguish established
+results, derived observations, implementation work, and open obligations.
+
+## Repository and publication status
+
+The public source repository is connected at
+[ffxrqyzby954-create/economics-langlands](https://github.com/ffxrqyzby954-create/economics-langlands).
+The application now links contributions, issue drafts, and pull-request review to
+that repository. **GitHub Pages is configured to use GitHub Actions and is awaiting
+its first deployment workflow run.** Deployment and public access remain unverified.
+No public Pages URL is asserted, and `project.pagesUrl` remains `null` until the
+deployment and its returned URL are verified.
+
+## Explore the research
+
+The application provides a searchable research atlas, linked assumptions and
+dependencies, a numerical transfer witness, an interactive allocation laboratory,
+an empirical report, and a feedback/revision workflow. Each record exposes an
+economic view, a mathematical view, and its actual formal verification status.
+
+Start with `EL-INS-001`, follow the garbling definition and state-action-law proof,
+then inspect the common-budget correspondence. The empirical example evaluates
+frozen policies on a chronological holdout and keeps predictive evidence separate
+from mathematical validity. The revision example traces a distribution-shift
+diagnostic back to its assumption and downstream implementation.
+
+The Lean source is optional and has a deliberately narrow scope. Read
+`formal/status.json` before making a verification claim. A source file, numerical
+test, or supplied CI workflow is not a successful formal compilation.
+
+## Run locally
+
+Requirements: Node.js 22 or later, npm, and Python 3.12 or later. The application
+has no npm dependencies; the empirical reproduction uses Python's standard library.
+
+```sh
+npm run validate
+npm test
+python3 -m unittest discover -s empirical -p 'test_*.py' -v
+npm run build
+python3 -m http.server 8000 --directory dist
+```
+
+Open <http://localhost:8000>. Use HTTP serving rather than opening `index.html`
+directly, because the app loads local JSON and native ES modules. The build writes
+`dist/`, uses relative asset paths, and includes `.nojekyll` for GitHub Pages.
+
+To recompute the empirical report:
+
+```sh
+python3 empirical/run_experiment.py
+```
+
+Read `empirical/methodology.md` for the data snapshot, dates, timing convention,
+benchmarks, normalized payoff, and identification limits. The reproduction checks
+the frozen CSV hash. Revised historical data are not release-time data vintages.
+
+## Repository structure
+
+| Location | Purpose |
+| --- | --- |
+| `src/` | Static application and pure research/model operations |
+| `data/knowledge.json` | Stable research objects, source references, versions and dependencies |
+| `data/record.schema.json` | JSON Schema for one research record |
+| `research/` | Literature notes, proof exposition and bounded audits |
+| `empirical/` | Frozen public data, reproduction script, tests and results |
+| `formal/` | Scoped Lean examples, pins, checker and actual verification state |
+| `docs/` | Study notes, governance, licensing and deployment instructions |
+| `.github/` | Contribution forms, checks and optional publishing workflows |
+
+`npm run validate` checks stable IDs, version pins, dependency roles, citation
+references, acyclicity and the evidence required for a formal verification claim.
+The JSON Schema documents the broader record shape; graph consistency remains a
+separate semantic check. Tests check model and workflow behavior, not originality
+or the truth of an empirical hypothesis.
+
+## Feedback and collaboration
+
+Browser feedback is stored in that browser's `localStorage`. It is not shared
+community storage. Export a report or open a GitHub issue draft to submit it for
+review; opening a draft does not publish it. The connected repository provides
+[issue submission](https://github.com/ffxrqyzby954-create/economics-langlands/issues/new/choose)
+and [pull-request review](https://github.com/ffxrqyzby954-create/economics-langlands/pulls).
+
+An assumption or theorem change identifies downstream objects for revalidation.
+The status means **review required**, not that the dependent statements are false.
+Browser simulations do not alter the canonical database. Accepted changes use a
+pull request with versioned provenance and a review record.
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and
+[the governance policy](docs/governance.md). Researcher participation can begin
+with a question, a counterexample, an economic interpretation, code, a data audit,
+or a reproduction report. Lean knowledge is not required. Votes and reactions may
+guide priorities; they do not establish mathematical truth.
+
+## GitHub Pages
+
+The deployment workflow builds the static artifact and supports a push to `main`
+or a manual run. **Settings → Pages → Source → GitHub Actions** has been saved
+for the connected repository. The first deployment workflow has not yet run.
+Any required Actions permissions and environment approval rules still apply.
+For independent deployments, see [deployment instructions](docs/deployment.md).
+
+GitHub Pages publication is pending. Use the actual successful Actions deployment
+and verified returned URL as the publication record. The research database already
+contains the verified owner/repository; its Pages URL is intentionally unset.
+The deployment instructions do not themselves establish a successful deployment.
+
+## Attribution and research status
+
+Zhouding Liu supplied the project objective and research constraints. An OpenAI
+assistant drafted this implementation, proof exposition, literature synthesis,
+and computational checks. Specific roles belong to the individual research
+records. No independent human peer review or external user study is claimed.
+
+Use [CITATION.cff](CITATION.cff) for this software release and cite the original
+papers for their theorems. An infrastructure citation does not replace credit to
+an original question, proof, dataset, algorithm, or counterexample author.
+
+Code is MIT licensed. New original explanatory prose is CC BY 4.0 as scoped in
+[docs/licenses.md](docs/licenses.md). Third-party material keeps its own terms.
+Existing unpublished project manuscripts are not distributed or relicensed here.
