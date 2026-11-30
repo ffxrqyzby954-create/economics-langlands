@@ -1,0 +1,54 @@
+name: Reusable tool or GitHub bridge / 工具与 GitHub 接入
+description: Propose a reusable mathematical or computational tool with a pinned upstream version.
+title: "[EL:tool] "
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Original repository or tool source / 原始仓库或工具来源
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Full commit SHA or exact version / 固定版本
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License and attribution / 许可证与署名
+    validations:
+      required: true
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Original explanation of the mechanism / 机制的原创概括
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: Inputs, assumptions and exact output / 输入、假设和精确输出
+    validations:
+      required: true
+  - type: textarea
+    id: linkage
+    attributes:
+      label: Economic use and linked theorem IDs / 经济用途与关联定理
+      description: State which proof obligation the tool can address and what still needs proof.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction, limits and acceptance / 复现、边界与验收
+      description: Include commands and logs if executed. A repository link alone is not verification.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Contributor roles and AI disclosure / 贡献与 AI 披露
+    validations:
+      required: true

@@ -1,0 +1,54 @@
+name: Research gap and evidence / 问题与实证材料
+description: State an economic research question, attempted tools, data and reproducible evidence.
+title: "[EL:gap] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Precise economic question / 精确经济学问题
+    validations:
+      required: true
+  - type: textarea
+    id: literature
+    attributes:
+      label: Literature boundary and source / 文献边界与来源
+      description: Identify what existing work proves and what your question changes. Do not claim exhaustive absence without a documented search.
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Candidate tools and outstanding obligations / 候选工具与证明义务
+      description: Which conditions are confirmed, contradicted or still unknown? A matching score is not a probability of solving the question.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data and regression evidence / 数据与回归材料
+      description: Source URL, license, schema, sample selection, outcome, regressors, estimator, uncertainty, code version and reproduction command. Attach only data you may publish.
+  - type: textarea
+    id: limits
+    attributes:
+      label: Identification and inference limits / 识别与推断边界
+      description: State whether evidence is descriptive, predictive or causal and justify any causal interpretation.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria / 验收条件
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Attribution, permissions and AI disclosure / 署名、权限与 AI 披露
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Data sharing / 数据共享
+      options:
+        - label: Any attachments are authorized for public release and contain no private or restricted records.
+          required: true
+

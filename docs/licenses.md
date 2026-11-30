@@ -52,3 +52,10 @@ Submitting new original material for inclusion signals that the contributor has
 the right to share it under the applicable scope above. State any exception
 clearly before review. Do not remove third-party attribution or claim that AI
 assistance changes the rights in an input source.
+
+
+## PDF.js
+
+The browser-side PDF text extractor vendors pdfjs-dist 6.5.438 under Apache-2.0.
+Its LICENSE and pinned tarball integrity are in src/vendor/pdfjs/. It does not
+change the rights of documents visitors import.

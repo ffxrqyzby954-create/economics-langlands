@@ -146,3 +146,34 @@ an original question, proof, dataset, algorithm, or counterexample author.
 Code is MIT licensed. New original explanatory prose is CC BY 4.0 as scoped in
 [docs/licenses.md](docs/licenses.md). Third-party material keeps its own terms.
 Existing unpublished project manuscripts are not distributed or relicensed here.
+
+## v0.2 — literature, problems, formalization, and reusable theorems
+
+The public workspace now opens at `#discover` and preserves every earlier research route.
+
+| Route | Working behavior |
+| --- | --- |
+| `#literature` | Local PDF/text import, editable tool annotation, pair comparison and similarity matrix, source-aware GitHub contribution drafts |
+| `#gaps` | Research questions, persistent assumption checklists, local CSV/report attachments, QR-based OLS and HC1 standard errors, public issue queue |
+| `#formalize` | Natural-language proposals, incomplete Lean interface drafts, actual GitHub reactions and assignments, public repository/version inspection |
+| `#theorems` | 24 source-linked original theorem/method digests, filters, citation/BibTeX/JSON export, 10 reusable tool profiles |
+| `#brainstorm` | Interactive tool-to-literature map and editable, draggable research canvas with JSON/SVG export |
+
+These routes distinguish browser-owned drafts from public GitHub contributions.
+The published site has no private API key, paid language-model call, server-side
+PDF mirror or distributed compute scheduler. Source documents and local datasets
+are not silently attached to public issue drafts. Community submissions and
+reactions live on GitHub; accepted catalogue changes go through versioned source
+review. Browser-local work can be used without an account; publishing to GitHub
+uses the visitor's own GitHub account.
+
+PDF text extraction uses a pinned, integrity-checked local copy of PDF.js.
+Tool detection is explainable keyword matching, not mathematical semantic
+verification. The similarity index is a search aid. Checklist coverage is a
+user assertion, not a solved fraction of an open problem. Lean skeletons are
+explicitly incomplete; CI evidence is scoped to declared audit targets.
+
+Read [content policy](docs/content-policy.md) and
+[community workflow](docs/community-workflow.md) for exact limits and contribution
+steps. The curated source index is `data/research-catalogue.json`; additions remain
+subject to source, statement and rights review.

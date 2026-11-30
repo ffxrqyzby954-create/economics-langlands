@@ -1,0 +1,64 @@
+name: Economic proposition / 形式化命题
+description: Propose a precise economic statement and invite proof, counterexample or formalization contributions.
+title: "[EL:formal] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an original explanation with explicit assumptions. Votes set priorities; a proposal remains unverified until its exact statement and evidence are reviewed.
+        请使用自己的文字概括，引用原出处。不要粘贴无权公开的文章正文或受限数据。
+  - type: textarea
+    id: statement
+    attributes:
+      label: Natural-language economic claim / 自然语言命题
+      description: Explain the economic stakes and expected conclusion in your own words.
+    validations:
+      required: true
+  - type: textarea
+    id: objects
+    attributes:
+      label: Objects, quantifiers and assumptions / 对象、量词与假设
+      description: State the model, information, feasible choices, all quantifiers and required conditions.
+    validations:
+      required: true
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: Exact conclusion and remaining gap / 精确结论与剩余断点
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Original sources and related records / 来源与关联条目
+      description: DOI, authorized preprint, theorem IDs and exact proposition/page references where available.
+    validations:
+      required: true
+  - type: textarea
+    id: plan
+    attributes:
+      label: Proposed proof, counterexample or formalization plan / 工作计划
+      description: Identify reusable lemmas, tools, specific missing steps and the work you can contribute.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria / 验收条件
+      description: Include source commit, toolchain, exact declarations, compilation command and axiom audit for a formal proof claim.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Attribution and AI disclosure / 贡献归属与 AI 披露
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Submission rights / 公开权限
+      options:
+        - label: I may publish the submitted text and attachments, and I retain the original authors' attribution.
+          required: true
+        - label: I distinguish an unverified draft, numerical evidence and a formally checked theorem.
+          required: true
+

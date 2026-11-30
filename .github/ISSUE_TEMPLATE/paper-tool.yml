@@ -1,0 +1,60 @@
+name: Literature and proof tool / 文献与工具
+description: Contribute an original summary of a paper's mathematical mechanism and scope.
+title: "[EL:paper] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use a citation and your own summary. Public access to a PDF does not by itself grant republication rights. Link the original unless you have a clear redistribution license."
+  - type: input
+    id: title
+    attributes:
+      label: Paper title, authors, year and venue / 论文信息
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: DOI or original source URL / 原始来源
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Original summary and exact result / 原创概括与对应命题
+      description: Use your own wording; identify proposition number and page where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Tools, shared mechanism and assumptions / 工具、共同机制与假设
+      description: Separate keyword similarity from an established mathematical correspondence.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Transfer limits and verification needs / 迁移边界与待核验项
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: License, attachment rights and attribution / 许可证与署名
+      description: If rights are uncertain, submit metadata and a source link only.
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Contributor roles and AI assistance / 贡献与 AI 披露
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance / 验收
+      value: "Verify source; check the exact assumptions and conclusion; confirm original wording; validate related tool IDs and republication rights."
+    validations:
+      required: true
+

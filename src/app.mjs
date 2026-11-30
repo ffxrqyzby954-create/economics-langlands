@@ -1,14 +1,16 @@
 import {escapeHTML as e,ancestors,impact,indexRecords,validateDatabase,verifyTransfer,TYPES} from './core.mjs';
 import {renderEconomicLab,renderEmpiricalLab} from './lab.mjs';
+import {loadCatalogue,renderDiscover,renderLiterature,renderGaps,renderTheorems,renderBrainstorm} from './research-workspace.mjs';
+import {renderFormalHub} from './formal-hub.mjs';
 
 const iconPaths={atlas:'M4 5h5v5H4zM15 4h5v5h-5zM9 15h6v6H9zM9 7h6M6 10v8h3M17 9v9h-2',axioms:'M5 4h14v16H5zM9 4v16M12 8h4M12 12h4M12 16h3',transfer:'M4 7h6v10H4zM14 4h6v7h-6zM14 15h6v6h-6zM10 9h4M10 15h2v3h2',problems:'M8 8a4 4 0 0 1 8 0c0 3-4 3-4 6M12 18v1M4 4v16h16V4z',proof:'M8 3h8M9 3v6l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9V3M7 15h10',economic:'M4 20h17M6 16V9M12 16V4M18 16v-5',empirical:'M4 4h16v16H4zM7 15l3-4 3 2 4-6',feedback:'M5 5h14v12H9l-4 4V5zM8 9h8M8 13h5',community:'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6M16 10a2.5 2.5 0 1 0 0-5M3 20v-3a5 5 0 0 1 10 0v3M16 13a4 4 0 0 1 5 4v3',search:'m16 16 5 5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0',code:'m8 6-6 6 6 6m8-12 6 6-6 6M14 3l-4 18',close:'m6 6 12 12M6 18 18 6',menu:'M4 6h16M4 12h16M4 18h16',download:'M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5',file:'M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6',check:'m5 12 4 4L19 6'};
-const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[name]||iconPaths.file}"/></svg>`;
-const nav=[['atlas','Research Atlas'],['axioms','Axiom Library'],['transfer','Correspondence Engine'],['problems','Open Problems'],['proof','Proof Laboratory'],['economic','Economic Laboratory'],['empirical','Empirical Laboratory'],['feedback','Feedback & Revision'],['community','Community']];
+const icon=(name)=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[({discover:'atlas',literature:'file',gaps:'problems',formalize:'proof',theorems:'axioms',brainstorm:'transfer'})[name]||name]||iconPaths.file}"/></svg>`;
+const nav=[['discover','研究工作台'],['literature','文献与工具比较'],['gaps','问题与实证证据'],['formalize','社区形式化'],['theorems','经济学定理库'],['brainstorm','机制图谱 · 头脑风暴'],['atlas','原始研究图谱'],['transfer','跨领域对应'],['proof','证明实验室'],['economic','经济模型实验'],['empirical','实证复现'],['axioms','公理与假设'],['feedback','反馈与修订'],['community','贡献与治理']];
 const badge=(text,color='green')=>`<span class="badge badge-${color}">${e(text)}</span>`;
 const pretty=s=>String(s||'').replaceAll('-',' ').replaceAll('_',' ');
 const statusColor=r=>['open-problem','candidate-revision','under-diagnostic-review','model-assumption'].includes(r.status)?'amber':r.type==='Evidence'?'blue':r.type==='Revision'?'purple':'green';
 const recordBadge=r=>badge(pretty(r.status),statusColor(r));
-let db,emp,formal,buildInfo={},records,index,route='atlas',globalQuery='',atlasMode='map',selected='EL-THM-001',dialogView='economic',proofMode='overview',feedbackTarget='EL-EVI-002';
+let db,emp,formal,buildInfo={},records,index,route='discover',globalQuery='',atlasMode='map',selected='EL-THM-001',dialogView='economic',proofMode='overview',feedbackTarget='EL-EVI-002';
 const app=document.querySelector('#app'),dialog=document.querySelector('#record-dialog');
 
 async function loadJSON(path){const res=await fetch(path);if(!res.ok)throw new Error(`Could not load ${path} (${res.status})`);return res.json();}
@@ -21,17 +23,25 @@ function linkForRepo(suffix=''){const repo=getRepo();return repo?`https://github
 function footer(){return `<footer class="footer"><span>Economics Langlands · An open architecture for economic knowledge</span><span><a href="docs/governance.md">Research integrity</a> · <a href="data/knowledge.json" download>Open data</a> · <a href="docs/licenses.md">Licenses</a></span></footer>`;}
 
 function shell(){
- app.innerHTML=`<div class="app-shell"><aside class="sidebar" aria-label="Research navigation"><a class="brand" href="#atlas"><img class="brand-mark" src="favicon.svg" alt=""><span class="brand-text">Economics<br>Langlands<small>Open research architecture</small></span></a><div class="nav-caption">Explore & connect</div><nav>${nav.map(([id,label],i)=>`${i===4?'<div class="nav-separator"></div><div class="nav-caption">Test & evolve</div>':''}${i===8?'<div class="nav-separator"></div>':''}<button class="nav-link" data-route="${id}">${icon(id)}<span>${label}</span></button>`).join('')}</nav><div class="sidebar-bottom"><div class="sidebar-note"><strong>Built on explicit assumptions.</strong><p>Every result has a source, a scope and a path back to its foundations.</p></div><div class="sidebar-version"><span>Research preview</span><span>v${e(db.project.release)}</span></div></div></aside><div class="main-shell"><header class="topbar"><button class="mobile-menu" aria-label="Open navigation">${icon('menu')}</button><div class="breadcrumbs"><span class="crumb-root">Workspace</span><span class="crumb-root">/</span><strong id="breadcrumb">Research Atlas</strong></div><div class="top-actions"><label class="search-wrap">${icon('search')}<input id="global-search" type="search" placeholder="Search knowledge" aria-label="Search all research objects"><kbd>/</kbd></label>${getRepo()?`<a class="top-link source-link" href="${e(linkForRepo())}" target="_blank" rel="noopener">${icon('code')}Source</a>`:`<a class="top-link source-link" href="docs/deployment.md">${icon('code')}Source & deploy</a>`}<button class="button" data-route="community">Contribute</button></div></header><main id="main-content" class="main-content" tabindex="-1"></main></div></div>`;
+ app.innerHTML=`<div class="app-shell"><aside class="sidebar" aria-label="Research navigation"><a class="brand" href="#discover"><img class="brand-mark" src="favicon.svg" alt=""><span class="brand-text">Economics<br>Langlands<small>Open research architecture</small></span></a><div class="nav-caption">发现 · 连接 · 研究</div><nav>${nav.map(([id,label],i)=>`${i===6?'<div class="nav-separator"></div><div class="nav-caption">研究与复现实验</div>':''}${i===12?'<div class="nav-separator"></div>':''}<button class="nav-link" data-route="${id}">${icon(id)}<span>${label}</span></button>`).join('')}</nav><div class="sidebar-bottom"><div class="sidebar-note"><strong>从可追溯的知识开始。</strong><p>每个命题保留来源、假设与边界，每项贡献保留署名。</p></div><div class="sidebar-version"><span>Open research</span><span>v${e(db.project.release)}</span></div></div></aside><div class="main-shell"><header class="topbar"><button class="mobile-menu" aria-label="Open navigation">${icon('menu')}</button><div class="breadcrumbs"><span class="crumb-root">Workspace</span><span class="crumb-root">/</span><strong id="breadcrumb">Research Atlas</strong></div><div class="top-actions"><label class="search-wrap">${icon('search')}<input id="global-search" type="search" placeholder="Search knowledge" aria-label="Search all research objects"><kbd>/</kbd></label>${getRepo()?`<a class="top-link source-link" href="${e(linkForRepo())}" target="_blank" rel="noopener">${icon('code')}Source</a>`:`<a class="top-link source-link" href="docs/deployment.md">${icon('code')}Source & deploy</a>`}<button class="button" data-route="formalize">参与研究</button></div></header><main id="main-content" class="main-content" tabindex="-1"></main></div></div>`;
  document.querySelector('.mobile-menu').addEventListener('click',()=>document.querySelector('.sidebar').classList.toggle('open'));
  document.querySelector('#global-search').addEventListener('input',event=>{globalQuery=event.target.value.trim();renderMain();});
 }
 function heading(eyebrow,title,desc){return `<div class="page-heading"><div class="eyebrow">${e(eyebrow)}</div><h1>${e(title)}</h1><p>${e(desc)}</p></div>`;}
-function switchRoute(id){if(!nav.some(n=>n[0]===id))id='atlas';route=id;globalQuery='';document.querySelector('#global-search').value='';document.querySelector('.sidebar').classList.remove('open');if(location.hash!==`#${id}`)history.replaceState(null,'',`#${id}`);renderMain();window.scrollTo({top:0,behavior:'instant'});}
+function switchRoute(id){if(!nav.some(n=>n[0]===id))id='discover';route=id;globalQuery='';document.querySelector('#global-search').value='';document.querySelector('.sidebar').classList.remove('open');if(location.hash!==`#${id}`)history.replaceState(null,'',`#${id}`);renderMain();window.scrollTo({top:0,behavior:'instant'});}
 function renderMain(){
  const main=document.querySelector('#main-content');
  document.querySelectorAll('[data-route]').forEach(btn=>{const active=btn.dataset.route===route;btn.classList.toggle('active',active);if(btn.classList.contains('nav-link')){active?btn.setAttribute('aria-current','page'):btn.removeAttribute('aria-current');}});
  const title=nav.find(x=>x[0]===route)?.[1]||'Research Atlas';document.querySelector('#breadcrumb').textContent=globalQuery?'Search results':title;document.title=`Economics Langlands — ${title}`;
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
+ const workspaceRenderers={discover:renderDiscover,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm};
+ if(workspaceRenderers[route]||route==='formalize'){
+  main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
+  const context={esc:e,notify,download,repo:getRepo(),formal};
+  const task=route==='formalize'?loadCatalogue().then(catalogue=>host.isConnected&&renderFormalHub(host,{...context,catalogue})):workspaceRenderers[route](host,context);
+  Promise.resolve(task).catch(err=>{if(host.isConnected)host.innerHTML=`<section class="panel"><h2>此页面暂时无法加载</h2><p>${e(err.message)}</p><button class="button" data-route="discover">返回工作台</button></section>`;console.error(err);});
+  return;
+ }
  if(route==='atlas')renderAtlas(main);
  if(route==='axioms')renderCatalog(main);
  if(route==='transfer')renderTransfer(main);
@@ -117,11 +127,11 @@ document.addEventListener('click',event=>{
 });
 dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)){event.preventDefault();document.querySelector('#global-search')?.focus();}if(event.key==='Escape')document.querySelector('.sidebar')?.classList.remove('open');});
-window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(hash.startsWith('record/'))showRecord(hash.slice(7));else switchRoute(hash||'atlas');});
+window.addEventListener('hashchange',()=>{const hash=location.hash.slice(1);if(hash.startsWith('record/'))showRecord(hash.slice(7));else switchRoute(hash||'discover');});
 
 try{
  [db,emp,formal]=await Promise.all(['data/knowledge.json','data/empirical.json','data/formal-status.json'].map(loadJSON));
  const problems=validateDatabase(db);if(problems.length)throw new Error('Research database failed validation: '+problems.join('; '));
  try{buildInfo=await loadJSON('data/build-info.json');}catch{/* An unbuilt source preview has no fingerprints. */}
- records=db.records;index=indexRecords(records);shell();const hash=location.hash.slice(1);if(hash.startsWith('record/')){renderMain();showRecord(hash.slice(7));}else switchRoute(hash||'atlas');
+ records=db.records;index=indexRecords(records);shell();const hash=location.hash.slice(1);if(hash.startsWith('record/')){renderMain();showRecord(hash.slice(7));}else switchRoute(hash||'discover');
 }catch(err){app.innerHTML=`<main class="loading"><h1>The research workspace could not load.</h1><p>${e(err.message)}</p><p>Serve the built site over HTTP. You can still inspect the source records and research files.</p><a href="data/knowledge.json">Open the research database</a></main>`;console.error(err);}

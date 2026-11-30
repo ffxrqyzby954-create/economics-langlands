@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "checkedDate": "2026-11-30",
+  "scope": "Repository links and original descriptions. Listing is not installation, execution, or validation of an economic theorem.",
+  "tools": [
+    {"id":"mathlib4","name":"Mathlib 4","repository":"leanprover-community/mathlib4","url":"https://github.com/leanprover-community/mathlib4","license":"Apache-2.0","kind":"形式化数学库","summary":"复用测度、概率、序结构、拓扑和线性代数的已有 Lean 定义与引理。","boundary":"必须核对具体定理签名、导入路径和固定版本；存在某个数学引理不代表经济模型已经形式化。","documentation":"https://leanprover-community.github.io/mathlib4_docs/","source":"https://github.com/leanprover-community/mathlib4"},
+    {"id":"lean4","name":"Lean 4","repository":"leanprover/lean4","url":"https://github.com/leanprover/lean4","license":"Apache-2.0","kind":"证明助手与语言","summary":"把经济对象、量词和推理表达为可由内核检查的精确命题。","boundary":"内核验证给定形式命题的证明；经济含义、建模假设和形式表述之间的一致性仍需审核。","documentation":"https://lean-lang.org/","source":"https://github.com/leanprover/lean4"},
+    {"id":"quantecon","name":"QuantEcon.py","repository":"QuantEcon/QuantEcon.py","url":"https://github.com/QuantEcon/QuantEcon.py","license":"MIT","kind":"经济计算工具","summary":"为马尔可夫链、动态规划和数量经济模型提供可复用的 Python 计算组件。","boundary":"数值结果与近似误差需要单独核验；运行算法不构成定理证明。","documentation":"https://quanteconpy.readthedocs.io/en/latest/","source":"https://github.com/QuantEcon/QuantEcon.py"}
+  ]
+}

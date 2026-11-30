@@ -1,0 +1,83 @@
+name: Community Lean proof checks
+
+on:
+  pull_request:
+    paths:
+      - "formal/**"
+      - ".github/workflows/community-lean.yml"
+  workflow_dispatch:
+
+# Public fork contributions run with read-only permissions and no project secrets.
+# Do not replace this event with pull_request_target.
+permissions:
+  contents: read
+
+concurrency:
+  group: community-lean-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scoped-proof-check:
+    name: Scoped Lean check (${{ matrix.package }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - package: core
+            directory: formal
+            mathlib_cache: "false"
+          - package: mathlib
+            directory: formal/mathlib
+            mathlib_cache: "true"
+    steps:
+      - name: Read proposed source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Remove any report committed before this run
+        run: |
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          (Path('formal/artifacts') / (os.environ['PROOF_PACKAGE'] + '-check.json')).unlink(missing_ok=True)
+          PY
+        env:
+          PROOF_PACKAGE: ${{ matrix.package }}
+      - name: Install pinned Lean toolchain and build the scoped package
+        uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
+        with:
+          lake-package-directory: ${{ matrix.directory }}
+          auto-config: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: ${{ matrix.mathlib_cache }}
+          use-github-cache: "false"
+      - name: Compile and audit the explicitly listed theorem dependencies
+        run: python3 formal/check_formal.py --package "$PROOF_PACKAGE"
+        env:
+          PROOF_PACKAGE: ${{ matrix.package }}
+      - name: Explain audit scope
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          package = os.environ['PROOF_PACKAGE']
+          report = Path('formal/artifacts') / f'{package}-check.json'
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              out.write('## Scope of this run\n\n')
+              out.write('Only declarations listed in the corresponding AxiomAudit.lean are audited. ')
+              out.write('This workflow does not automatically formalize a natural-language economic claim. ')
+              out.write('New declarations require a reviewed definition, build import and audit-list update.\n\n')
+              if report.exists():
+                  data = json.loads(report.read_text())
+                  out.write('```json\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n```\n')
+              else:
+                  out.write('No fresh audit report was produced; inspect the build logs.\n')
+          PY
+        env:
+          PROOF_PACKAGE: ${{ matrix.package }}
+
