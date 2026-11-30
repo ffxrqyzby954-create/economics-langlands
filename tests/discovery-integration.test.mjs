@@ -5,6 +5,7 @@ import {parseWorkspaceHash,workspaceHref} from '../src/route-core.mjs';
 import {SPACES,ROUTES,spaceFor,renderDiscover,renderSpace} from '../src/workspace-navigation.mjs';
 import {sourceContract,createDossier,reviseDossier,publicDossier,CONSTRAINT_KINDS} from '../src/transfer-core.mjs';
 import {proposalFromDossier,proposalMarkdown,normalizeProposal,normalizeExchangeIssue,taskState,filterTasks} from '../src/exchange-core.mjs';
+import {evaluateReserveInformation} from '../src/reserve-information-core.mjs';
 
 test('paper, radar question and dossier IDs survive shareable workspace navigation',()=>{
   const source='LOCAL-PAPER-信息 & incentives / 1';
@@ -19,6 +20,25 @@ test('paper, radar question and dossier IDs survive shareable workspace navigati
   assert.deepEqual({...exchange.params},{project:'reserve-information',task:'MODEL-001',dossier:'D-2026-01'});
   assert.equal(parseWorkspaceHash('#radar').route,'radar');
   assert.equal(parseWorkspaceHash('').route,'discover');
+});
+
+test('capital experiment links preserve all inputs, including the uppercase loss scale',()=>{
+  for(const input of [
+    {p:.2,H:200,b:.2,epsilon:5,q:.8,c:0},
+    {p:.37,H:237.5,b:.23,epsilon:0,q:.91,c:.07},
+    {p:0,H:0,b:0,epsilon:0,q:1,c:0}
+  ]) {
+    const link=workspaceHref('reserve-info',{tab:'experiment',...input});
+    const parsed=parseWorkspaceHash(link);
+    assert.equal(parsed.route,'reserve-info');
+    assert.equal(parsed.params.tab,'experiment');
+    const restored=Object.fromEntries(Object.keys(input).map(key=>[key,Number(parsed.params[key])]));
+    assert.deepEqual(restored,input);
+    assert.equal(workspaceHref(parsed.route,parsed.params),link);
+  }
+  const parsed=parseWorkspaceHash('#reserve-info?tab=experiment&p=0.2&H=200&b=0.2&epsilon=5&q=0.8&c=0');
+  const parameters=Object.fromEntries(Object.entries(parsed.params).filter(([key])=>key!=='tab').map(([key,value])=>[key,Number(value)]));
+  assert.equal(evaluateReserveInformation(parameters).capital,150);
 });
 
 test('routing cannot become an external redirect or mutate the parameter object prototype',()=>{
