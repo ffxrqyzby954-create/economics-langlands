@@ -7,7 +7,7 @@
     "date": "2026-11-30",
     "language": "en",
     "repository": "ffxrqyzby954-create/economics-langlands",
-    "pagesUrl": null,
+    "pagesUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/",
     "aiDisclosure": "Zhouding Liu supplied the research objective and constraints. An OpenAI assistant drafted code, exposition, literature synthesis and computational checks. No independent human peer review or external user study is claimed.",
     "publicationScope": "This prototype contains new implementation and a self-contained classical demonstration. The private Langlands research manuscript is not redistributed."
   },

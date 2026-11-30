@@ -16,11 +16,18 @@ results, derived observations, implementation work, and open obligations.
 
 The public source repository is connected at
 [ffxrqyzby954-create/economics-langlands](https://github.com/ffxrqyzby954-create/economics-langlands).
-The application now links contributions, issue drafts, and pull-request review to
-that repository. **GitHub Pages is configured to use GitHub Actions and is awaiting
-its first deployment workflow run.** Deployment and public access remain unverified.
-No public Pages URL is asserted, and `project.pagesUrl` remains `null` until the
-deployment and its returned URL are verified.
+The application links contributions, issue drafts, and pull-request review to
+that repository. **The first GitHub Pages deployment succeeded**, and the full
+Research Atlas loaded successfully in a browser at:
+
+[Open Economics Langlands](https://ffxrqyzby954-create.github.io/economics-langlands/)
+
+The successful [Pages run](https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064184) and
+[research checks](https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064360)
+both correspond to source commit `8bb4bc0f8a2907c56949f106302773c8f9e5badd`.
+The research database records this verified Pages URL. Anonymous HTTP requests
+for the page, application module, knowledge database, and dataset all returned
+HTTP 200 with bytes matching that initial deployed build.
 
 ## Explore the research
 
@@ -106,16 +113,24 @@ guide priorities; they do not establish mathematical truth.
 
 ## GitHub Pages
 
-The deployment workflow builds the static artifact and supports a push to `main`
-or a manual run. **Settings → Pages → Source → GitHub Actions** has been saved
-for the connected repository. The first deployment workflow has not yet run.
-Any required Actions permissions and environment approval rules still apply.
-For independent deployments, see [deployment instructions](docs/deployment.md).
+The connected repository uses **Settings → Pages → Source → GitHub Actions**.
+Its first deployment completed successfully on 30 November 2026. The published
+site is [Economics Langlands](https://ffxrqyzby954-create.github.io/economics-langlands/); the full atlas was loaded successfully in
+a browser after publication. Python HTTP requests without supplied Cookie or
+Authorization headers also retrieved `/`, `app.mjs`, `data/knowledge.json`, and
+`empirical/macrodata.csv` with HTTP 200 and bytes matching the initial build.
+These observations establish access from the tested environment, not a guarantee
+for every network.
 
-GitHub Pages publication is pending. Use the actual successful Actions deployment
-and verified returned URL as the publication record. The research database already
-contains the verified owner/repository; its Pages URL is intentionally unset.
-The deployment instructions do not themselves establish a successful deployment.
+- Published source: [`8bb4bc0f8a2907c56949f106302773c8f9e5badd`](https://github.com/ffxrqyzby954-create/economics-langlands/commit/8bb4bc0f8a2907c56949f106302773c8f9e5badd).
+- [Pages deployment run 46424064184](https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064184): completed, success.
+- [Research checks run 46424064360](https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064360): completed, success.
+- Machine-readable publication record: [research/github-publication.json](research/github-publication.json).
+
+The workflow builds the static artifact on pushes to `main` and supports manual
+runs. For independent deployments, see [deployment instructions](docs/deployment.md).
+The successful website deployment does not constitute a Lean compilation or
+independent mathematical review.
 
 ## Attribution and research status
 

@@ -103,3 +103,42 @@ On this distribution, `npm run validate` passed for all 29 records, version pins
 citations and acyclic dependencies; `npm run build` completed successfully. No
 additional mathematical tests were run for these publication-metadata changes.
 The previous research and verification record remains unchanged.
+
+
+## 2026-11-30 — First GitHub Pages deployment verified
+
+This entry supersedes the preceding pending-publication checkpoint, which is
+retained as a chronological record. The first actual GitHub Pages deployment
+completed successfully for source commit `8bb4bc0f8a2907c56949f106302773c8f9e5badd`.
+The GitHub API confirmed both workflow results:
+
+- Pages deployment: https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064184 — completed, success.
+- Research checks: https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064360 — completed, success.
+
+The publishing agent opened https://ffxrqyzby954-create.github.io/economics-langlands/ in the browser and observed the full Research
+Atlas load successfully. The current README and `project.pagesUrl` now record
+that exact URL. This resolves the GitHub Pages publication obligation; it does
+not assert that the separate hosted-preview access issue was repaired.
+
+The reproducible publication details are in `github-publication.json`. At this
+checkpoint, no anonymous HTTP access test has been recorded. Successful Pages
+deployment and research checks are not a Lean compilation: `lean_compiled`
+remains false. No independent peer review or external user validation is implied.
+
+The metadata update preserves all previous research results and checkpoints.
+Only metadata, publication documentation, and this chronological log were changed.
+
+
+### 2026-11-30 — Anonymous HTTP access verified for the initial deployment
+
+After the browser verification checkpoint, the publishing agent used Python
+`urllib` with no supplied Cookie or Authorization headers to request `/`,
+`app.mjs`, `data/knowledge.json`, and `empirical/macrodata.csv` from the verified
+GitHub Pages origin. All four requests returned HTTP 200. Their bytes exactly
+matched the built artifact for initial source commit
+`8bb4bc0f8a2907c56949f106302773c8f9e5badd`, before this local metadata update.
+No response contained the reported login-gate marker.
+
+This verifies anonymous access from the tested environment. It is not a guarantee
+for all world networks or an assertion that a later, unpublished metadata update
+has already been deployed. `github-publication.json` records this scope.

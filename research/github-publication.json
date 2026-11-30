@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "verified_date": "2026-11-30",
+  "repository": "https://github.com/ffxrqyzby954-create/economics-langlands",
+  "pages_url": "https://ffxrqyzby954-create.github.io/economics-langlands/",
+  "source_commit": "8bb4bc0f8a2907c56949f106302773c8f9e5badd",
+  "source_commit_url": "https://github.com/ffxrqyzby954-create/economics-langlands/commit/8bb4bc0f8a2907c56949f106302773c8f9e5badd",
+  "pages_workflow": {
+    "run_id": 46424064184,
+    "url": "https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064184",
+    "status": "completed",
+    "conclusion": "success",
+    "verification_source": "GitHub API; reported by the publishing agent"
+  },
+  "research_checks_workflow": {
+    "run_id": 46424064360,
+    "url": "https://github.com/ffxrqyzby954-create/economics-langlands/actions/runs/46424064360",
+    "status": "completed",
+    "conclusion": "success",
+    "verification_source": "GitHub API; reported by the publishing agent"
+  },
+  "browser_verification": {
+    "url": "https://ffxrqyzby954-create.github.io/economics-langlands/",
+    "loaded": true,
+    "observed_content": "Full Research Atlas",
+    "verification_source": "Publishing agent browser observation"
+  },
+  "anonymous_http_verification": {
+    "status": "passed",
+    "verified": true,
+    "verified_source_commit": "8bb4bc0f8a2907c56949f106302773c8f9e5badd",
+    "client": "Python urllib",
+    "supplied_cookie_header": false,
+    "supplied_authorization_header": false,
+    "requests": [
+      {
+        "path": "/",
+        "http_status": 200,
+        "bytes_match_initial_deployment_build": true,
+        "login_gate_marker_present": false
+      },
+      {
+        "path": "app.mjs",
+        "http_status": 200,
+        "bytes_match_initial_deployment_build": true,
+        "login_gate_marker_present": false
+      },
+      {
+        "path": "data/knowledge.json",
+        "http_status": 200,
+        "bytes_match_initial_deployment_build": true,
+        "login_gate_marker_present": false
+      },
+      {
+        "path": "empirical/macrodata.csv",
+        "http_status": 200,
+        "bytes_match_initial_deployment_build": true,
+        "login_gate_marker_present": false
+      }
+    ],
+    "comparison_scope": "Initial 8bb4bc0 deployment compared with the dist snapshot before this local publication-metadata update",
+    "verification_source": "Publishing agent anonymous HTTP observations",
+    "qualification": "These requests establish access from the tested environment; they do not guarantee access from all networks."
+  },
+  "formal_verification": {
+    "lean_compiled": false,
+    "note": "No successful Lean compiler run is claimed by this publication record."
+  },
+  "scope": "Verified source publication, successful GitHub workflows, observed browser load, and anonymous HTTP checks of four deployed paths; no claim of independent human peer review or external user validation."
+}
