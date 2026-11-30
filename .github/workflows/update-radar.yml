@@ -10,6 +10,7 @@ on:
     paths:
       - "scripts/update_radar.py"
       - "data/radar-sources.json"
+      - "data/radar-curated.json"
       - ".github/workflows/update-radar.yml"
 
 permissions:

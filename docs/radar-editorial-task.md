@@ -18,7 +18,7 @@ GitHub Actions 的 `update-radar.yml` 批量发现 NBER、SSRN 文献，并对�
 6. 以自己的中文概括新增条目的 `statement` / `title`，记录原论文标题、作者、年份、DOI/来源链接、证据版本、定位、领域和匹配工具。状态使用 `author_open_statement`。只有直接读到公开原始来源或作者版本时，才将 `reviewStatus` 设为 `source_checked`；只有搜索索引摘段则仍为 `needs_review`。来源核对不能表示人类同行评审、当前世界未解或证明完成。`reviewNote` 明确写 AI 辅助来源核对及其范围。父论文书目信息使用现有 `parent` 结构，所有条目保留 `currentOpenStatus: not_reviewed`。
 7. DOI/父论文/问题 ID 去重。缺失 DOI 时保留空值，用规范来源 URL 生成不同论文的 ID，不能把空 DOI 当共同 ID。已收录论文原则上只保存一条短原文证据，新增不同问题须共同服从同一来源的总引用字数上限。对确认属于“本文已回答”的自动误判，在 `excludedQuestions` 记录问题 `id`、`reason`、`reviewedAt`、`reviewedBy`、`evidenceUrl`，保留父论文，以便后续同步持续排除该问题。
 8. 相同题名、同一作者集合、相同问题摘句但不同 DOI 的记录，应先核对是否重复方向；确认可合并展示时，将重复问题记入 `excludedQuestions`，设置 `kind: duplicate_record`、`duplicateOf: 保留的问题ID`，并保留其 `evidenceUrl` 和父论文。重复问题不算开放状态误判。将新证据写入 `data/radar-curated.json`，再按 `scripts/update_radar.py --merge-curated-only` 合并到公开雷达。保留旧来源失败记录与 lastSuccessfulAt，不能把“合并”时间伪装成“源抓取”时间。
-9. 运行雷达 Python 测试、目录校验和构建。对确实有新内容或错误修正的数据做小范围提交，推送 main，并检查对应 Pages 发布成功。没有实质更新时不制造空提交。
+9. 运行雷达 Python 测试、目录校验和构建。对确实有新内容或错误修正的数据做小范围提交，推送 main。提交只需包含较小的 `data/radar-curated.json`（以及确实需要的来源说明），无需经连接器传输整个生成快照。此文件的更新会触发 `update-radar.yml`，由 GitHub 自动合并、提交完整 `data/problem-radar.json` 并发布。必须检查对应同步和 Pages 发布成功，不能仅凭编辑文件提交成功就宣称网站已更新。没有实质更新时不制造空提交。
 10. 无须逐次请求用户批准例行数据更新。遇到授权失效或发布受阻时保留工作并准确说明；不要生成“已经更新”的消息。
 
 ## 提交与沟通
