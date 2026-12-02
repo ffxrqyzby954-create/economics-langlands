@@ -4,20 +4,20 @@ import {parseRepositoryURL} from './community-core.mjs';
 export const EXCHANGE_DRAFT_KEY = 'el-exchange-drafts-v1';
 export const EXCHANGE_CACHE_KEY = 'el-exchange-public-cache-v1';
 export const ROLES = [
-  {id:'economic-model',name:'经济模型',person:'理论经济学家',icon:'axioms'},
-  {id:'mathematics',name:'数学证明',person:'数学研究者',icon:'transfer'},
-  {id:'formalization',name:'Lean 形式化',person:'形式化贡献者',icon:'proof'},
-  {id:'software',name:'算法与工具',person:'软件开发者',icon:'code'},
-  {id:'empirical',name:'真实数据',person:'实证研究者',icon:'empirical'},
-  {id:'practice',name:'制度反馈',person:'行业实践者',icon:'feedback'}
+  {id:'economic-model',name:'Economic model',person:'Theoretical economist',icon:'axioms'},
+  {id:'mathematics',name:'Mathematical proof',person:'Mathematical researcher',icon:'transfer'},
+  {id:'formalization',name:'Lean formalization',person:'Formalization contributor',icon:'proof'},
+  {id:'software',name:'Algorithms and tools',person:'Software developer',icon:'code'},
+  {id:'empirical',name:'Empirical data',person:'Empirical researcher',icon:'empirical'},
+  {id:'practice',name:'Institutional feedback',person:'Industry practitioner',icon:'feedback'}
 ];
 export const EVIDENCE_LABELS = {
-  'economic-model-and-boundary-examples':'模型与边界例',
-  'mathematical-proof-or-counterexample':'数学证明或反例',
-  'scoped-formal-proof':'有范围的形式化证明',
-  'reproducible-implementation':'可复现实现',
-  'empirical-diagnostic':'经验诊断',
-  'institutional-feedback':'制度反馈'
+  'economic-model-and-boundary-examples':'Model and boundary cases',
+  'mathematical-proof-or-counterexample':'Mathematical proof or counterexample',
+  'scoped-formal-proof':'Scoped formal proof',
+  'reproducible-implementation':'Reproducible implementation',
+  'empirical-diagnostic':'Empirical diagnostic',
+  'institutional-feedback':'Institutional feedback'
 };
 const text=(value,max=12000)=>typeof value==='string'?value.trim().slice(0,max):'';
 const handle=value=>/^[A-Za-z0-9][A-Za-z0-9-]{0,38}$/.test(String(value||''))?String(value):'';
@@ -42,27 +42,27 @@ function scopedGitHubURL(value,repo,kind) {
  * Only repository-owned data is eligible. Local drafts use a separate schema.
  */
 export function taskAcceptance(task,registry,seen=new Set()) {
-  if(seen.has(task?.id))return {accepted:false,reasons:['上游依赖存在循环'],meaning:'验收需要无环依赖。'};
+  if(seen.has(task?.id))return {accepted:false,reasons:['Upstream dependency cycle'],meaning:'Acceptance requires acyclic dependencies.'};
   const path=new Set(seen);path.add(task?.id);
   const reasons=[]; const review=task?.review;
-  if(task?.status!=='accepted')return {accepted:false,reasons:['尚无仓库验收记录'],meaning:'验收只针对列出的交付物和版本。'};
-  if(review?.recordOrigin!=='repository-maintainer-review')reasons.push('缺少仓库维护者审阅记录');
-  if(!handle(review?.reviewedBy)||!registry?.maintainers?.includes(review.reviewedBy))reasons.push('复核者不在已发布维护者名单中');
-  if(!scopedGitHubURL(review?.reviewUrl,registry?.repository,'review'))reasons.push('缺少可追溯的 GitHub PR review 链接');
-  if(review?.decision!=='accepted'||review?.taskVersion!==task?.version)reasons.push('验收决定与当前任务版本不一致');
-  if(!validDate(review?.reviewedAt))reasons.push('缺少有效审阅时间');
-  if(!/^[a-f0-9]{40}$/i.test(review?.artifactCommit||'')||!scopedGitHubURL(review?.artifactUrl,registry?.repository,'commit')||!String(review?.artifactUrl||'').endsWith(review?.artifactCommit||'INVALID'))reasons.push('缺少固定版本的交付物');
+  if(task?.status!=='accepted')return {accepted:false,reasons:['No repository acceptance record'],meaning:'Acceptance applies to the listed artifacts and versions.'};
+  if(review?.recordOrigin!=='repository-maintainer-review')reasons.push('Missing review by a repository maintainer');
+  if(!handle(review?.reviewedBy)||!registry?.maintainers?.includes(review.reviewedBy))reasons.push('Reviewer is absent from the published maintainer list');
+  if(!scopedGitHubURL(review?.reviewUrl,registry?.repository,'review'))reasons.push('Missing traceable GitHub pull request review');
+  if(review?.decision!=='accepted'||review?.taskVersion!==task?.version)reasons.push('Acceptance decision does not match the current task version');
+  if(!validDate(review?.reviewedAt))reasons.push('Missing valid review date');
+  if(!/^[a-f0-9]{40}$/i.test(review?.artifactCommit||'')||!scopedGitHubURL(review?.artifactUrl,registry?.repository,'commit')||!String(review?.artifactUrl||'').endsWith(review?.artifactCommit||'INVALID'))reasons.push('Missing pinned artifact');
   const expected=(Array.isArray(task?.acceptanceCriteria)?task.acceptanceCriteria:[]).map(x=>x?.id).filter(x=>typeof x==='string'&&x.length);
-  if(!expected.length||!Array.isArray(review?.addressedCriteria)||new Set(review.addressedCriteria).size!==expected.length||review.addressedCriteria.length!==expected.length||expected.some(id=>!review.addressedCriteria.includes(id)))reasons.push('验收条件未全部逐项覆盖');
+  if(!expected.length||!Array.isArray(review?.addressedCriteria)||new Set(review.addressedCriteria).size!==expected.length||review.addressedCriteria.length!==expected.length||expected.some(id=>!review.addressedCriteria.includes(id)))reasons.push('Some acceptance criteria are unaddressed');
   const contributions=Array.isArray(task?.contributions)?task.contributions:[];
-  if(!contributions.length||contributions.some(c=>!text(c?.name,160)||!text(c?.role,160)||!safeEvidenceURL(c?.artifactUrl)||!text(c?.disclosure,2000)))reasons.push('缺少完整贡献归属与交付物链接');
+  if(!contributions.length||contributions.some(c=>!text(c?.name,160)||!text(c?.role,160)||!safeEvidenceURL(c?.artifactUrl)||!text(c?.disclosure,2000)))reasons.push('Missing full credit and artifact links');
   const dependencyVersions=review?.dependencyVersions||{};
   for(const id of Array.isArray(task?.dependencies)?task.dependencies:[]) {
     const dep=registry?.tasks?.find(t=>t.id===id);
-    if(!dep||dependencyVersions[id]!==dep.version)reasons.push(`上游 ${id} 版本未固定或已变化`);
-    else if(!taskAcceptance(dep,registry,path).accepted)reasons.push(`上游 ${id} 尚未验收`);
+    if(!dep||dependencyVersions[id]!==dep.version)reasons.push(`Upstream task ${id} has changed or is unpinned`);
+    else if(!taskAcceptance(dep,registry,path).accepted)reasons.push(`Upstream task ${id} awaits acceptance`);
   }
-  return {accepted:reasons.length===0,reasons,meaning:'仓库审阅记录对指定版本交付物的验收；不代表任何未列明经济命题已被证明。'};
+  return {accepted:reasons.length===0,reasons,meaning:'The repository review accepts the specified artifact at the stated version. Each additional claim requires its own proof and review.'};
 }
 
 export function validateExchange(registry) {
@@ -96,13 +96,13 @@ export function taskState(task,registry,issue=null) {
   issue=taskIssue(task,issue);
   const acceptance=taskAcceptance(task,registry);
   const waitingFor=(task.dependencies||[]).filter(id=>{const dep=registry.tasks.find(t=>t.id===id);return !dep||!taskAcceptance(dep,registry).accepted;});
-  if(acceptance.accepted) return {id:'accepted',label:'已记录验收',color:'green',waitingFor,acceptance};
-  if(task.status==='accepted')return {id:'review-required',label:'需要重新验收',color:'amber',waitingFor,acceptance};
-  if(task.status==='in-review')return {id:'in-review',label:'交付物待审阅',color:'blue',waitingFor,acceptance};
-  if(task.status==='needs-revision')return {id:'needs-revision',label:'待修订',color:'amber',waitingFor,acceptance};
-  if(issue?.state==='closed')return {id:'discussion-closed',label:'讨论已关闭 · 未验收',color:'amber',waitingFor,acceptance};
-  if(issue?.assignees?.length||task.status==='claimed')return {id:'claimed',label:'已有参与者',color:'blue',waitingFor,acceptance};
-  return {id:'open',label:'开放参与',color:'green',waitingFor,acceptance};
+  if(acceptance.accepted) return {id:'accepted',label:'Acceptance recorded',color:'green',waitingFor,acceptance};
+  if(task.status==='accepted')return {id:'review-required',label:'Revalidation required',color:'amber',waitingFor,acceptance};
+  if(task.status==='in-review')return {id:'in-review',label:'Artifact awaiting review',color:'blue',waitingFor,acceptance};
+  if(task.status==='needs-revision')return {id:'needs-revision',label:'Needs revision',color:'amber',waitingFor,acceptance};
+  if(issue?.state==='closed')return {id:'discussion-closed',label:'Discussion closed, acceptance pending',color:'amber',waitingFor,acceptance};
+  if(issue?.assignees?.length||task.status==='claimed')return {id:'claimed',label:'Claimed',color:'blue',waitingFor,acceptance};
+  return {id:'open',label:'Open to contributors',color:'green',waitingFor,acceptance};
 }
 
 export function filterTasks(registry,{role='all',query='',project='all',state='all',issues=[]}={}) {
@@ -124,35 +124,35 @@ export function normalizeExchangeIssue(raw,repo) {
 }
 
 export function taskIssueMarkdown(task,project) {
-  return `# ${task.id} · ${task.title}\n\n项目：${project.title} (${project.id} v${project.version})\n任务版本：${task.version}\n状态：${task.status==='in-review'?'已有交付物，等待独立审阅':'公开研究任务；请查看网站中的当前状态与验收范围'}。\n\n## 经济问题\n\n${project.question}\n\n## 独立交付物\n\n${task.deliverable}\n\n## 工作范围\n\n${task.summary}\n\n## 验收条件\n\n${task.acceptanceCriteria.map(c=>`- [ ] ${c.id}: ${c.text}`).join('\n')}\n\n## 上游接口\n\n${task.dependencies.length?task.dependencies.map(id=>`- ${id}`).join('\n'):'无；本任务确定其他任务使用的模型接口。'}\n\n可先准备材料；正式验收须固定所依赖的模型、命题或代码版本。\n\n## 贡献与复核\n\n请引用本任务 ID，说明计划或提交成果、贡献角色、来源、复现路径及 AI 使用情况。认领不授予独占权，议题关闭不代表数学证明成立。\n\n贡献署名随实际交付物记录；模型、证明、形式化、代码、数据和实践反馈分别归属。\n\n原始方向：用户提出。任务拆解与验收接口：OpenAI assistant 辅助整理。科学成果以实际交付物及审阅范围为准。\n\n## 现有交付物\n\n${task.contributions?.length?task.contributions.map(c=>`- ${c.name} · ${c.role}: ${c.artifactUrl}\n  ${c.disclosure}`).join('\n'):'尚无已登记交付物。'}\n`;
+  return `# ${task.id} · ${task.title}\n\nProject: ${project.title} (${project.id} v${project.version})\nTask version: ${task.version}\nStatus: ${task.status==='in-review'?'Artifact available for independent review':'Public research task. See the website for current status and scope'}.\n\n## Economic question\n\n${project.question}\n\n## Standalone deliverable\n\n${task.deliverable}\n\n## Scope\n\n${task.summary}\n\n## Acceptance criteria\n\n${task.acceptanceCriteria.map(c=>`- [ ] ${c.id}: ${c.text}`).join('\n')}\n\n## Upstream dependencies\n\n${task.dependencies.length?task.dependencies.map(id=>`- ${id}`).join('\n'):'This task defines the model used by the other tasks.'}\n\nPreparation can begin now. Acceptance requires pinned versions of the model, statement, and code dependencies.\n\n## Contribution and review\n\nCite this task ID. Describe the planned or completed work, your role, sources, how to reproduce it, and any AI use. Multiple contributors can take part. A mathematical proof requires review of the argument.\n\nCredit the contributors to each artifact, including the model, proof, formalization, code, data, and practice review.\n\nThe project owner proposed the research direction. An OpenAI assistant helped define the tasks and criteria. Scientific claims are scoped to the artifacts and their review.\n\n## Existing artifacts\n\n${task.contributions?.length?task.contributions.map(c=>`- ${c.name} · ${c.role}: ${c.artifactUrl}\n  ${c.disclosure}`).join('\n'):'No artifacts registered yet.'}\n`;
 }
 
 export function issueDraft(repo,{kind='project',title='',body=''}) {
   const fullName=parseRepositoryURL(`https://github.com/${repo}`).fullName;
-  if(!['project','contribution','task'].includes(kind))throw new Error('Invalid issue kind.');
+  if(!['project','contribution','task','idea'].includes(kind))throw new Error('Invalid issue kind.');
   const fullBody=String(body);const url=new URL(`https://github.com/${fullName}/issues/new`);
   url.searchParams.set('title',`[EL:${kind}] ${text(title,200)}`);url.searchParams.set('body',fullBody);
   let truncated=false;
-  if(url.href.length>7500){truncated=true;url.searchParams.set('body','请将网站导出的完整研究草稿粘贴到这里，或附上导出的文件。\n\n状态：公开提案，尚未验收。\n请保留任务 ID、贡献归属、验收条件、来源和 AI 披露。');}
+  if(url.href.length>7500){truncated=true;url.searchParams.set('body','Paste the complete draft exported from the website or attach the exported file.\n\nStatus: public proposal awaiting review.\nInclude relevant sources, credit, and AI disclosure.');}
   return {url:url.href,fullBody,truncated};
 }
 
 export function contributionMarkdown(task,project,fields={}) {
-  const mode=fields.mode==='submit'?'提交交付物':'申请参与 / 认领';
+  const mode=fields.mode==='submit'?'Submit an artifact':'Apply to contribute';
   const criteria=task.acceptanceCriteria.map(c=>`${c.id}: ${c.text}`).join('\n');
-  return `# ${mode} · ${task.id}\n\n项目：${project.title} (${project.id} v${project.version})\n任务：${task.title} (${task.id} v${task.version})\n关联任务：${task.issue?.url||'待维护者关联任务议题'}\n\n## 贡献归属\n\n姓名 / GitHub：${text(fields.name,160)||'待填写'}\n角色：${ROLES.find(r=>r.id===task.role)?.name||task.role}\n\n## 计划或交付物\n\n${text(fields.summary)||'待填写'}\n\n## 证据与复现路径\n\n${text(fields.artifact)||'认领阶段尚无交付物'}\n\n## 验收条件逐项回应\n\n${text(fields.criteria)||criteria}\n\n## 来源与 AI 使用披露\n\n${text(fields.disclosure)||'待填写'}\n\n## 审阅边界\n\n本议题是贡献请求，不是验收记录。请维护者按任务版本核对交付物和证据范围，并在合并后的仓库记录中署名与记录版本。共同贡献允许多人参与；任何既有成果的原始归属应保留。\n`;
+  return `# ${mode} · ${task.id}\n\nProject: ${project.title} (${project.id} v${project.version})\nTask: ${task.title} (${task.id} v${task.version})\nRelated task: ${task.issue?.url||'Awaiting a link from a maintainer'}\n\n## Credit\n\nName or GitHub handle: ${text(fields.name,160)||'To be completed'}\nRole: ${ROLES.find(r=>r.id===task.role)?.name||task.role}\n\n## Plan or artifact\n\n${text(fields.summary)||'To be completed'}\n\n## Evidence and reproduction\n\n${text(fields.artifact)||'Artifact pending at the claiming stage'}\n\n## Response to each acceptance criterion\n\n${text(fields.criteria)||criteria}\n\n## Sources and AI disclosure\n\n${text(fields.disclosure)||'To be completed'}\n\n## Scope of review\n\nMaintainers should review the artifact and evidence against the task version and record credit and versions in the repository. Multiple contributors can participate. Preserve attribution for prior work.\n`;
 }
 
 export function proposalTasks(title,selected=ROLES.map(r=>r.id)) {
   const templates={
-    'economic-model':['定义经济机制与模型','写清参与者、时序、状态、可行域与全部经济约束。','模型定义完整，包含全部量词和边界例；原始来源可追溯。'],
-    mathematics:['提出可审阅的定理与反例边界','把经济洞见转成含完整条件的命题，并提供逐步证明或反例。','证明义务逐项偿付；不能以数值例或共同工具标签替代证明。'],
-    formalization:['核对并形式化一个明确命题','对照自然语言与 Lean 定义，形式化已经审阅的命题。','固定工具链和源码版本；CI 成功，验收范围无 sorry，公理审计与语义复核完整。'],
-    software:['实现可复现算法与工具','实现已约定的模型，并展示输入、策略、约束残差与输出。','手算基准一致，异常与不可行输入有诊断；代码、依赖、命令及输出可复现。'],
-    empirical:['将模型接到真实数据','定义模型变量到数据的映射，固定样本划分与评估标准。','数据来源和许可清楚；无信息泄漏，报告不确定性及失效情形；经验结果与数学结论分开。'],
-    practice:['检查制度适用性与实践反馈','从真实制度与业务时序出发，找出模型遗漏的约束。','标明适用对象、规则日期、公开来源及具体模型修订建议；个人经验单独标记。']
+    'economic-model':['Define the economic mechanism and model','Specify actors, timing, states, feasible sets, and economic constraints.','Specify a complete model with quantifiers and boundary cases. Cite traceable original sources.'],
+    mathematics:['State a reviewable theorem and its boundary cases','Specify the assumptions and provide a step-by-step proof or counterexample.','Discharge each proof obligation with an argument. Label numerical examples and shared tools as supporting evidence.'],
+    formalization:['Check and formalize a precise statement','Compare the natural-language and Lean definitions and formalize the reviewed statement.','Pin the toolchain and sources, pass CI without sorry in scope, and complete the axiom and semantic audits.'],
+    software:['Implement a reproducible algorithm','Implement the agreed model and show inputs, policies, constraint residuals, and outputs.','Match a hand-calculated benchmark. Diagnose invalid or infeasible inputs. Supply code, dependencies, commands, and outputs.'],
+    empirical:['Connect the model to observed data','Map model variables to data and pin the sample split and evaluation criteria.','Document sources and permissions. Prevent data leakage and report uncertainty and failures. Identify which conclusions are empirical.'],
+    practice:['Review institutional fit and practical feedback','Use actual institutional rules and timing to identify missing constraints.','Name the applicable institutions, rule dates, public sources, and proposed model revisions. Label personal experience.']
   };
-  return selected.filter(id=>templates[id]).map((role,index)=>({id:`LOCAL-TASK-${index+1}`,role,title:templates[role][0],scope:`围绕“${text(title,160)}”：${templates[role][1]}`,acceptance:templates[role][2],obligationIds:[]}));
+  return selected.filter(id=>templates[id]).map((role,index)=>({id:`LOCAL-TASK-${index+1}`,role,title:templates[role][0],scope:`For “${text(title,160)}”, ${templates[role][1]}`,acceptance:templates[role][2],obligationIds:[]}));
 }
 
 function transferSnapshot(value) {
@@ -175,17 +175,17 @@ export function normalizeProposal(value={}) {
 }
 
 export function proposalFromDossier(dossier) {
-  const title=dossier.target?.title||'定理迁移研究提案';const tasks=proposalTasks(title);
+  const title=dossier.target?.title||'Theorem transfer proposal';const tasks=proposalTasks(title);
   const proofTask=tasks.find(t=>t.role==='mathematics');
   proofTask.obligationIds=(dossier.obligations||[]).map(o=>o.id);
-  proofTask.scope=`对源定理 ${dossier.source?.id||''} v${dossier.source?.version||''} 到目标模型的映射逐项给出证据。${dossier.target?.question||dossier.target?.statement||''}`;
-  return normalizeProposal({title,question:dossier.target?.question||dossier.target?.statement||dossier.question?.title||'',scope:`源定理：${dossier.source?.title||''}\n目标领域：${dossier.target?.domain||''}\n来源档案保持原有的未解决证明义务。`,sources:[dossier.source?.sourceUrl,dossier.question?.sourceUrl].filter(Boolean).join('\n'),domains:dossier.target?.domain||'',sourceDossierId:dossier.id,sourceDossierVersion:dossier.version,sourceQuestionId:dossier.question?.id,sourceTheoremId:dossier.source?.id,sourceTheoremVersion:dossier.source?.version,transferContract:{source:dossier.source,target:dossier.target},obligations:dossier.obligations||[],tasks});
+  proofTask.scope=`Provide evidence for each step mapping the source theorem ${dossier.source?.id||''} v${dossier.source?.version||''} to the target model.${dossier.target?.question||dossier.target?.statement||''}`;
+  return normalizeProposal({title,question:dossier.target?.question||dossier.target?.statement||dossier.question?.title||'',scope:`Source theorem: ${dossier.source?.title||''}\nTarget field: ${dossier.target?.domain||''}\nThe original dossier retains its unresolved proof obligations.`,sources:[dossier.source?.sourceUrl,dossier.question?.sourceUrl].filter(Boolean).join('\n'),domains:dossier.target?.domain||'',sourceDossierId:dossier.id,sourceDossierVersion:dossier.version,sourceQuestionId:dossier.question?.id,sourceTheoremId:dossier.source?.id,sourceTheoremVersion:dossier.source?.version,transferContract:{source:dossier.source,target:dossier.target},obligations:dossier.obligations||[],tasks});
 }
 
 export function proposalMarkdown(value) {
   const p=normalizeProposal(value),contract=p.transferContract;
-  const contractMarkdown=contract?`## 迁移契约快照（未审阅）\n\n源论文：${contract.source.paperTitle||contract.source.title||'待补充'}\n\n原始作者：${contract.source.authors.join('；')||'待补充'}\n\n来源链接：${contract.source.sourceUrl||'待补充'}\n\n源命题：${contract.source.conclusion||'待补充'}\n\n原文位置：${contract.source.sourceLocation||'待补充'}\n\n原始假设：\n${contract.source.assumptions.map(a=>`- ${a}`).join('\n')}\n\n源对象：${contract.source.objects||'待补充'}\n\n不变量：${contract.source.invariants.join('；')||'待补充'}\n\n源可行域：${contract.source.feasibleSet||'待补充'}\n\n源对偶关系：${contract.source.duality||'待补充'}\n\n目标候选结论：${contract.target.statement||'待补充'}\n\n${Object.entries(contract.target.mapping).map(([k,v])=>`- ${k}：${v||'待补充'}`).join('\n')}\n\n已知阻碍：${contract.target.obstructions.join('；')||'尚未列出；不等于没有阻碍'}\n\n`:'';
-  return `# ${p.title||'研究提案'}\n\n状态：${p.status}；公开后仍需社区复核。\n本地版本：${p.version}\n\n## 经济问题\n\n${p.question}\n\n## 模型范围与约束\n\n${p.scope}\n\n## 领域\n\n${p.domains}\n\n## 来源\n\n${p.sources||'待补充'}\n\n## 贡献归属与 AI 披露\n\n${p.name||'待填写'}\n${p.disclosure||'待填写'}\n\n${p.sourceDossierId?`## 迁移档案依赖\n\n${p.sourceDossierId} v${p.sourceDossierVersion}\n源命题：${p.sourceTheoremId} v${p.sourceTheoremVersion}\n原问题：${p.sourceQuestionId||'无关联问题'}\n\n`:''}${contractMarkdown}## 可独立贡献的任务\n\n${p.tasks.map(t=>`### ${t.id} · ${t.title}\n\n角色：${ROLES.find(r=>r.id===t.role)?.name}\n\n范围：${t.scope}\n\n验收：${t.acceptance}\n\n关联证明义务：${t.obligationIds.join(', ')||'尚未关联'}`).join('\n\n')}\n\n${p.obligations.length?`## 保留的证明义务\n\n${p.obligations.map(o=>`### ${o.id} · ${o.title}\n\n状态：${o.status}\n\n${o.statement}\n\n验收：${o.acceptance}`).join('\n\n')}\n\n`:''}任何贡献都保留来源与署名。GitHub 议题只登记请求与讨论，验收与数学证明状态须另行记录。\n`;
+  const contractMarkdown=contract?`## Transfer contract snapshot awaiting review\n\nSource paper: ${contract.source.paperTitle||contract.source.title||'To be completed'}\n\nOriginal authors: ${contract.source.authors.join(', ')||'To be completed'}\n\nSource link: ${contract.source.sourceUrl||'To be completed'}\n\nSource statement: ${contract.source.conclusion||'To be completed'}\n\nLocation in source: ${contract.source.sourceLocation||'To be completed'}\n\nOriginal assumptions: \n${contract.source.assumptions.map(a=>`- ${a}`).join('\n')}\n\nSource objects: ${contract.source.objects||'To be completed'}\n\nInvariants: ${contract.source.invariants.join(', ')||'To be completed'}\n\nSource feasible set: ${contract.source.feasibleSet||'To be completed'}\n\nSource duality: ${contract.source.duality||'To be completed'}\n\nCandidate target conclusion: ${contract.target.statement||'To be completed'}\n\n${Object.entries(contract.target.mapping).map(([k,v])=>`- ${k}: ${v||'To be completed'}`).join('\n')}\n\nKnown obstructions: ${contract.target.obstructions.join(', ')||'None recorded yet'}\n\n`:'';
+  return `# ${p.title||'Research proposal'}\n\nStatus: ${p.status}. Community review follows publication.\nLocal version: ${p.version}\n\n## Economic question\n\n${p.question}\n\n## Model scope and constraints\n\n${p.scope}\n\n## Fields\n\n${p.domains}\n\n## Sources\n\n${p.sources||'To be completed'}\n\n## Credit and AI disclosure\n\n${p.name||'To be completed'}\n${p.disclosure||'To be completed'}\n\n${p.sourceDossierId?`## Transfer dossier dependency\n\n${p.sourceDossierId} v${p.sourceDossierVersion}\nSource statement: ${p.sourceTheoremId} v${p.sourceTheoremVersion}\nOriginal question: ${p.sourceQuestionId||'No linked question'}\n\n`:''}${contractMarkdown}## Standalone tasks\n\n${p.tasks.map(t=>`### ${t.id} · ${t.title}\n\nRole: ${ROLES.find(r=>r.id===t.role)?.name}\n\nScope: ${t.scope}\n\nAcceptance: ${t.acceptance}\n\nLinked proof obligations: ${t.obligationIds.join(', ')||'None linked yet'}`).join('\n\n')}\n\n${p.obligations.length?`## Outstanding proof obligations\n\n${p.obligations.map(o=>`### ${o.id} · ${o.title}\n\nStatus: ${o.status}\n\n${o.statement}\n\nAcceptance: ${o.acceptance}`).join('\n\n')}\n\n`:''}Credit contributors and cite sources. GitHub issues record requests and discussions. Document acceptance and proof status separately.\n`;
 }
 
 export function readExchangeDrafts(storage=globalThis.localStorage) {

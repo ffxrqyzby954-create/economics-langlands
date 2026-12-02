@@ -88,5 +88,5 @@ test('bounded text extraction discloses truncation and unsupported formats are n
   const result = await extractPaperText({ name: 'notes.txt', size: 400000, text: async () => 'x'.repeat(400000) });
   assert.equal(result.truncated, true);
   assert.equal(result.text.length, 350000);
-  await assert.rejects(() => extractPaperText({ name: 'unknown.exe', size: 12, text: async () => 'anything' }), /支持/);
+  await assert.rejects(() => extractPaperText({ name: 'unknown.exe', size: 12, text: async () => 'anything' }), /Supported formats/);
 });

@@ -6,6 +6,7 @@ import {renderProblemRadar} from './problem-radar.mjs';
 import {renderTransferLab} from './transfer-lab.mjs';
 import {renderResearchExchange} from './research-exchange.mjs';
 import {renderReserveInformation} from './reserve-information.mjs';
+import {renderResearchGaps} from './research-gaps.mjs';
 import {parseWorkspaceHash, workspaceHref} from './route-core.mjs';
 import {SPACES,ROUTES,spaceFor,renderDiscover,renderSpace,renderAbout} from './workspace-navigation.mjs';
 
@@ -29,8 +30,8 @@ function linkForRepo(suffix=''){const repo=getRepo();return repo?`https://github
 function footer(){return `<footer class="footer"><span>Economics Langlands · An open architecture for economic knowledge</span><span><a href="docs/governance.md">Research integrity</a> · <a href="data/knowledge.json" download>Open data</a> · <a href="docs/licenses.md">Licenses</a></span></footer>`;}
 
 function shell(){
- const primary=[['discover','首页'],...SPACES.map(space=>[space.id,space.name])];
- app.innerHTML=`<div class="app-shell"><aside id="research-navigation" class="sidebar" aria-label="研究导航"><button class="sidebar-close" aria-label="关闭导航">${icon('close')}</button><a class="brand" href="#discover" data-route="discover"><img class="brand-mark" src="favicon.svg" alt=""><span class="brand-text">Economics<br>Langlands<small>开放经济学研究</small></span></a><nav class="workspace-nav" aria-label="研究空间">${primary.map(([id,label])=>`<button class="nav-link" data-route="${id}">${icon(id)}<span>${label}</span></button>`).join('')}</nav><div id="space-navigation" class="space-navigation"></div><div class="sidebar-bottom"><button class="sidebar-about" data-route="about">项目说明</button><div class="sidebar-version"><span>Open research</span><span>v${e(db.project.release)}</span></div></div></aside><button class="nav-backdrop" aria-label="关闭导航遮罩" hidden></button><div class="main-shell"><header class="topbar"><a class="home-brand" href="#discover" data-route="discover"><img src="favicon.svg" alt=""><span>Economics Langlands</span></a><button class="mobile-menu" aria-label="打开导航" aria-controls="research-navigation" aria-expanded="false">${icon('menu')}</button><nav class="breadcrumbs" aria-label="当前位置"></nav><div class="top-actions"><label class="search-wrap">${icon('search')}<input id="global-search" type="search" placeholder="搜索研究记录" aria-label="搜索原始研究记录"><kbd>/</kbd></label><a class="top-link home-about" href="#about" data-route="about">项目说明</a>${getRepo()?`<a class="top-link source-link" href="${e(linkForRepo())}" target="_blank" rel="noopener">${icon('code')}GitHub</a>`:''}</div></header><main id="main-content" class="main-content" tabindex="-1"></main></div></div>`;
+ const primary=[['discover','Home'],...SPACES.map(space=>[space.id,space.name])];
+ app.innerHTML=`<div class="app-shell"><aside id="research-navigation" class="sidebar" aria-label="Research navigation"><button class="sidebar-close" aria-label="Close navigation">${icon('close')}</button><a class="brand" href="#discover" data-route="discover"><img class="brand-mark" src="favicon.svg" alt=""><span class="brand-text">Economics<br>Langlands<small>Open economics research</small></span></a><nav class="workspace-nav" aria-label="Research spaces">${primary.map(([id,label])=>`<button class="nav-link" data-route="${id}">${icon(id)}<span>${label}</span></button>`).join('')}</nav><div id="space-navigation" class="space-navigation"></div><div class="sidebar-bottom"><button class="sidebar-about" data-route="about">About</button><div class="sidebar-version"><span>Open research</span><span>v${e(db.project.release)}</span></div></div></aside><button class="nav-backdrop" aria-label="Close navigation" hidden></button><div class="main-shell"><header class="topbar"><a class="home-brand" href="#discover" data-route="discover"><img src="favicon.svg" alt=""><span>Economics Langlands</span></a><button class="mobile-menu" aria-label="Open navigation" aria-controls="research-navigation" aria-expanded="false">${icon('menu')}</button><nav class="breadcrumbs" aria-label="Breadcrumbs"></nav><div class="top-actions"><label class="search-wrap">${icon('search')}<input id="global-search" type="search" placeholder="Search research records" aria-label="Search the research atlas"><kbd>/</kbd></label><a class="top-link home-about" href="#about" data-route="about">About</a>${getRepo()?`<a class="top-link source-link" href="${e(linkForRepo())}" target="_blank" rel="noopener">${icon('code')}GitHub</a>`:''}</div></header><main id="main-content" class="main-content" tabindex="-1"></main></div></div>`;
  document.querySelector('.mobile-menu').addEventListener('click',()=>setNavigationOpen(!document.querySelector('.sidebar').classList.contains('open')));
  document.querySelector('.sidebar-close').addEventListener('click',()=>setNavigationOpen(false));
  document.querySelector('.nav-backdrop').addEventListener('click',()=>setNavigationOpen(false));
@@ -46,17 +47,17 @@ function setNavigationOpen(open){
  if(expanded)sidebar.querySelector('.sidebar-close')?.focus();else if(wasOpen&&window.innerWidth<=760)trigger?.focus();
 }
 function updateNavigation(){
- const parent=spaceFor(route), title=nav.find(x=>x[0]===route)?.[1]||'首页';
+ const parent=spaceFor(route), title=nav.find(x=>x[0]===route)?.[1]||'Home';
  document.querySelector('.app-shell').classList.toggle('is-home',route==='discover'&&!globalQuery);
  document.querySelector('.app-shell').classList.toggle('has-knowledge-search',['atlas','axioms','transfer','proof','economic','empirical','feedback','community'].includes(route));
- document.querySelector('#space-navigation').innerHTML=parent?`<div class="space-nav-title">${e(parent.name)}</div><nav aria-label="${e(parent.name)}中的页面">${[...parent.pages,...parent.secondary].map(([id,label])=>`<button class="subnav-link" data-route="${id}">${e(label)}</button>`).join('')}</nav>`:'';
+ document.querySelector('#space-navigation').innerHTML=parent?`<div class="space-nav-title">${e(parent.name)}</div><nav aria-label="${e(parent.name)} pages">${[...parent.pages,...parent.secondary].map(([id,label])=>`<button class="subnav-link" data-route="${id}">${e(label)}</button>`).join('')}</nav>`:'';
  document.querySelectorAll('.sidebar [data-route]').forEach(button=>{
   const exact=button.dataset.route===route;
   button.classList.toggle('active',exact||(button.classList.contains('nav-link')&&button.dataset.route===parent?.id));
   exact?button.setAttribute('aria-current','page'):button.removeAttribute('aria-current');
  });
- document.querySelector('.breadcrumbs').innerHTML=`<a class="crumb-home" href="#discover" data-route="discover">首页</a><span class="crumb-divider crumb-home-divider" aria-hidden="true">/</span>${parent&&route!==parent.id?`<a href="#${parent.id}" data-route="${parent.id}">${e(parent.name)}</a><span class="crumb-divider" aria-hidden="true">/</span>`:''}<strong aria-current="page">${e(globalQuery?'搜索结果':title)}</strong>`;
- document.title=`Economics Langlands — ${globalQuery?'搜索结果':title}`;
+ document.querySelector('.breadcrumbs').innerHTML=`<a class="crumb-home" href="#discover" data-route="discover">Home</a><span class="crumb-divider crumb-home-divider" aria-hidden="true">/</span>${parent&&route!==parent.id?`<a href="#${parent.id}" data-route="${parent.id}">${e(parent.name)}</a><span class="crumb-divider" aria-hidden="true">/</span>`:''}<strong aria-current="page">${e(globalQuery?'Search results':title)}</strong>`;
+ document.title=`Economics Langlands — ${globalQuery?'Search results':title}`;
 }
 function heading(eyebrow,title,desc){return `<div class="page-heading"><div class="eyebrow">${e(eyebrow)}</div><h1>${e(title)}</h1><p>${e(desc)}</p></div>`;}
 function switchRoute(id,{replace=false,params={}}={}){
@@ -70,12 +71,12 @@ function switchRoute(id,{replace=false,params={}}={}){
 function renderMain(){
  const main=document.querySelector('#main-content');updateNavigation();
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
- const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation};
+ const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,'research-gaps':renderResearchGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation};
  if(workspaceRenderers[route]||route==='formalize'){
   main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
   const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};
   const task=route==='formalize'?loadCatalogue().then(catalogue=>host.isConnected&&renderFormalHub(host,{...context,catalogue})):workspaceRenderers[route](host,context);
-  Promise.resolve(task).catch(err=>{if(host.isConnected)host.innerHTML=`<section class="panel"><h2>此页面暂时无法加载</h2><p>${e(err.message)}</p><button class="button" data-route="discover">返回工作台</button></section>`;console.error(err);});
+  Promise.resolve(task).catch(err=>{if(host.isConnected)host.innerHTML=`<section class="panel"><h2>This page could not load</h2><p>${e(err.message)}</p><button class="button" data-route="discover">Return to home</button></section>`;console.error(err);});
   return;
  }
  if(route==='atlas')renderAtlas(main);

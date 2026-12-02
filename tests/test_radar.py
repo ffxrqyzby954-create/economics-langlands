@@ -97,7 +97,7 @@ class EvidenceRulesTests(unittest.TestCase):
         economics = {**physics, 'title': ['Labor markets and wages'], 'abstract': '<jats:p>Future research can examine employment.</jats:p>'}
         record, abstract = radar.crossref_record(economics, NOW)
         self.assertIn('wages', record['matchedKeywords'])
-        self.assertIn('劳动与发展经济', record['domains'])
+        self.assertIn('Labor and development economics', record['domains'])
         self.assertNotIn('<', abstract)
 
     def test_nber_crossref_records_remain_metadata_without_abstract(self):

@@ -12,6 +12,10 @@ the completion of a general Economics Langlands correspondence, and no claim of
 an original Blackwell theorem is made. The research records distinguish established
 results, derived observations, implementation work, and open obligations.
 
+## Research gaps and new tools · v0.6.0
+
+The site is in English. [Research Gaps & New Tools](https://ffxrqyzby954-create.github.io/economics-langlands/#research-gaps) starts with three examples pairing an economic limitation with a mathematical approach and a proposed test. Visitors can draft an idea in the browser, then review and post it as a public GitHub issue.
+
 ## A complete reproducible case · v0.5.0
 
 **[Capital reserves and information acquisition](https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info)**

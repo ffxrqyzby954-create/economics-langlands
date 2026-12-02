@@ -62,7 +62,7 @@ test('automatic generic titles identify the paper and question search includes i
   const raw=sample();Object.assign(raw.questions[0],{title:'作者指出的后续研究方向',origin:'automatic',reviewStatus:'needs_review'});
   const data=normalizeRadar(raw);
   assert.match(data.questions[0].title,/Information Design and Open Questions/);
-  assert.match(data.questions[0].title,/后续研究线索/);
+  assert.match(data.questions[0].title,/follow-up research lead/);
   const curated=normalizeRadar(sample());
   assert.equal(queryRadar(curated.questions,{query:'Information Design and Open Questions'}).total,1);
   curated.questions[0].toolNames=['贝叶斯可行性与后验几何'];
@@ -117,8 +117,8 @@ test('a research-task draft preserves the historical claim, precise source and c
   assert.match(task.body,/Conclusion, paragraph 2/);
   assert.match(task.body,/https:\/\/www\.nber\.org\/papers\/w1234/);
   assert.ok(task.body.includes(RADAR_LIMITATION));
-  assert.match(task.body,/后续文献/);
-  assert.match(researchTask(data.papers[1],'owner/repository').body,/论文被雷达发现，不代表论文包含未解问题/);
+  assert.match(task.body,/subsequent literature/);
+  assert.match(researchTask(data.papers[1],'owner/repository').body,/indexes papers independently/);
   const longTask=researchTask({...data.questions[0],statement:'Long original research task. '.repeat(2000)},'owner/repository');
   assert.equal(longTask.needsAttachment,true);assert.ok(longTask.url.length<7500);assert.ok(longTask.body.length>10000);
 });
@@ -128,8 +128,8 @@ test('an exported reading list carries provenance and never silently upgrades th
   assert.equal(exported.records.length,1);assert.equal(exported.records[0].paper.year,2013);
   assert.equal(exported.records[0].paper.title,'Information Design and Open Questions');
   assert.equal(exported.records[0].notGloballyVerified,true);
-  assert.equal(exported.lastSuccessfulAt,data.lastSuccessfulAt);assert.ok(exported.limitation.includes('今天是否仍未解决'));
-  assert.equal(formatRadarDate('2026-11-30T23:17:00Z',{time:true}),'2026/12/01 08:17 KST');
-  assert.equal(formatRadarDate('not a date'),'尚未记录');
-  assert.equal(statusLabel('source_checked'),'原始出处已核对');
+  assert.equal(exported.lastSuccessfulAt,data.lastSuccessfulAt);assert.ok(exported.limitation.includes('checking subsequent literature'));
+  assert.equal(formatRadarDate('2026-11-30T23:17:00Z',{time:true}),'12/01/2026, 08:17 KST');
+  assert.equal(formatRadarDate('not a date'),'No date recorded');
+  assert.equal(statusLabel('source_checked'),'Original source checked');
 });

@@ -58,6 +58,19 @@ test('proof references are recorded as unreviewed and source edits invalidate th
   assert.equal(assessDossier(changed,library).sourceEdited,true);assert.equal(assessDossier(changed,library).status,'revalidation-required');
 });
 
+test('legacy draft references survive English rendering only when the saved statement matches',()=>{
+  const draft=seed();
+  const assumption=draft.obligations.find(row=>row.id==='ASM-01');
+  assumption.statement=`在目标模型中证明：${draft.source.assumptions[0]}`;
+  assumption.evidence='Draft proof, Lemma 1';
+  const restored=validateDossier(draft).obligations.find(row=>row.id===assumption.id);
+  assert.equal(restored.evidence,assumption.evidence);
+  assert.equal(restored.status,'proof-required');
+  assert.match(restored.statement,/Prove this in the target model/);
+  assumption.statement+=' A different assumption.';
+  assert.equal(validateDossier(draft).obligations.find(row=>row.id===assumption.id).evidence,'');
+});
+
 test('current template version and exact source content, not imported badges, govern revalidation',()=>{
   const d=seed(),next=structuredClone(library);next.templates[0].version='2.0.0';
   assert.equal(assessDossier(d,next).stale,true);

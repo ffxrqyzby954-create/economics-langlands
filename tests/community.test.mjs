@@ -15,7 +15,7 @@ test('completeness measures disclosed field presence, not proof success',()=>{
   const score=evidenceCompleteness(filled);
   assert.equal(score.completed,8);
   assert.equal(score.percent,100);
-  assert.match(score.meaning,/不验证/);
+  assert.match(score.meaning,/proofs require review/);
   assert.equal(evidenceCompleteness({...filled,assumptions:'   '}).completed,7);
 });
 
@@ -46,9 +46,9 @@ test('the community board uses real issue reactions and never infers proof statu
   const issue={number:13,title:'[EL:formal] Claim',reactions:{'+1':7},assignees:[{login:'researcher'}],comments:2,state:'open',html_url:'https://evil.test/'};
   const normalized=normalizePublicIssue(issue,'owner/repository');
   assert.equal(normalized.votes,7);
-  assert.equal(normalized.stage,'有人认领');
+  assert.equal(normalized.stage,'Claimed');
   assert.equal(normalized.url,'https://github.com/owner/repository/issues/13');
-  assert.equal(normalized.formalStatus,'未由议题信息核验');
+  assert.equal(normalized.formalStatus,'Unverified from issue data');
   assert.equal(normalizePublicIssue({...issue,pull_request:{}},'owner/repository'),null);
   assert.equal(normalizePublicIssue({...issue,title:'Random issue'},'owner/repository'),null);
   assert.equal(normalizePublicIssue({...issue,number:-1},'owner/repository'),null);
@@ -74,7 +74,7 @@ test('a source file, homepage or compilation boolean does not establish scoped f
     {...completeFormalEvidence,ci_run_url:'javascript:alert(1)'}]){
     const evidence=formalEvidenceLabel(value);
     assert.equal(evidence.hasScopedEvidence,false);
-    assert.equal(evidence.label,'编译与核验待完成');
+    assert.equal(evidence.label,'Compilation and verification pending');
   }
 });
 
@@ -88,7 +88,7 @@ test('scoped evidence requires a full source SHA, explicit scope and successful 
     {axioms_observed:['unapproved']},{audited_theorem_count:0},{commit_sha:'f'.repeat(40)}]){
     assert.equal(formalEvidenceLabel({...completeFormalEvidence,...changes}).hasScopedEvidence,false,JSON.stringify(changes));
   }
-  assert.deepEqual(formalEvidenceLabel(completeFormalEvidence),{label:'有范围编译证据',hasScopedEvidence:true,verified:true});
+  assert.deepEqual(formalEvidenceLabel(completeFormalEvidence),{label:'Scoped compilation evidence',hasScopedEvidence:true,verified:true});
   assert.equal(formalEvidenceLabel({...completeFormalEvidence,ci_run_url:'https://github.com/owner/repo/actions/runs/12345/attempts/2'}).hasScopedEvidence,true);
   assert.equal(formalEvidenceLabel({...completeFormalEvidence,axioms_observed:['propext'],axioms_allowed:['propext']}).hasScopedEvidence,true);
 });

@@ -15,7 +15,7 @@ test('keyword evidence recognizes bilingual mechanisms and avoids substring fals
   assert.ok(matches.every(x => x.score > 0 && x.score <= 100 && x.evidence.length && x.method === 'keyword-rules'));
   assert.deepEqual(analyzeText('This is an enveloped note.', [{ id: 'test', name: 'envelope' }]), []);
   assert.deepEqual(analyzeText('', tools), []);
-  assert.throws(() => analyzeText('x'.repeat(2_000_001), tools), /未截断/);
+  assert.throws(() => analyzeText('x'.repeat(2_000_001), tools), /Split it into smaller files/);
 });
 
 test('comparison uses explicit 70/20/10 Jaccard dimensions and never rewards missing metadata', () => {
@@ -69,7 +69,7 @@ test('OLS matches a hand-computed heteroskedastic example and separates HC1 from
   close(hc.coefficients[1].se, Math.sqrt(2 / 75));
   close(classical.coefficients[1].se, Math.sqrt(8 / 75));
   assert.equal(hc.n, 5); assert.equal(hc.residualDf, 3);
-  assert.ok(hc.warnings.some(x => x.includes('因果'))); assert.ok(hc.warnings.some(x => x.includes('聚类')));
+  assert.ok(hc.warnings.some(x => x.includes('Causal interpretation'))); assert.ok(hc.warnings.some(x => x.includes('Clustering')));
   assert.ok(!('p' in hc.coefficients[0]));
 });
 
@@ -98,11 +98,11 @@ test('OLS remains stable under a large predictor shift and scaling', () => {
 
 test('OLS rejects singular, insufficient, nonnumeric and self-predicted models', () => {
   const singular = parseCSV('x,z,y\n1,2,1\n2,4,3\n3,6,4\n4,8,7');
-  assert.throws(() => ordinaryLeastSquares(singular, { outcome: 'y', predictors: ['x', 'z'] }), /共线|奇异/);
-  assert.throws(() => ordinaryLeastSquares(singular, { outcome: 'y', predictors: ['y'] }), /因变量/);
-  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\n2,3'), { outcome: 'y', predictors: ['x'] }), /自由度/);
-  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\nbad,3\n3,4'), { outcome: 'y', predictors: ['x'] }), /非数值/);
-  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\n1,3\n1,4'), { outcome: 'y', predictors: ['x'] }), /常数/);
+  assert.throws(() => ordinaryLeastSquares(singular, { outcome: 'y', predictors: ['x', 'z'] }), /collinear|singular/);
+  assert.throws(() => ordinaryLeastSquares(singular, { outcome: 'y', predictors: ['y'] }), /outcome/);
+  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\n2,3'), { outcome: 'y', predictors: ['x'] }), /degrees of freedom/);
+  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\nbad,3\n3,4'), { outcome: 'y', predictors: ['x'] }), /nonnumeric/);
+  assert.throws(() => ordinaryLeastSquares(parseCSV('x,y\n1,2\n1,3\n1,4'), { outcome: 'y', predictors: ['x'] }), /constant/);
   assert.throws(() => ordinaryLeastSquares(singular, { outcome: 'y', predictors: ['x'], standardErrors: 'magic' }));
 });
 
@@ -113,7 +113,7 @@ test('missing observations are explicitly dropped, constant outcomes have no def
   assert.equal(result.coefficients[1].t, null);
   const noIntercept = ordinaryLeastSquares(parseCSV('x,y\n1,2\n2,4\n3,6'), { outcome: 'y', predictors: ['x'], intercept: false });
   close(noIntercept.coefficients[0].estimate, 2); close(noIntercept.r2, 1);
-  assert.ok(noIntercept.warnings.some(x => x.includes('未中心化')));
+  assert.ok(noIntercept.warnings.some(x => x.includes('uncentered')));
 });
 
 test('transfer assessment cannot turn declared assumptions into a solved theorem', () => {
@@ -139,7 +139,7 @@ test('GitHub contribution drafts preserve structured records and handle long pay
   assert.equal(short.truncated, false);
   const long = buildContributionIssueURL('owner/repo', { kind: 'gap', title: 'Long', record: { text: '经济'.repeat(10000) } });
   assert.equal(long.truncated, true); assert.ok(long.url.length < 7500); assert.ok(long.fullBody.length > 10000);
-  assert.ok(new URL(long.url).searchParams.get('body').includes('没有自动上传'));
+  assert.ok(new URL(long.url).searchParams.get('body').includes('Attach the downloaded contribution JSON'));
   assert.throws(() => buildContributionIssueURL('https://evil.test', { kind: 'paper' }));
 });
 

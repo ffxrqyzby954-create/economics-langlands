@@ -30,6 +30,16 @@ test('unknown and cyclic dependencies fail validation',()=>{
   const broken=clone();broken.tasks[0].dependencies=['missing'];assert.match(validateExchange(broken).join(' '),/Unknown dependency/);
   broken.tasks[0].dependencies=[broken.tasks[1].id];assert.match(validateExchange(broken).join(' '),/Cyclic dependency/);
 });
+test('an idea prepares an editable issue in the connected repository',()=>{
+  const body='## Economic limitation\n\nPotential outcomes are observed separately.\n\n## Proposed mathematical tool\n\nOptimal transport';
+  const draft=issueDraft(registry.repository,{kind:'idea',title:'Effects above a threshold',body});
+  const url=new URL(draft.url);
+  assert.equal(url.origin,'https://github.com');
+  assert.equal(url.pathname,`/${registry.repository}/issues/new`);
+  assert.equal(url.searchParams.get('title'),'[EL:idea] Effects above a threshold');
+  assert.equal(url.searchParams.get('body'),body);
+  assert.equal(draft.truncated,false);
+});
 test('a closed GitHub task is never a verified or accepted mathematical result',()=>{
   const task={...registry.tasks[0],status:'open'};const issue={number:task.issue.number,kind:'task',taskId:task.id,state:'closed',assignees:[]};
   const state=taskState(task,registry,issue);assert.equal(state.id,'discussion-closed');assert.equal(state.acceptance.accepted,false);
@@ -68,8 +78,8 @@ test('public issue URLs encode text and degrade to downloadable body without sil
   assert.equal(safeEvidenceURL('javascript:alert(1)'),null);assert.equal(safeEvidenceURL('https://name:secret@example.com'),null);
 });
 test('task and contribution exports preserve acceptance boundaries and attribution',()=>{
-  const task=registry.tasks[2],project=registry.projects[0];const taskBody=taskIssueMarkdown(task,project);assert.match(taskBody,/LEAN-1/);assert.match(taskBody,/AI/);assert.match(taskBody,/议题关闭不代表数学证明成立/);
-  const body=contributionMarkdown(task,project,{mode:'submit',name:'Researcher',summary:'Scope',artifact:'https://example.org/a',disclosure:'AI assisted',criteria:'LEAN-1 through LEAN-4'});assert.match(body,/Researcher/);assert.match(body,/本议题是贡献请求，不是验收记录/);assert.match(body,/EL-TASK-003 v1.0.0/);
+  const task=registry.tasks[2],project=registry.projects[0];const taskBody=taskIssueMarkdown(task,project);assert.match(taskBody,/LEAN-1/);assert.match(taskBody,/AI/);assert.match(taskBody,/A mathematical proof requires review/);
+  const body=contributionMarkdown(task,project,{mode:'submit',name:'Researcher',summary:'Scope',artifact:'https://example.org/a',disclosure:'AI assisted',criteria:'LEAN-1 through LEAN-4'});assert.match(body,/Researcher/);assert.match(body,/Maintainers should review the artifact and evidence/);assert.ok(body.includes(`${task.id} v${task.version}`));
 });
 test('local proposals remain local drafts and keep actual version snapshots',()=>{
   const s=storage();const proposal={title:'新经济洞见',question:'何种条件下可迁移？',tasks:proposalTasks('新经济洞见'),status:'accepted',review:{decision:'accepted'}};
@@ -77,7 +87,7 @@ test('local proposals remain local drafts and keep actual version snapshots',()=
   const v1=saveProposalVersion(normalized,s,'2026-12-01T00:00:00Z');const v2=saveProposalVersion({...v1,title:'修订的经济洞见'},s,'2026-12-01T01:00:00Z');
   assert.equal(v1.version,1);assert.equal(v2.version,2);assert.equal(v1.id,v2.id);const saved=readExchangeDrafts(s).saved;assert.equal(saved[1].title,'新经济洞见');assert.equal(saved[0].title,'修订的经济洞见');
   const older=saveProposalVersion(saved[1],s,'2026-12-01T02:00:00Z');assert.equal(older.version,3);
-  assert.match(proposalMarkdown(older),/状态：local-draft/);
+  assert.match(proposalMarkdown(older),/Status: local-draft/);
 });
 test('malformed or denied browser storage cannot become a public contribution',()=>{
   assert.deepEqual(readExchangeDrafts({getItem:()=>'{broken'}),{working:null,saved:[]});

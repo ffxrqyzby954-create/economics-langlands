@@ -167,8 +167,8 @@ def detect_author_question(text: str, paper: dict, location: str, now: str) -> d
             identifier = 'question:' + hashlib.sha256((paper['id'] + '\n' + quote.lower()).encode()).hexdigest()[:20]
             return {
                 'id': identifier, 'paperId': paper['id'], 'sourceId': paper['sourceId'],
-                'title': '作者指出的后续研究方向',
-                'statement': '作者在公开摘要中明确留下一个研究方向。需要人工核对具体对象、假设、可验收目标，以及后续文献是否已经解决。',
+                'title': 'Future direction identified by the authors',
+                'statement': 'The public abstract identifies future work. Check its precise objects, assumptions, and goals and review subsequent literature.',
                 'status': 'author_open_statement', 'classification': 'explicit_author_question',
                 'origin': 'automatic', 'reviewStatus': 'needs_review',
                 'sourceUrl': paper['sourceUrl'], 'sourceQuote': quote, 'sourceLocation': location,
@@ -180,11 +180,11 @@ def detect_author_question(text: str, paper: dict, location: str, now: str) -> d
 
 
 DOMAIN_PATTERNS = {
-    '宏观与公共经济': [r'economics?', r'econometr(?:ic|ics|y)', r'macroeconomic\w*', r'econom(?:y|ies)', r'monetary', r'fiscal', r'inflation', r'taxation', r'income inequality', r'public policy'],
-    '金融经济学': [r'financ(?:e|ial)', r'asset pricing', r'portfolio', r'bond markets?', r'stock markets?', r'banking', r'credit markets?', r'investors?', r'hedging'],
-    '微观与市场设计': [r'microeconomic\w*', r'mechanism design', r'auctions?', r'incentive compatib\w*', r'game theor\w*', r'bayesian persuasion', r'market design', r'industrial organization'],
-    '劳动与发展经济': [r'labo[u]?r economics?', r'labo[u]?r markets?', r'wages?', r'employment', r'development economics?', r'international trade', r'poverty'],
-    '计量与因果推断方法': [r'causal inference', r'causal identification', r'treatment effects?', r'instrumental variables?', r'difference.in.differences', r'regression discontinuity', r'partial identification'],
+    'Macroeconomics and public economics': [r'economics?', r'econometr(?:ic|ics|y)', r'macroeconomic\w*', r'econom(?:y|ies)', r'monetary', r'fiscal', r'inflation', r'taxation', r'income inequality', r'public policy'],
+    'Financial economics': [r'financ(?:e|ial)', r'asset pricing', r'portfolio', r'bond markets?', r'stock markets?', r'banking', r'credit markets?', r'investors?', r'hedging'],
+    'Microeconomics and market design': [r'microeconomic\w*', r'mechanism design', r'auctions?', r'incentive compatib\w*', r'game theor\w*', r'bayesian persuasion', r'market design', r'industrial organization'],
+    'Labor and development economics': [r'labo[u]?r economics?', r'labo[u]?r markets?', r'wages?', r'employment', r'development economics?', r'international trade', r'poverty'],
+    'Econometrics and causal inference': [r'causal inference', r'causal identification', r'treatment effects?', r'instrumental variables?', r'difference.in.differences', r'regression discontinuity', r'partial identification'],
 }
 
 
@@ -197,7 +197,7 @@ def economic_relevance(title: str, abstract: str = '', subjects: list | None = N
             domains.append(domain)
             matched.extend(hits)
     return {'relevant': bool(matched), 'domains': domains, 'matchedKeywords': sorted(set(matched))[:30],
-            'economicRelevance': 'method_keyword_candidate' if domains == ['计量与因果推断方法'] else 'economic_keyword_candidate' if matched else 'unclassified'}
+            'economicRelevance': 'method_keyword_candidate' if domains == ['Econometrics and causal inference'] else 'economic_keyword_candidate' if matched else 'unclassified'}
 
 
 def _date_from_parts(value: dict | None) -> str:
@@ -226,12 +226,12 @@ def crossref_record(item: dict, now: str, source_id: str = 'ssrn') -> tuple[dict
         'id': 'doi:' + doi, 'doi': doi, 'title': title,
         'authors': [' '.join(str(author.get(key, '')).strip() for key in ('given', 'family')).strip() or str(author.get('name', '')) for author in item.get('author', [])],
         'year': int(published[:4]) if published else None, 'publishedAt': published,
-        'sourceId': source_id, 'sourceName': ('NBER' if source_id == 'nber' else 'SSRN') + '（Crossref 登记）',
+        'sourceId': source_id, 'sourceName': ('NBER' if source_id == 'nber' else 'SSRN') + ' (Crossref metadata)',
         'sourceUrl': 'https://doi.org/' + urllib.parse.quote(doi, safe='/():;._-'),
         'metadataUrl': 'https://api.crossref.org/works/' + urllib.parse.quote(doi, safe=''),
         'classification': 'discovered_paper', 'abstractAvailable': bool(abstract),
         'evidenceAccess': 'abstract_examined' if abstract else 'metadata_only',
-        'domains': relevance['domains'] or (['经济学（NBER 来源）'] if source_id == 'nber' else []),
+        'domains': relevance['domains'] or (['Economics (NBER)'] if source_id == 'nber' else []),
         'matchedKeywords': relevance['matchedKeywords'],
         'economicRelevance': 'institutional_economics' if source_id == 'nber' else relevance['economicRelevance'], 'relevanceRuleVersion': '1.0.0',
         'discoveredAt': now, 'lastSeenAt': now,
@@ -271,7 +271,7 @@ def parse_nber_rss(payload: bytes, now: str) -> list[tuple[dict, str]]:
                  'publishedAt': published, 'year': int(published[:4]) if published else None,
                  'classification': 'discovered_paper', 'abstractAvailable': bool(abstract),
                  'evidenceAccess': 'abstract_examined' if abstract else 'metadata_only',
-                 'domains': relevance['domains'] or ['经济学（NBER 来源）'],
+                 'domains': relevance['domains'] or ['Economics (NBER)'],
                  'matchedKeywords': relevance['matchedKeywords'], 'economicRelevance': 'institutional_economics',
                  'discoveredAt': now, 'lastSeenAt': now}
         # The RSS does not supply a DOI. Preserve its official URL instead of
@@ -309,7 +309,7 @@ def parse_nber_xml(payload: bytes, now: str, limit: int, min_year: int) -> list[
                      'metadataUrl': 'https://www.nber.org/wwpinfo/googleXML_w.xml',
                      'classification': 'discovered_paper', 'abstractAvailable': bool(abstract),
                      'evidenceAccess': 'abstract_examined' if abstract else 'metadata_only',
-                     'domains': relevance['domains'] or ['经济学（NBER 来源）'],
+                     'domains': relevance['domains'] or ['Economics (NBER)'],
                      'matchedKeywords': relevance['matchedKeywords'], 'economicRelevance': 'institutional_economics',
                      'discoveredAt': now, 'lastSeenAt': now}
             records.append((paper, abstract))
@@ -577,7 +577,7 @@ def _curated_paper(question: dict, now: str) -> dict:
              'authors': parent.get('authors') or question.get('authors') or [],
              'year': parent.get('year') or question.get('year'), 'publishedAt': parent.get('publishedAt', ''),
              'sourceId': parent.get('sourceId') or question.get('sourceId') or 'curated',
-             'sourceName': parent.get('sourceName') or question.get('sourceName') or '编辑整理的来源',
+             'sourceName': parent.get('sourceName') or question.get('sourceName') or 'Curated source',
              'sourceUrl': url or '', 'classification': 'discovered_paper',
              'abstractAvailable': False, 'evidenceAccess': 'curated_source',
              'domains': parent.get('domains') or question.get('domains') or [],

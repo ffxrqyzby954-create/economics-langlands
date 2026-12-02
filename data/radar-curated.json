@@ -6,8 +6,8 @@
     {
       "id": "radar-nber-ai-network-complements",
       "paperId": "doi:10.3386/w34318",
-      "title": "信息生产者何时会形成战略互补？",
-      "statement": "在作者的信息生态模型中加入网络效应后，什么条件会让信息生产者的行动由战略替代变成战略互补？这种变化如何影响真实信息、错误信息及平台监管的均衡分析？",
+      "title": "When do information producers become strategic complements?",
+      "statement": "With network effects in the information ecosystem, when do producers’ actions change from substitutes to complements? How would that change equilibrium analysis of true information, misinformation, and platform regulation?",
       "paperTitle": "The Impact of AI and Digital Platforms on the Information Ecosystem",
       "authors": [
         "Joseph E. Stiglitz",
@@ -18,11 +18,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w34318",
       "sourceQuote": "explore network effects and other forces that can make producer actions strategic complements. We leave this for future research.",
-      "sourceLocation": "NBER PDF：生产者收入与战略替代的讨论，含“network effects”的未来研究脚注（脚注编号随版本变化）。",
+      "sourceLocation": "NBER PDF, producer income and strategic substitutes discussion, including the future-work footnote on network effects. Footnote numbering varies by version.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w34318/w34318.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "2025 NBER working paper；检索可见的公开索引段落",
-      "reviewNote": "这是作者明确延后的模型扩展，不表示本文关于现有模型的结论尚未解决；新增网络效应的条件及后续文献仍需人工核对。工具关联是本平台的研究建议，尚无可迁移性证明。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "2025 NBER working paper, publicly indexed passage",
+      "reviewNote": "The authors defer an extension with network effects. The linked tools are suggestions whose applicability needs proof. AI assisted the source check of this version. Current open status requires a literature review.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -34,9 +34,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "信息经济学",
-        "平台经济",
-        "人工智能"
+        "Information economics",
+        "Platform economics",
+        "Artificial intelligence"
       ],
       "toolIds": [
         "lattice-order",
@@ -57,17 +57,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "信息经济学",
-          "平台经济",
-          "人工智能"
+          "Information economics",
+          "Platform economics",
+          "Artificial intelligence"
         ]
       }
     },
     {
       "id": "radar-nber-ai-calibration-training",
       "paperId": "doi:10.3386/w33021",
-      "title": "能否训练人机协作中的自我校准能力？",
-      "statement": "能否通过训练改善人们对自身任务能力的判断，从而提高与AI协作的表现？哪些训练方式、任务和人群会受益，收益能否持续并迁移？",
+      "title": "Can people learn to calibrate their ability in human–AI collaboration?",
+      "statement": "Can training improve judgments of one’s own task ability and collaboration with AI? Which methods, tasks, and populations benefit, and do the gains persist or transfer?",
       "paperTitle": "The ABC’s of Who Benefits from Working with AI: Ability, Beliefs, and Calibration",
       "authors": [
         "Andrew Caplin",
@@ -83,11 +83,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w33021",
       "sourceQuote": "if, how, and for whom individual calibration can be trained as a skill for the collaborative nature of work with AI.",
-      "sourceLocation": "NBER PDF：以“A natural set of questions that we leave to future work”开头的校准训练段落，接近结论。",
+      "sourceLocation": "NBER PDF, calibration training passage near the conclusion.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w33021/w33021.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "NBER w33021 的公开索引版本",
-      "reviewNote": "原文已研究能力、信念与校准对AI协作的作用；作者延后的是校准可否训练及人群异质性。中文问题中的持续性与迁移是待设计的细化维度，不是原文已证结论。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Publicly indexed NBER w33021",
+      "reviewNote": "The source studies ability, beliefs, and calibration. The authors leave trainability and population heterogeneity for future work. Persistence and transfer are proposed extensions. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -99,9 +99,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "行为经济学",
-        "劳动经济学",
-        "人工智能"
+        "Behavioral economics",
+        "Labor economics",
+        "Artificial intelligence"
       ],
       "toolIds": [
         "bayes-plausibility",
@@ -126,17 +126,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "行为经济学",
-          "劳动经济学",
-          "人工智能"
+          "Behavioral economics",
+          "Labor economics",
+          "Artificial intelligence"
         ]
       }
     },
     {
       "id": "radar-nber-revealed-preference-inference",
       "paperId": "doi:10.3386/w31868",
-      "title": "显示偏好识别集怎样进行统计推断？",
-      "statement": "如何为文中统一的显示偏好识别框架建立一般的估计、置信集合与可证伪性检验理论，并说明有限样本和近似优化误差的影响？",
+      "title": "How can we conduct inference for revealed-preference identified sets?",
+      "statement": "Develop estimation, confidence sets, and falsifiability tests for the paper’s revealed-preference framework. How do finite samples and approximate optimization affect inference?",
       "paperTitle": "Identification using Revealed Preferences in Linearly Separable Models",
       "authors": [
         "Nikhil Agarwal",
@@ -148,11 +148,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w31868",
       "sourceQuote": "Both estimation and inference require additional statistical analysis. We leave such analyses for future research.",
-      "sourceLocation": "NBER PDF：Definition 2（falsifiability）之后、Section 3 Examples之前的统计分析说明。",
+      "sourceLocation": "NBER PDF, statistical discussion after Definition 2 and before Section 3.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w31868/w31868.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "NBER w31868 的公开索引版本",
-      "reviewNote": "作者提供识别分析并有实证实现；此条仅针对其明确留待后续的一般统计理论，不能据此称该框架没有估计方法。近似优化误差是平台建议纳入的细化问题。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Publicly indexed NBER w31868",
+      "reviewNote": "The paper gives identification analysis and empirical implementations. The authors defer a general statistical theory. Approximate optimization is an additional research question. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -164,9 +164,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "计量经济学",
-        "显示偏好",
-        "部分识别"
+        "Econometrics",
+        "Revealed preference",
+        "Partial identification"
       ],
       "toolIds": [
         "partial-identification",
@@ -188,17 +188,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "计量经济学",
-          "显示偏好",
-          "部分识别"
+          "Econometrics",
+          "Revealed preference",
+          "Partial identification"
         ]
       }
     },
     {
       "id": "radar-nber-bargaining-wage-spillovers",
       "paperId": "doi:10.3386/w33267",
-      "title": "新员工工资底线会推高资深员工工资吗？",
-      "statement": "集体协约为新员工设定的工资底线变化，是否会传导到资深员工工资？在入职和资深工资表同时协商的环境里，如何分别识别这类传导与共同协商冲击？",
+      "title": "Do entry wage floors spill over to incumbent wages?",
+      "statement": "Do changes in collectively bargained entry wage floors affect incumbents? How can we separate spillovers from a common bargaining shock when both wage schedules are negotiated together?",
       "paperTitle": "Collective Bargaining, Unions, and the Wage Structure: An International Perspective",
       "authors": [
         "Simon Jäger",
@@ -210,11 +210,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w33267",
       "sourceQuote": "Whether changes in the CBA wage floor for new workers pushes up wages for more senior workers is an open question",
-      "sourceLocation": "NBER PDF：小节“Wage Floors, the Favourability Principle, and Wage Cushions”。",
+      "sourceLocation": "NBER PDF, section on wage floors, the favourability principle, and wage cushions.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w33267/w33267.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "NBER w33267 的公开索引版本",
-      "reviewNote": "作者直接称这一传导为开放问题，并说明工资表通常同时协商的识别障碍。尚未进行后续文献的系统检索；不能推断所有制度与时期均未有相关证据。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Publicly indexed NBER w33267",
+      "reviewNote": "The authors identify this spillover as an open question and describe the joint bargaining obstacle. Subsequent evidence across institutions and periods requires review. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -226,9 +226,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "劳动经济学",
-        "集体议价",
-        "工资不平等"
+        "Labor economics",
+        "Collective bargaining",
+        "Wage inequality"
       ],
       "toolIds": [
         "partial-identification",
@@ -249,17 +249,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "劳动经济学",
-          "集体议价",
-          "工资不平等"
+          "Labor economics",
+          "Collective bargaining",
+          "Wage inequality"
         ]
       }
     },
     {
       "id": "radar-nber-climate-geopolitics",
       "paperId": "doi:10.3386/w34601",
-      "title": "清洁技术转型与地缘政治怎样相互塑造？",
-      "statement": "清洁能源技术和政策怎样改变国家间的依赖与政治激励，而这些政治激励又如何影响创新和转型路径？可从供应链集中度及合作激励建立可检验的机制模型。",
+      "title": "How do clean technology transitions and geopolitics shape one another?",
+      "statement": "How do clean-energy technologies and policies change international dependence and political incentives, and how do those incentives shape innovation and transition paths? Supply-chain concentration and incentives to cooperate are possible mechanisms to test.",
       "paperTitle": "The Economics of Climate Innovation: Technology, Climate Policy, and the Clean Energy Transition",
       "authors": [
         "Eugenie Dugoua",
@@ -270,11 +270,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w34601",
       "sourceQuote": "Understanding the geopolitical impacts of the clean energy transition—including how policy and technology both shape and are shaped by political incentives",
-      "sourceLocation": "NBER PDF：Section 7 Conclusion之前的地缘政治讨论，索引版本印刷页126。",
+      "sourceLocation": "NBER PDF, geopolitics discussion before Section 7, printed page 126 in the indexed version.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w34601/w34601.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "NBER w34601 的公开索引版本",
-      "reviewNote": "所引短句后，作者把这一主题明确列为未来工作。它是较宽的研究议程，中文提出的供应链机制需进一步缩小模型和识别范围；不宣称该领域缺乏全部既有研究。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Publicly indexed NBER w34601",
+      "reviewNote": "The authors identify a broad future research area. A supply-chain mechanism is a proposed focus that needs a narrower model and identification strategy. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -286,9 +286,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "气候经济学",
-        "创新",
-        "国际政治经济学"
+        "Climate economics",
+        "Innovation",
+        "International political economy"
       ],
       "toolIds": [
         "dynamic-programming",
@@ -309,17 +309,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "气候经济学",
-          "创新",
-          "国际政治经济学"
+          "Climate economics",
+          "Innovation",
+          "International political economy"
         ]
       }
     },
     {
       "id": "radar-nber-mental-health-provider-matching",
       "paperId": "doi:10.3386/w36019",
-      "title": "如何改进心理健康服务的供给者匹配？",
-      "statement": "在服务供给者的技能、激励和执业方式不同的情况下，怎样改进患者与供给者的匹配，并识别技能提升、激励改革和匹配改善各自的效果？",
+      "title": "How can we improve matching between mental health patients and providers?",
+      "statement": "When providers differ in skills, incentives, and practice, how can we improve matching and separate the effects of training, incentive reform, and reallocation?",
       "paperTitle": "Economics of Mental Health",
       "authors": [
         "Janet Currie",
@@ -330,11 +330,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w36019",
       "sourceQuote": "Understanding how provider skill, incentives, and practice styles can be improved, and how patients can be better matched to providers",
-      "sourceLocation": "NBER PDF：provider variation讨论末尾，Section 3.8 Efficacy of Mental Health Treatments之前，索引版本印刷页37。",
+      "sourceLocation": "NBER PDF, end of the provider variation discussion before Section 3.8, printed page 37 in the indexed version.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w36019/w36019.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
-      "evidenceVersion": "2026年11月 NBER w36019",
-      "reviewNote": "所引短句之后，作者明确称其为未来研究的重要方向。这里讨论服务配置与识别的经济学问题；最优运输只是可能的建模工具，尚未验证是否满足效用可转移、数据与因果识别条件。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "NBER w36019, November 2026",
+      "reviewNote": "The authors identify provider matching as a future direction. Optimal transport is a candidate modeling tool. Transferability, data availability, and causal identification require separate checks. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -346,9 +346,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "卫生经济学",
-        "匹配",
-        "激励设计"
+        "Health economics",
+        "Matching",
+        "Incentive design"
       ],
       "toolIds": [
         "optimal-transport",
@@ -369,17 +369,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "卫生经济学",
-          "匹配",
-          "激励设计"
+          "Health economics",
+          "Matching",
+          "Incentive design"
         ]
       }
     },
     {
       "id": "radar-nber-investor-belief-heterogeneity",
       "paperId": "doi:10.3386/w34446",
-      "title": "投资者预期的持久差异由什么决定？",
-      "statement": "在已有个人经历、信息与人口特征之外，哪些机制解释投资者回报和现金流预期的持久差异？如何把调查、行政记录和结构模型结合，以区分多种相互相关的解释？",
+      "title": "What explains persistent differences in investor beliefs?",
+      "statement": "Beyond experience, information, and demographics, what drives persistent differences in expected returns and cash flows? Can surveys, administrative data, and structural models distinguish correlated explanations?",
       "paperTitle": "Investor Beliefs and Expectation Formation",
       "authors": [
         "Stefano Giglio",
@@ -394,11 +394,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w34446",
       "sourceQuote": "much of the cross-sectional variation in expectations of returns and cash flows remains unexplained.",
-      "sourceLocation": "作者公开PDF：Section 6.3 The determinants of the cross-section of beliefs，印刷页20。",
+      "sourceLocation": "Author-hosted PDF, Section 6.3 on the cross-section of beliefs, printed page 20.",
       "evidenceUrl": "https://pages.stern.nyu.edu/~jstroebe/PDF/GMRSUX_BeliefsExpectation_ARFE.pdf",
       "evidenceAccess": "public_author_pdf",
-      "evidenceVersion": "作者公开PDF，2025年9月",
-      "reviewNote": "该段处在Areas for Further Research内，并明确建议进一步识别信念决定因素。综述承认已有多种解释，本条不把异质性的存在或已识别机制误称为未解决。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Author-hosted PDF, September 2025",
+      "reviewNote": "The further-research section calls for work on the determinants of belief differences and reviews several existing explanations. AI assisted the source check of this version.",
       "reviewStatus": "source_checked",
       "reviewedBy": "AI-assisted source check",
       "reviewedAt": "2026-11-30T16:34:40.582135Z",
@@ -410,9 +410,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "金融经济学",
-        "预期形成",
-        "行为经济学"
+        "Financial economics",
+        "Expectation formation",
+        "Behavioral economics"
       ],
       "toolIds": [
         "bayes-plausibility",
@@ -436,17 +436,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "金融经济学",
-          "预期形成",
-          "行为经济学"
+          "Financial economics",
+          "Expectation formation",
+          "Behavioral economics"
         ]
       }
     },
     {
       "id": "radar-ssrn-identity-group-feedback",
       "paperId": "doi:10.2139/ssrn.5524105",
-      "title": "个人自我形象如何与群体认同互相影响？",
-      "statement": "如何把个人维护自我形象的动机与群体认同放进同一框架，解释群体怎样影响成员的认知策略，以及个体信念怎样累积成为群体动态？",
+      "title": "How do self-image and group identity shape each other?",
+      "statement": "Can one model show how self-image and group identity affect members’ beliefs and how individual beliefs drive group dynamics?",
       "paperTitle": "Identity as Self-Image",
       "authors": [
         "Roland Bénabou",
@@ -457,11 +457,11 @@
       "sourceName": "SSRN",
       "sourceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5524105",
       "sourceQuote": "the interplay between group-based and self-image-based approaches to identity remains underexplored.",
-      "sourceLocation": "作者公开PDF：Section 5.1 Collective identity, groupthink, and stereotypes末尾，印刷页56。",
+      "sourceLocation": "Author-hosted PDF, end of Section 5.1, printed page 56.",
       "evidenceUrl": "https://luca-henkel.github.io/papers/Self_image_review.pdf",
       "evidenceAccess": "public_author_pdf",
-      "evidenceVersion": "2026-06-05作者修订稿；SSRN元数据年份2025",
-      "reviewNote": "SSRN条目发表于2025年；证据取自作者网站2026-06-05修订稿，版本差异已显式记录。作者已回顾若干理论与实验，缺口是两类认同机制之间的联系，并非认同研究整体未被解决。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Author revision dated June 5, 2026. SSRN lists the 2025 record.",
+      "reviewNote": "Evidence comes from the named author revision. The authors review related theory and experiments and point to a gap linking the two identity mechanisms. AI assisted the source check of this version.",
       "reviewStatus": "source_checked",
       "reviewedBy": "AI-assisted source check",
       "reviewedAt": "2026-11-30T16:34:40.582135Z",
@@ -473,9 +473,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "行为经济学",
-        "社会认同",
-        "群体信念"
+        "Behavioral economics",
+        "Social identity",
+        "Group beliefs"
       ],
       "toolIds": [
         "lattice-order",
@@ -496,17 +496,17 @@
         "sourceId": "ssrn",
         "sourceName": "SSRN",
         "domains": [
-          "行为经济学",
-          "社会认同",
-          "群体信念"
+          "Behavioral economics",
+          "Social identity",
+          "Group beliefs"
         ]
       }
     },
     {
       "id": "radar-nber-ai-within-job-tasks",
       "paperId": "doi:10.3386/w33076",
-      "title": "生成式AI怎样重组职业内部的任务？",
-      "statement": "生成式AI的采用如何改变同一职业内部的具体任务，而不仅是职业数量？怎样衡量任务替代、任务新增与技能需求的变化，并区分不同企业的采用路径？",
+      "title": "How does generative AI reorganize tasks within occupations?",
+      "statement": "How does adoption change tasks within a job? Measure task displacement, new tasks, and skill needs, and distinguish firms’ adoption paths.",
       "paperTitle": "AI and Finance",
       "authors": [
         "Andrea L. Eisfeldt",
@@ -517,11 +517,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w33076",
       "sourceQuote": "future research can help to understand the resulting changes in what workers do within their jobs.",
-      "sourceLocation": "NBER PDF：D. Directions for Future Work，关于生成式AI与劳动的段落。",
+      "sourceLocation": "NBER PDF, subsection D on future work, passage on generative AI and labor.",
       "evidenceUrl": "https://www.nber.org/system/files/working_papers/w33076/w33076.pdf",
       "evidenceAccess": "search_indexed_public_excerpt",
       "evidenceVersion": "2024 NBER working paper",
-      "reviewNote": "作者把职业内部任务变化列为未来方向；工具标签与企业采用路径是平台的细化建议。该论文后续发表版本及2024年之后的相关证据需要另行回顾，不能用此历史表述证明问题今天仍未解决。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "reviewNote": "The authors identify changes in within-occupation tasks as a future direction. Firm adoption paths and tool tags are proposed extensions. Check the published version and later evidence. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -533,9 +533,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "人工智能",
-        "劳动经济学",
-        "企业金融"
+        "Artificial intelligence",
+        "Labor economics",
+        "Corporate finance"
       ],
       "toolIds": [
         "dynamic-programming",
@@ -555,17 +555,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "人工智能",
-          "劳动经济学",
-          "企业金融"
+          "Artificial intelligence",
+          "Labor economics",
+          "Corporate finance"
         ]
       }
     },
     {
       "id": "radar-nber-policy-bounded-rationality",
       "paperId": "doi:10.3386/w16207",
-      "title": "决策理论之外，何谓有效的政策分析？",
-      "statement": "当政策过程不能近似为单一理性规划者的决策时，怎样定义并评价有效的政策分析？在认知约束、信念分歧与多主体共同选择下，部分知识应如何呈现和使用？",
+      "title": "How should policy analysis work beyond individual decision theory?",
+      "statement": "How should we define and evaluate policy analysis when a single rational planner is a poor approximation? How can collective decisions use partial knowledge under cognitive limits and disagreement?",
       "paperTitle": "Policy Analysis with Incredible Certitude",
       "authors": [
         "Charles F. Manski"
@@ -575,11 +575,11 @@
       "sourceName": "NBER",
       "sourceUrl": "https://www.nber.org/papers/w16207",
       "sourceQuote": "There remains an open question of what constitutes effective analysis when policy making is not adequately approximated by decision theory.",
-      "sourceLocation": "LSE公开作者稿：Section 9 Credible Policy Analysis末尾，PDF第40页（页面印刷页39）。",
+      "sourceLocation": "LSE author draft, end of Section 9 on credible policy analysis, PDF page 40, printed page 39.",
       "evidenceUrl": "https://sticerd.lse.ac.uk/seminarpapers/ifs09022011.pdf",
       "evidenceAccess": "public_institutional_pdf",
-      "evidenceVersion": "2010-09-19作者稿；NBER初稿2010年7月",
-      "reviewNote": "历史作者开放表述，证据来自2010-09-19修订稿。此条用于追踪研究议程的演变；未检查2010年以后的解决进展，不能据此标注为当前公认未解。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Author draft dated September 19, 2010. NBER first draft July 2010.",
+      "reviewNote": "Historical question from the cited revision. Later progress needs a literature review. AI assisted the source check of this version.",
       "reviewStatus": "source_checked",
       "reviewedBy": "AI-assisted source check",
       "reviewedAt": "2026-11-30T16:34:40.582135Z",
@@ -591,9 +591,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "公共经济学",
-        "决策理论",
-        "部分识别"
+        "Public economics",
+        "Decision theory",
+        "Partial identification"
       ],
       "toolIds": [
         "partial-identification",
@@ -612,17 +612,17 @@
         "sourceId": "nber",
         "sourceName": "NBER",
         "domains": [
-          "公共经济学",
-          "决策理论",
-          "部分识别"
+          "Public economics",
+          "Decision theory",
+          "Partial identification"
         ]
       }
     },
     {
       "id": "radar-ssrn-political-growth-mechanism",
       "paperId": "url:ee11b69dd0168ca5f858",
-      "title": "政治代表资历与州经济增长的关联来自哪里？",
-      "statement": "在文中研究的美国历史样本内，国会代表资历与州增长的关联为何未被联邦资金地理分配所解释？可否识别其他传导渠道，或检验遗漏因素是否驱动关联？",
+      "title": "What links congressional seniority to state economic growth?",
+      "statement": "In the historical US sample, why does the geography of federal funding leave the seniority–growth relationship unexplained? Can other channels or omitted factors account for it?",
       "paperTitle": "Congressional Distributive Politics and State Economic Performance",
       "authors": [
         "Steven D. Levitt",
@@ -633,11 +633,11 @@
       "sourceName": "SSRN",
       "sourceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=226989",
       "sourceQuote": "The source of the growth relationships we identify therefore remains an open question.",
-      "sourceLocation": "SSRN公开摘要最后一句；Date Written: April 1994；亦为NBER Working Paper w4721。",
+      "sourceLocation": "Final sentence of the public SSRN abstract, written April 1994. Also NBER Working Paper w4721.",
       "evidenceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=226989",
       "evidenceAccess": "public_abstract_page",
-      "evidenceVersion": "Date Written 1994年4月；SSRN页面元数据",
-      "reviewNote": "历史作者开放表述。原文发现的是特定历史样本中的关系；这里不把关联提升为因果效应，也没有核验1994年后的机制研究。SSRN页面的2023修订时间不被当作研究年份；未核验DOI故留空。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "SSRN metadata and the April 1994 version",
+      "reviewNote": "Historical source reporting an association in a specific sample. Causality and post-1994 work require separate review. The SSRN revision date is distinct from the study date. AI assisted the source check of this version.",
       "reviewStatus": "source_checked",
       "reviewedBy": "AI-assisted source check",
       "reviewedAt": "2026-11-30T16:34:40.582135Z",
@@ -649,9 +649,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "政治经济学",
-        "地方增长",
-        "因果识别"
+        "Political economy",
+        "Regional growth",
+        "Causal identification"
       ],
       "toolIds": [
         "partial-identification",
@@ -670,17 +670,17 @@
         "sourceId": "ssrn",
         "sourceName": "SSRN",
         "domains": [
-          "政治经济学",
-          "地方增长",
-          "因果识别"
+          "Political economy",
+          "Regional growth",
+          "Causal identification"
         ]
       }
     },
     {
       "id": "radar-ssrn-crisis-household-recovery",
       "paperId": "url:841c070906d3c7496ed8",
-      "title": "经济复苏是否意味着危机致贫家庭同步恢复？",
-      "statement": "在金融危机中陷入贫困的家庭，会不会随着总量经济复苏而恢复？如何追踪同一家庭的收入、消费与就业轨迹，区分暂时冲击、持久损失及家庭构成变化？",
+      "title": "Do households impoverished by a crisis recover with the economy?",
+      "statement": "Track income, consumption, and employment for the same households during aggregate recovery. Distinguish temporary shocks, persistent losses, and changes in household composition.",
       "paperTitle": "The Impact of Financial Crises on Labor Markets, Household Incomes, and Poverty: A Review of Evidence",
       "authors": [
         "Peter Fallon",
@@ -691,11 +691,11 @@
       "sourceName": "SSRN",
       "sourceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=873704",
       "sourceQuote": "whether households plunged into poverty during a crisis are able to recover as the economy does remains an open question.",
-      "sourceLocation": "SSRN公开摘要最后一句；World Bank Research Observer 17(1), 21–45（2002）。",
+      "sourceLocation": "Final sentence of the public SSRN abstract. World Bank Research Observer 17(1), 21–45 (2002).",
       "evidenceUrl": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=873704",
       "evidenceAccess": "search_indexed_public_abstract",
-      "evidenceVersion": "2002出版摘要，SSRN记录2008上传",
-      "reviewNote": "这是2002年综述的历史作者开放表述，不能推出2026年此问题仍未被研究或解决。SSRN的2008上传时间不当作论文年份；尚未核验后续研究与DOI。只保存一段短引文，不转载摘要或全文。 核对由AI辅助完成；这里只确认作者在所列版本中的表述，不是同行评审或对当前未解状态的认证。",
+      "evidenceVersion": "Published abstract from 2002, uploaded to SSRN in 2008",
+      "reviewNote": "Historical question from a 2002 review. The SSRN upload date is distinct from publication. Subsequent work and DOI require review. AI assisted the source check of this version.",
       "reviewStatus": "needs_review",
       "reviewedBy": "",
       "reviewedAt": "",
@@ -707,9 +707,9 @@
       "authorClaimOnly": true,
       "notGloballyVerified": true,
       "domains": [
-        "发展经济学",
-        "金融危机",
-        "贫困动态"
+        "Development economics",
+        "Financial crises",
+        "Poverty dynamics"
       ],
       "toolIds": [
         "partial-identification",
@@ -728,9 +728,9 @@
         "sourceId": "ssrn",
         "sourceName": "SSRN",
         "domains": [
-          "发展经济学",
-          "金融危机",
-          "贫困动态"
+          "Development economics",
+          "Financial crises",
+          "Poverty dynamics"
         ]
       }
     }
@@ -738,28 +738,28 @@
   "excludedQuestions": [
     {
       "id": "question:9ee439cd637c99e99e2d",
-      "reason": "unresolved修饰责任归属，不是作者留待未来解决的研究命题。",
+      "reason": "The word unresolved describes attribution of responsibility in the source.",
       "reviewedAt": "2026-11-30T16:38:33.576987Z",
       "reviewedBy": "AI-assisted source check",
       "evidenceUrl": "https://doi.org/10.2139/ssrn.7670598"
     },
     {
       "id": "question:cb343cef1586c60d1174",
-      "reason": "unresolved修饰历史政策选择；本文即研究该选择，不构成作者未回答的开放问题。",
+      "reason": "The paper studies the historical policy choice described as unresolved.",
       "reviewedAt": "2026-11-30T16:38:33.576987Z",
       "reviewedBy": "AI-assisted source check",
       "evidenceUrl": "https://doi.org/10.2139/ssrn.7697158"
     },
     {
       "id": "question:81170fb36f9d7eca30d9",
-      "reason": "摘要前部以开放问题引入动机，后文三项关键发现和总结回答了该问题；不能按前部单句判为仍开放。",
+      "reason": "The question motivates the abstract. Its three findings and conclusion address it.",
       "reviewedAt": "2026-11-30T16:38:33.576987Z",
       "reviewedBy": "AI-assisted source check",
       "evidenceUrl": "https://doi.org/10.2139/ssrn.7681381"
     },
     {
       "id": "question:da2f55e9aaa29af3c403",
-      "reason": "摘要首句的开放问题用于引入研究动机；后文已识别NFL球探手掌阈值对工资和表现的效应，末句回答了任意筛选规则能否造成持续工资错配。保留论文，排除本文已回答的动机句。",
+      "reason": "The paper answers the motivating question by identifying effects of an NFL hand-size cutoff on pay and performance. Keep the paper and exclude the answered question.",
       "reviewedAt": "2026-11-30T16:49:50.051583Z",
       "reviewedBy": "AI-assisted source check",
       "evidenceUrl": "https://api.crossref.org/works/10.2139/ssrn.7571342"
@@ -768,7 +768,7 @@
       "id": "question:5ddfeebb8aa5ebbee9ec",
       "kind": "duplicate_record",
       "duplicateOf": "question:3d4a664d2096f6be8cf9",
-      "reason": "与保留记录题名一致、作者集合相同且问题摘句完全相同。作为重复研究方向合并展示，保留两个书目来源供核对；这不是对其开放状态的否定。",
+      "reason": "The retained record has the same title, authors, and excerpt. Count one research direction and retain both bibliographic sources.",
       "reviewedAt": "2026-11-30T16:51:44.796010Z",
       "reviewedBy": "AI-assisted duplicate check",
       "evidenceUrl": "https://doi.org/10.2139/ssrn.7338620"
@@ -777,7 +777,7 @@
       "id": "question:a9938ba4ae7b77868f1f",
       "kind": "duplicate_record",
       "duplicateOf": "question:d0a739f00da17f8e8bd7",
-      "reason": "与保留记录题名一致、作者集合相同且问题摘句完全相同。作为重复研究方向合并展示，保留两个书目来源供核对；这不是对其开放状态的否定。",
+      "reason": "The retained record has the same title, authors, and excerpt. Count one research direction and retain both bibliographic sources.",
       "reviewedAt": "2026-11-30T16:51:44.796010Z",
       "reviewedBy": "AI-assisted duplicate check",
       "evidenceUrl": "https://doi.org/10.2139/ssrn.7478665"

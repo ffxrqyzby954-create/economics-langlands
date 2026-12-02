@@ -61,12 +61,14 @@ test('the new research path stays inside existing subspaces and keeps the homepa
   const ctx={icon:()=>'',release:'test'};
   assert.equal(spaceFor('discovery')?.id,'knowledge');
   assert.equal(spaceFor('exchange')?.id,'collaborate');
+  assert.equal(spaceFor('research-gaps')?.id,'questions');
   assert.equal(ROUTES.filter(([id])=>id==='discovery').length,1);
   assert.equal(ROUTES.filter(([id])=>id==='exchange').length,1);
   const host={innerHTML:''};
   renderDiscover(host,ctx);
   assert.equal((host.innerHTML.match(/class="home-space"/g)||[]).length,SPACES.length);
   assert.equal(SPACES.length,3);
+  assert.match(host.innerHTML,/href="#research-gaps"/);
   renderSpace(host,'knowledge',ctx);
   assert.match(host.innerHTML,/href="#discovery"/);
   renderSpace(host,'collaborate',ctx);
@@ -86,6 +88,7 @@ test('application loads both workspaces and provides navigation plus decoded con
   assert.match(app,/navigate\s*:\s*/);
   assert.match(html,/href="transfer-lab\.css"/);
   assert.match(html,/href="research-exchange\.css"/);
+  assert.match(html,/<html lang="en">/);
 });
 
 test('turning a transfer into collaborative tasks preserves exact statements, versions and every unresolved obligation',async()=>{

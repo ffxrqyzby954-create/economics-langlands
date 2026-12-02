@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "version": "1.1.0",
-  "updatedAt": "2026-12-01T04:04:15+09:00",
+  "version": "1.1.1",
+  "updatedAt": "2026-12-02",
   "repository": "ffxrqyzby954-create/economics-langlands",
   "interpretation": "Versioned research tasks. Public GitHub discussions are collaboration records; closing an issue does not verify its scientific claims.",
   "maintainers": [
@@ -10,17 +10,17 @@
   "projects": [
     {
       "id": "RESERVE-INFO",
-      "version": "1.1.0",
-      "title": "资本储备与信息获取的替代关系",
-      "subtitle": "首个有限模型已经给出证明与可复算实验，继续开放独立审阅和扩展。",
+      "version": "1.1.1",
+      "title": "Capital reserves and information acquisition",
+      "subtitle": "The finite model has an analytical proof and reproducible experiment, open to review and extension.",
       "domains": [
-        "金融经济学",
-        "信息经济学",
-        "契约理论"
+        "Financial economics",
+        "Information economics",
+        "Contract theory"
       ],
-      "question": "在明确的损失、信息成本与资源约束下，何时更精细的信息可以降低达到同一风险目标所需的储备？何时信息与储备反而互补？",
-      "insight": "信息改变有限干预资源落在高风险状态上的概率，储备吸收干预后的残余损失。共同状态—行动分布保留约束；后验风险阈值进一步刻画何时严格节省资本。",
-      "scope": "已交付有限状态、信号后随机化干预、事前期望干预预算和期望未覆盖损失约束的基准案例。一般战略信息获取、真实监管资本、经验识别与制度适用性仍需独立研究。",
+      "question": "Under stated loss, information cost, and budget assumptions, when can finer information reduce the reserves needed to meet a risk target? When are information and reserves complements?",
+      "insight": "Information determines how well scarce intervention resources target high-risk states. Reserves absorb losses after intervention. A common state–action law preserves constraints, and a posterior cutoff characterizes strictly lower capital.",
+      "scope": "The baseline uses finite states, post-signal randomized mitigation, an ex ante expected action budget, and expected uncovered loss. Strategic acquisition, regulatory capital, empirical identification, and institutional fit remain open.",
       "status": "open-research-programme",
       "claimStatus": "scoped-case-available",
       "sourceRecords": [
@@ -31,24 +31,24 @@
       ],
       "sources": [
         {
-          "title": "现有项目的有限信息比较研究笔记",
+          "title": "Finite information comparison research note",
           "url": "research/transfer_research.md",
           "kind": "project-note"
         },
         {
-          "title": "既有储备配置模型与真实数据诊断",
+          "title": "Existing reserve model and historical-data diagnostic",
           "url": "empirical/methodology.md",
           "kind": "reproducible-diagnostic"
         },
         {
-          "title": "本项目的有限模型、完整证明与反例边界",
+          "title": "Finite model, full proof, and boundary cases",
           "url": "docs/reserve-information-case.md",
           "kind": "case-manuscript"
         }
       ],
       "attribution": {
-        "origin": "用户提出的研究方向",
-        "scaffold": "OpenAI assistant 按项目发起者授权完成任务框架与有限基准案例；数学来源保留原作者，独立人工审阅待完成",
+        "origin": "Research direction proposed by the project owner",
+        "scaffold": "An OpenAI assistant prepared the task structure and finite case with the project owner’s authorization. Original sources retain attribution. Independent human review is pending.",
         "contributors": []
       },
       "history": [
@@ -63,13 +63,19 @@
           "kind": "case-published",
           "summary": "发布有限模型的解析证明、严格性条件、两类反例与确定性复现实验；一般研究议程继续开放。",
           "at": "2026-12-01T04:04:15+09:00"
+        },
+        {
+          "version": "1.1.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ],
       "caseStudy": {
         "id": "RESERVE-INFO-CASE-001",
         "version": "1.0.0",
         "route": "reserve-info",
-        "title": "资本储备与信息获取：一个可证明、可复算的完整案例",
+        "title": "Capital reserves and information acquisition case study",
         "status": "published-awaiting-external-review",
         "manuscript": "docs/reserve-information-case.md",
         "results": "data/reserve-information-results.json"
@@ -80,41 +86,41 @@
     {
       "id": "EL-TASK-001",
       "projectId": "RESERVE-INFO",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "role": "economic-model",
-      "title": "写清信息与储备的经济模型",
-      "summary": "定义同一风险目标下的信息选择、储备决策与可行域，让替代和互补成为可判定的经济命题。",
+      "title": "Specify the economics of information and reserves",
+      "summary": "Define the information choice, reserve decision, and feasible set at a fixed risk target so substitution and complementarity become precise claims.",
       "status": "in-review",
       "dependencies": [],
-      "deliverable": "一份有完整符号、量词、时序、约束和反例边界的模型说明。",
+      "deliverable": "A model specification with notation, quantifiers, timing, constraints, and boundary counterexamples.",
       "acceptanceCriteria": [
         {
           "id": "MODEL-1",
-          "text": "明确状态、先验、信号、储备与行动空间，并定义信息成本、储备成本及风险目标。"
+          "text": "Specify states, prior, signals, reserves, and actions. Define information costs, reserve costs, and the risk target."
         },
         {
           "id": "MODEL-2",
-          "text": "给出可行域与可比性条件；区分风险保持、期望福利改善和资本需求下降三类结论。"
+          "text": "Give feasible sets and comparability conditions. Distinguish preservation of risk, welfare improvement, and lower capital."
         },
         {
           "id": "MODEL-3",
-          "text": "逐项说明信息、资源、激励和福利约束；若无策略参与者，明确标为单人决策模型。"
+          "text": "State information, resource, incentive, and welfare constraints. Label single-agent models explicitly."
         },
         {
           "id": "MODEL-4",
-          "text": "给出至少一个可复算基准例与一个替代关系失效的边界例，保留所有原始来源。"
+          "text": "Give a reproducible baseline and a boundary case where substitution fails. Cite the original sources."
         }
       ],
       "evidenceType": "economic-model-and-boundary-examples",
       "skills": [
-        "理论经济学",
-        "金融经济学",
-        "模型写作"
+        "Economic theory",
+        "Financial economics",
+        "Model specification"
       ],
       "contributions": [
         {
           "name": "OpenAI assistant",
-          "role": "有限模型与经济边界",
+          "role": "Finite model and economic boundary cases",
           "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
           "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
           "addressedCriteria": [
@@ -123,7 +129,7 @@
             "MODEL-3",
             "MODEL-4"
           ],
-          "disclosure": "已给出状态、时序、期望资源预算、风险目标、最优储备及两个失效边界。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+          "disclosure": "The artifact gives states, timing, expected budget, risk target, optimal reserves, and two boundary cases. The project owner proposed the direction and authorized publication. AI produced and independently checked the derivation and implementation. External human review, Lean compilation, and real-data testing are pending."
         }
       ],
       "review": null,
@@ -150,49 +156,55 @@
           "kind": "artifact-submitted",
           "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的有限模型与经济边界，交付物已发布并等待独立审阅；保留原验收标准。",
           "at": "2026-12-01T04:04:15+09:00"
+        },
+        {
+          "version": "1.1.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     },
     {
       "id": "EL-TASK-002",
       "projectId": "RESERVE-INFO",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "role": "mathematics",
-      "title": "证明替代关系的比较静态条件",
-      "summary": "刻画信息精度提高何时降低所需储备；同时辨明严格性、边界和互补情形。",
+      "title": "Prove comparative statics for substitution",
+      "summary": "Characterize when higher accuracy lowers required capital, including strictness, boundary cases, and complementarity.",
       "status": "in-review",
       "dependencies": [
         "EL-TASK-001"
       ],
-      "deliverable": "一份条件完整的定理与逐步证明，或否定候选命题的反例。",
+      "deliverable": "A theorem with complete conditions and proof, or a counterexample to the candidate claim.",
       "acceptanceCriteria": [
         {
           "id": "MATH-1",
-          "text": "引用模型的确切版本，给出全部量词、存在性条件和欲比较的值函数。"
+          "text": "Cite the exact model version, all quantifiers and existence conditions, and the value functions being compared."
         },
         {
           "id": "MATH-2",
-          "text": "明确构造源模型到目标模型的映射，核查状态—行动分布、预算与相关激励约束。"
+          "text": "Construct the source-to-target map and check the state–action law, budget, and relevant incentives."
         },
         {
           "id": "MATH-3",
-          "text": "证明储备需求的方向，而非仅证明更好信息弱提高价值；说明额外所需的单交叉、序或正则条件。"
+          "text": "Prove the direction of capital demand. State the additional single-crossing, order, or regularity assumptions beyond an information value comparison."
         },
         {
           "id": "MATH-4",
-          "text": "完整论证所有引理，并用反例标出省略假设的后果；数值检验单独列为诊断。"
+          "text": "Prove each lemma and give counterexamples for omitted assumptions. List numerical tests as diagnostics."
         }
       ],
       "evidenceType": "mathematical-proof-or-counterexample",
       "skills": [
-        "比较静态",
-        "凸分析",
-        "概率与序结构"
+        "Comparative statics",
+        "Convex analysis",
+        "Probability and order"
       ],
       "contributions": [
         {
           "name": "OpenAI assistant",
-          "role": "解析证明与反例",
+          "role": "Analytical proof and counterexamples",
           "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
           "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
           "addressedCriteria": [
@@ -201,7 +213,7 @@
             "MATH-3",
             "MATH-4"
           ],
-          "disclosure": "已给出有限实验迁移、后验阈值对偶、严格改进条件、二元闭式解与反例证明。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+          "disclosure": "The artifact gives finite experiment transfer, posterior cutoff duality, strictness, a binary closed form, and counterexamples. The project owner proposed the direction and authorized publication. AI produced and independently checked the derivation and implementation. External human review, Lean compilation, and real-data testing are pending."
         }
       ],
       "review": null,
@@ -228,45 +240,51 @@
           "kind": "artifact-submitted",
           "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的解析证明与反例，交付物已发布并等待独立审阅；保留原验收标准。",
           "at": "2026-12-01T04:04:15+09:00"
+        },
+        {
+          "version": "1.1.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     },
     {
       "id": "EL-TASK-003",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "role": "formalization",
-      "title": "将已审阅命题连接到 Lean",
-      "summary": "先核对经济语义，再形式化有限对象、可行策略与一个明确范围内的迁移引理。",
+      "title": "Formalize a reviewed result in Lean",
+      "summary": "Check the economics, then formalize finite objects, feasible policies, and a scoped transfer lemma.",
       "status": "open",
       "dependencies": [
         "EL-TASK-001",
         "EL-TASK-002"
       ],
-      "deliverable": "固定版本的 Lean 源码、依赖锁定、编译记录与公理审计。",
+      "deliverable": "Pinned Lean source and dependencies, compilation record, and axiom audit.",
       "acceptanceCriteria": [
         {
           "id": "LEAN-1",
-          "text": "逐项对照自然语言定义、量词和 Lean 类型；声明与审阅命题一致的证明范围。"
+          "text": "Match natural-language definitions and quantifiers to Lean types. State the scope reviewed."
         },
         {
           "id": "LEAN-2",
-          "text": "对验收范围内的全部声明移除 sorry、admit 和把结论写成新增公理的做法。"
+          "text": "Remove sorry, admit, and any axiom that assumes the conclusion from the accepted scope."
         },
         {
           "id": "LEAN-3",
-          "text": "提供固定源码提交、Lean/Mathlib 版本、复现命令、CI 运行链接和 #print axioms 结果。"
+          "text": "Provide the source commit, Lean and Mathlib versions, reproduction commands, CI link, and #print axioms output."
         },
         {
           "id": "LEAN-4",
-          "text": "由复核者确认编译成功与语义对应；未形式化部分继续标明未完成。"
+          "text": "Have a reviewer check compilation and meaning. Mark the parts awaiting formalization."
         }
       ],
       "evidenceType": "scoped-formal-proof",
       "skills": [
         "Lean",
         "Mathlib",
-        "类型与定义审计"
+        "Type and definition audit"
       ],
       "contributions": [],
       "review": null,
@@ -287,49 +305,55 @@
           "at": "2026-11-30T18:37:25Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #3；尚未认领或验收。"
+        },
+        {
+          "version": "1.0.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     },
     {
       "id": "EL-TASK-004",
       "projectId": "RESERVE-INFO",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "role": "software",
-      "title": "实现可复算的储备—信息实验",
-      "summary": "把模型做成能比较政策、显示约束残差并复现边界情形的小工具。",
+      "title": "Implement the reproducible reserves experiment",
+      "summary": "Build an experiment to compare policies, show constraint residuals, and reproduce boundary cases.",
       "status": "in-review",
       "dependencies": [
         "EL-TASK-001"
       ],
-      "deliverable": "公开实现、运行说明、固定输入与可重现输出，以及一个交互实验。",
+      "deliverable": "Public implementation, run instructions, pinned inputs, reproducible outputs, and an interactive experiment.",
       "acceptanceCriteria": [
         {
           "id": "CODE-1",
-          "text": "实现模型版本中约定的可行域、信息结构与损失；明示算法的输入限制和容差。"
+          "text": "Implement the versioned feasible set, information structure, and loss. State input limits and tolerances."
         },
         {
           "id": "CODE-2",
-          "text": "用至少一个可手算例核对最优值与策略，并报告预算、概率与其他约束的最大残差。"
+          "text": "Use a hand-computable example to check the optimum and policy. Report maxima of budget, probability, and other residuals."
         },
         {
           "id": "CODE-3",
-          "text": "提供无随机性或固定种子的复现命令；正确处理不可行、缺失数据和数值异常。"
+          "text": "Provide deterministic or seed-pinned reproduction commands. Handle infeasibility, missing data, and numerical errors."
         },
         {
           "id": "CODE-4",
-          "text": "界面区分数值证书和数学证明，导出输入、参数、代码版本与结果。"
+          "text": "Label numerical certificates and proofs separately. Export inputs, parameters, code versions, and results."
         }
       ],
       "evidenceType": "reproducible-implementation",
       "skills": [
         "Python / JavaScript",
-        "优化算法",
-        "交互设计"
+        "Optimization algorithms",
+        "Interaction design"
       ],
       "contributions": [
         {
           "name": "OpenAI assistant",
-          "role": "计算实现与交互实验",
+          "role": "Implementation and interactive experiment",
           "artifactUrl": "https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info",
           "artifactVersion": "RESERVE-INFO-CASE-001 v1.0.0",
           "addressedCriteria": [
@@ -338,7 +362,7 @@
             "CODE-3",
             "CODE-4"
           ],
-          "disclosure": "已给出确定性有限实验优化器、闭式解交叉核验、约束残差、版本化导出和交互界面。 用户提出研究方向并授权发布；本次推导、实现和独立代理复核由 AI 完成，尚无外部人工审稿、Lean 编译或真实数据检验。"
+          "disclosure": "The artifact gives the deterministic optimizer, closed-form cross-checks, residuals, versioned exports, and interactive interface. The project owner proposed the direction and authorized publication. AI produced and independently checked the derivation and implementation. External human review, Lean compilation, and real-data testing are pending."
         }
       ],
       "review": null,
@@ -365,45 +389,51 @@
           "kind": "artifact-submitted",
           "summary": "登记 RESERVE-INFO-CASE-001 v1.0.0 的计算实现与交互实验，交付物已发布并等待独立审阅；保留原验收标准。",
           "at": "2026-12-01T04:04:15+09:00"
+        },
+        {
+          "version": "1.1.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     },
     {
       "id": "EL-TASK-005",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "role": "empirical",
-      "title": "设计真实数据的样本外检验",
-      "summary": "把理论里的信息与储备变量映射到可获得的数据，并检验模型对样本外风险的描述能力。",
+      "title": "Design an out-of-sample empirical test",
+      "summary": "Map information and reserves to available data, then evaluate the model’s description of risk out of sample.",
       "status": "open",
       "dependencies": [
         "EL-TASK-001",
         "EL-TASK-004"
       ],
-      "deliverable": "数据字典、合法可复现的数据路径、预先确定的样本划分与诊断报告。",
+      "deliverable": "A data dictionary, lawful reproduction path, predetermined sample split, and diagnostic report.",
       "acceptanceCriteria": [
         {
           "id": "DATA-1",
-          "text": "说明数据来源、许可、时间覆盖、单位和模型变量的对应；没有可公开原始数据时提供合法访问步骤。"
+          "text": "Document sources, licenses, dates, units, and variable mappings. Give legitimate access instructions for restricted data."
         },
         {
           "id": "DATA-2",
-          "text": "固定训练/验证/测试的时间边界，防止未来信息泄漏；公开基准政策与选择标准。"
+          "text": "Pin chronological training, validation, and testing boundaries. Publish baseline policies and selection criteria and prevent look-ahead."
         },
         {
           "id": "DATA-3",
-          "text": "报告风险、福利和资源约束的样本外结果、误差或不确定性，以及失效情形。"
+          "text": "Report out-of-sample risk, welfare, and resource outcomes, uncertainty or errors, and failures."
         },
         {
           "id": "DATA-4",
-          "text": "将经验诊断、识别假设与数学结论分开，记录新证据应触发哪些模型或下游任务重验。"
+          "text": "Record empirical results, identifying assumptions, and mathematical claims separately. Identify which downstream claims must be rechecked."
         }
       ],
       "evidenceType": "empirical-diagnostic",
       "skills": [
-        "计量经济学",
-        "数据处理",
-        "复现研究"
+        "Econometrics",
+        "Data processing",
+        "Reproducible research"
       ],
       "contributions": [],
       "review": null,
@@ -424,44 +454,50 @@
           "at": "2026-11-30T18:37:34Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #5；尚未认领或验收。"
+        },
+        {
+          "version": "1.0.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     },
     {
       "id": "EL-TASK-006",
       "projectId": "RESERVE-INFO",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "role": "practice",
-      "title": "核对制度约束与实践反馈",
-      "summary": "请银行从业者、政策研究者或熟悉数据的参与者指出模型遗漏的制度条件和实施摩擦。",
+      "title": "Review institutional constraints and practical feedback",
+      "summary": "Ask bank practitioners, policy researchers, and data specialists to identify missing institutional conditions and implementation frictions.",
       "status": "open",
       "dependencies": [
         "EL-TASK-001"
       ],
-      "deliverable": "有来源的制度约束说明、可匿名化案例和逐项模型反馈。",
+      "deliverable": "Sourced institutional constraints, examples suitable for deidentification, and specific model feedback.",
       "acceptanceCriteria": [
         {
           "id": "PRACTICE-1",
-          "text": "标明适用机构、司法辖区、制度日期及公开规则来源；个人经验明确标为经验。"
+          "text": "Identify institutions, jurisdiction, effective dates, and public rules. Label personal experience."
         },
         {
           "id": "PRACTICE-2",
-          "text": "逐项对应模型中的时序、可得信息、风险口径与储备约束，说明是否可实施。"
+          "text": "Map the timing, information, risk definition, and reserve rules to model objects and check feasibility."
         },
         {
           "id": "PRACTICE-3",
-          "text": "给出至少一个会改变模型可行域或变量定义的具体反馈，并指出关联任务及版本。"
+          "text": "Give a concrete proposed change to a feasible set or variable definition, with the affected task and version."
         },
         {
           "id": "PRACTICE-4",
-          "text": "仅共享有权公开或充分匿名化的内容；区分制度事实、解释和待验证建议。"
+          "text": "Share authorized or sufficiently deidentified material. Distinguish institutional facts, interpretations, and hypotheses."
         }
       ],
       "evidenceType": "institutional-feedback",
       "skills": [
-        "银行与风险实践",
-        "制度研究",
-        "行业数据"
+        "Banking and risk practice",
+        "Institutional research",
+        "Industry data"
       ],
       "contributions": [],
       "review": null,
@@ -482,6 +518,12 @@
           "at": "2026-11-30T18:37:38Z",
           "kind": "public-task-created",
           "summary": "公开协作任务登记于 GitHub #6；尚未认领或验收。"
+        },
+        {
+          "version": "1.0.1",
+          "kind": "translation",
+          "summary": "Published an English translation of the research description and its criteria.",
+          "at": "2026-12-02"
         }
       ]
     }

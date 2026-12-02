@@ -1,185 +1,185 @@
 {
   "schemaVersion": "1.0",
   "updatedAt": "2026-11-30",
-  "title": "Economics Langlands · 研究导航种子库",
+  "title": "Economics Langlands Research Catalog",
   "editorialPolicy": {
-    "scope": "24 条精选来源索引，包含顶级经济学期刊、专业理论期刊及明确标记版本的公开预印本；不是全部经济学文献的目录。",
-    "copyright": "仅保存书目信息、来源链接和原创中文概括；不镜像论文 PDF、摘要、图表或证明。公开可读不等于允许重新分发全文。",
-    "status": "来源核验与数学证明审计分别记录。所有条目尚未在本项目中完成 Lean 形式化；已发表不等于已被 Lean 验证。",
-    "reuse": "每条为研究导航摘要。正式调用前核对原文中的精确定理、全部条件和所用版本；工具相同本身不证明定理可迁移。",
-    "mechanism": "mechanism 字段为编辑性数学结构归纳，非原作者的逐字表述。"
+    "scope": "24 source-linked entries from general-interest journals, theory journals, and public preprints with specified versions.",
+    "copyright": "The catalog contains bibliographic information, source links, and original summaries. Authors and publishers retain their rights in the source materials.",
+    "status": "Source checks and proof audits are recorded separately. Lean verification of these statements remains pending.",
+    "reuse": "Before applying a result, check the exact theorem, its hypotheses, and the source version. A shared tool can suggest a candidate transfer.",
+    "mechanism": "The mechanism field summarizes the mathematical structure in the editors’ words."
   },
   "tools": [
     {
       "id": "lattice-order",
-      "name": "格与单调比较静态",
-      "mechanism": "用偏序、交与并比较可行选择与最优选择；单交叉或递增差异把参数变化转化为有方向的最优解变化。",
+      "name": "Lattices and monotone comparative statics",
+      "mechanism": "Order, meet, and join compare feasible and optimal choices. Single crossing or increasing differences can give the direction of an optimal response to a parameter change.",
       "conditions": [
-        "必须指定所用偏序和可行集的格结构",
-        "按结论核对拟超模性、单交叉性或递增差异",
-        "若比较集合，明确强集合序而非逐点大小"
+        "Specify the partial order and the lattice structure of the feasible set.",
+        "Verify quasisupermodularity, single crossing, or increasing differences as required by the result.",
+        "Use the strong set order for comparisons of sets of optimizers where required."
       ],
-      "boundaries": "偏序不兼容或交并离开可行集时不能直接套用；单调性通常不给唯一性。",
+      "boundaries": "Check that the orders agree and that meets and joins stay feasible. Uniqueness requires a separate argument.",
       "domains": [
-        "产业组织",
-        "宏观协调",
-        "契约",
-        "动态决策"
+        "Industrial organization",
+        "Macroeconomic coordination",
+        "Contracts",
+        "Dynamic decision-making"
       ]
     },
     {
       "id": "fixed-point",
-      "name": "不动点与均衡存在",
-      "mechanism": "把最优反应或市场一致性写成映射或对应，证明它在合适的空间中存在不动点。",
+      "name": "Fixed points and equilibrium existence",
+      "mechanism": "Express best responses or market consistency as a map or correspondence and establish a fixed point in a suitable space.",
       "conditions": [
-        "区分拓扑型与序型不动点定理",
-        "拓扑路线需逐项核对紧性、凸性、半连续性等",
-        "序路线需核对完备格和保序性"
+        "Distinguish topological from order-theoretic fixed point theorems.",
+        "Check compactness, convexity, and semicontinuity for the topological approach.",
+        "Check lattice completeness and isotonicity for the order-theoretic approach."
       ],
-      "boundaries": "存在性结论本身不给唯一性、稳定性或计算收敛速度。",
+      "boundaries": "Uniqueness, stability, and rates of convergence require additional arguments.",
       "domains": [
-        "一般均衡",
-        "博弈论",
-        "匹配",
-        "动态规划"
+        "General equilibrium",
+        "Game theory",
+        "Matching",
+        "Dynamic programming"
       ]
     },
     {
       "id": "convex-duality",
-      "name": "凸对偶与最优性证书",
-      "mechanism": "用对偶变量为原问题构造上界或下界；可行解与对偶界相等时形成可检查的最优性证书。",
+      "name": "Convex duality and optimality certificates",
+      "mechanism": "Use dual variables to bound the primal objective. Equality between a feasible primal value and a dual bound certifies optimality.",
       "conditions": [
-        "原始与对偶可行域必须写清",
-        "需要证明强对偶及最优值可达等相关条件",
-        "经济解释必须保留预算、激励或信息约束"
+        "Specify the primal and dual feasible sets.",
+        "Establish the required strong duality and attainment conditions.",
+        "Preserve the budget, incentive, and information constraints used in the economic interpretation."
       ],
-      "boundaries": "有限维线性规划的结论不能不加条件地移到无限维；数值对偶间隙小不是解析证明。",
+      "boundaries": "Infinite-dimensional settings require their own regularity and duality checks. A small numerical gap provides diagnostic evidence.",
       "domains": [
-        "机制设计",
-        "信息设计",
-        "匹配",
-        "识别"
+        "Mechanism design",
+        "Information design",
+        "Matching",
+        "Identification"
       ]
     },
     {
       "id": "optimal-transport",
-      "name": "最优运输与匹配耦合",
-      "mechanism": "在保持边缘分布的联合分配中优化总成本或总剩余；运输势可对应均衡支付或对偶证书。",
+      "name": "Optimal transport and matching couplings",
+      "mechanism": "Optimize total cost or surplus over joint allocations with fixed marginals. Transport potentials can represent equilibrium payments or dual certificates.",
       "conditions": [
-        "给定边缘分布与可积成本/剩余",
-        "核对参与、预算和可转移效用结构",
-        "纯匹配或唯一性需要额外条件"
+        "Specify the marginals and integrable cost or surplus.",
+        "Check participation, budget, and transferable utility assumptions.",
+        "Pure matching or uniqueness needs additional conditions."
       ],
-      "boundaries": "可转移效用模型的对应不自动覆盖非准线性效用、外部性或一般互补合同。",
+      "boundaries": "Non-quasilinear utility, externalities, or contract complementarities require a separate analysis.",
       "domains": [
-        "匹配",
-        "城市与劳动",
-        "机制设计"
+        "Matching",
+        "Urban and labor economics",
+        "Mechanism design"
       ]
     },
     {
       "id": "cyclic-monotonicity",
-      "name": "循环单调性与可实施性",
-      "mechanism": "把一整圈虚报类型的激励不等式相加消去转移支付；无有利循环与凸势表示相联系。",
+      "name": "Cyclical monotonicity and implementability",
+      "mechanism": "Sum incentive inequalities along a cycle of type reports to cancel transfers. The absence of profitable cycles is related to a convex potential.",
       "conditions": [
-        "明确类型—分配的线性配对结构",
-        "检查所有必要的循环而非仅两两比较",
-        "要构造支付或效用势以验证逆方向"
+        "Specify the linear pairing between types and allocations.",
+        "Check the required finite cycles.",
+        "Construct a payment or utility potential for the converse."
       ],
-      "boundaries": "多维类型中两点单调性通常不足以替代循环约束；非准线性环境要另建刻画。",
+      "boundaries": "Multidimensional types generally require more than pairwise monotonicity. A non-quasilinear model needs a new characterization.",
       "domains": [
-        "机制设计",
-        "显示偏好",
-        "多维筛选"
+        "Mechanism design",
+        "Revealed preference",
+        "Multidimensional screening"
       ]
     },
     {
       "id": "envelope",
-      "name": "包络与信息租金积分",
-      "mechanism": "最优值对参数的变化可在相应正则条件下由最优选择处的偏导数表示，进而积分重建价值或租金。",
+      "name": "Envelope formulas and information rents",
+      "mechanism": "Under regularity conditions, the parameter derivative at an optimum gives the value derivative. Integration can then recover value or rents.",
       "conditions": [
-        "区分局部可微公式与全局积分公式",
-        "积分表示需要绝对连续性或足够的可积控制",
-        "最优选择存在且目标对参数满足相应条件"
+        "Distinguish a local derivative formula from a global integral formula.",
+        "The integral representation requires absolute continuity or appropriate integrable control.",
+        "Check attainment and the objective’s regularity in the parameter."
       ],
-      "boundaries": "一阶包络条件不单独保证全局激励相容；无界导数或不连续参数需另处理。",
+      "boundaries": "Global incentive compatibility needs a separate argument. Unbounded derivatives or parameter discontinuities require care.",
       "domains": [
-        "机制设计",
-        "福利比较",
-        "最优停止"
+        "Mechanism design",
+        "Welfare comparisons",
+        "Optimal stopping"
       ]
     },
     {
       "id": "bayes-plausibility",
-      "name": "贝叶斯可行性与后验几何",
-      "mechanism": "把信息结构换为后验分布或状态—行动联合分布，并保持先验平均和相关服从约束。",
+      "name": "Bayes plausibility and posterior geometry",
+      "mechanism": "Represent information structures by posterior laws or state–action distributions. Preserve the prior mean and relevant obedience constraints.",
       "conditions": [
-        "指定共同先验、信号承诺和接收者行为",
-        "后验平均必须恢复先验",
-        "多接收者需保留各自信息和偏离约束"
+        "Specify the common prior, commitment to the signal, and receiver behavior.",
+        "Averaging the posteriors must recover the prior.",
+        "With several receivers, preserve each receiver’s information and deviations."
       ],
-      "boundaries": "后验均值约束不自动处理无承诺、异质先验或任意动态信号可实施性。",
+      "boundaries": "Lack of commitment, heterogeneous priors, and dynamic implementation require additional conditions.",
       "domains": [
-        "贝叶斯说服",
-        "信息设计",
-        "博弈论"
+        "Bayesian persuasion",
+        "Information design",
+        "Game theory"
       ]
     },
     {
       "id": "incentive-constraints",
-      "name": "激励相容与偏离约束",
-      "mechanism": "把真实选择与每一种允许的偏离进行收益比较；不同模型的可迁移性取决于是否保留同一偏离集合。",
+      "name": "Incentive compatibility and deviations",
+      "mechanism": "Compare truthful behavior with each feasible deviation. A transfer requires preserving the relevant deviation set.",
       "conditions": [
-        "明确占优、贝叶斯、相关或其他均衡概念",
-        "明确事前/中期/事后参与条件",
-        "记录消息、行动、支付及可用信息"
+        "Specify the equilibrium concept, such as dominant strategies, Bayes–Nash, or correlated equilibrium.",
+        "Specify ex ante, interim, or ex post participation.",
+        "Record messages, actions, transfers, and available information."
       ],
-      "boundaries": "改变偏离集合、参与时点或信息结构会改变问题；不能只因同叫 IC 就相互替代。",
+      "boundaries": "Changing feasible deviations, participation timing, or information changes the incentive problem.",
       "domains": [
-        "拍卖",
-        "契约",
-        "匹配",
-        "信息设计"
+        "Auctions",
+        "Contracts",
+        "Matching",
+        "Information design"
       ]
     },
     {
       "id": "partial-identification",
-      "name": "部分识别与可行集合界",
-      "mechanism": "把观测与假设允许的潜在分布组成集合，对目标因果量或结构参数在该集合上取极值。",
+      "name": "Partial identification and bounds",
+      "mechanism": "Form the set of latent distributions consistent with observations and assumptions. Optimize the target causal or structural parameter over that set.",
       "conditions": [
-        "记录观测机制、缺失机制及目标总体",
-        "区分可检验限制与不可检验识别假设",
-        "区分总体识别集、样本估计集和置信集"
+        "Record observation rules, missingness, and the target population.",
+        "Distinguish testable restrictions from untestable identifying assumptions.",
+        "Distinguish the population identified set, its estimate, and the confidence set."
       ],
-      "boundaries": "显著回归不证明识别假设；空识别集可能表示模型失配而非算法失败。",
+      "boundaries": "Check identification independently of regression significance. An empty identified set can indicate model misspecification.",
       "domains": [
-        "计量经济学",
-        "政策评估",
-        "稳健推断"
+        "Econometrics",
+        "Policy evaluation",
+        "Robust inference"
       ]
     },
     {
       "id": "dynamic-programming",
-      "name": "Bellman 算子与策略迭代",
-      "mechanism": "用当前收益与继续价值构造递归算子；通过压缩、次序或可达性条件连接递归解、最优策略与算法。",
+      "name": "Bellman operators and policy iteration",
+      "mechanism": "Combine current payoffs and continuation values in a recursive operator. Contraction, order, or reachability can link the recursion, optimal policies, and algorithms.",
       "conditions": [
-        "状态必须包含决策相关的信息",
-        "核对折现、增长、可测性与可行性",
-        "区分值函数不动点、策略最优性和数值收敛"
+        "The state must include decision-relevant information.",
+        "Check discounting, growth, measurability, and feasibility.",
+        "Distinguish value fixed points, policy optimality, and numerical convergence."
       ],
-      "boundaries": "状态相关折现与无界收益会破坏简单 sup 范数压缩；策略空间驻点不等于全局最优。",
+      "boundaries": "State-dependent discounting and unbounded payoffs can defeat a sup-norm contraction. Checking global optimality requires more than finding a stationary policy parameter.",
       "domains": [
-        "宏观经济学",
-        "动态选择",
-        "金融",
-        "强化学习"
+        "Macroeconomics",
+        "Dynamic choice",
+        "Finance",
+        "Reinforcement learning"
       ]
     }
   ],
   "theorems": [
     {
       "id": "milgrom-shannon-1994",
-      "title": "单调比较静态：最优解的序比较",
+      "title": "Order comparisons of optimal choices",
       "paperTitle": "Monotone Comparative Statics",
       "authors": [
         "Paul Milgrom",
@@ -189,23 +189,23 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.2307/2951479",
       "openUrl": "https://web.stanford.edu/~milgrom/publishedarticles/Monotone%20Comparative%20Statics.pdf",
-      "summary": "在格上的参数化优化中，拟超模性和单交叉性提供一套比较最优解方向的条件，可以处理多解与非光滑选择。",
+      "summary": "Quasisupermodularity and single crossing give conditions for monotone comparative statics in lattice optimization with multiple or nonsmooth optima.",
       "assumptions": [
-        "选择空间和可行集合满足相关格条件",
-        "目标具有拟超模性及相应单交叉性",
-        "所比较的最优解集合非空；可行集变化满足所需集合序条件"
+        "Choices and feasibility satisfy the applicable lattice conditions.",
+        "The objective is quasisupermodular and satisfies the required single-crossing property.",
+        "Argmax sets are nonempty. Any changing feasible sets satisfy the required set order."
       ],
-      "conclusion": "满足原文相应条件时，最优选择集合按强集合序随参数变化。",
+      "conclusion": "Under the theorem’s conditions, the argmax sets move in the strong set order as the parameter changes.",
       "tools": [
         "lattice-order"
       ],
-      "mechanism": "保持交、并和偏好方向，使两个不同参数下的最优性不等式互相约束。",
+      "mechanism": "Meet, join, and ordered preferences connect the optimality inequalities at two parameter values.",
       "domains": [
-        "微观理论",
-        "产业组织",
-        "增长理论"
+        "Microeconomic theory",
+        "Industrial organization",
+        "Growth theory"
       ],
-      "limitations": "这是序意义的比较结论，不自动给出唯一最优解、可微性或数值斜率。",
+      "limitations": "Uniqueness, differentiability, and numerical slopes require additional conditions.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -215,7 +215,7 @@
     },
     {
       "id": "milgrom-roberts-1990",
-      "title": "战略互补博弈的极端均衡界",
+      "title": "Extremal equilibrium bounds in games with strategic complements",
       "paperTitle": "Rationalizability, Learning, and Equilibrium in Games with Strategic Complementarities",
       "authors": [
         "Paul Milgrom",
@@ -225,24 +225,24 @@
       "venue": "Econometrica",
       "sourceUrl": "https://www.gsb.stanford.edu/faculty-research/publications/rationalizability-learning-equilibrium-games-strategic",
       "openUrl": "https://web.stanford.edu/~milgrom/publishedarticles/Rationalizability,%20Learning,%20and%20Equilibrium.pdf",
-      "summary": "战略互补让最优反应保留次序，从而能用极端纯策略均衡界定合理化行为的范围。",
+      "summary": "Strategic complementarities preserve order in best responses. Extremal pure equilibria bound rationalizable behavior.",
       "assumptions": [
-        "紧的格策略空间及原文收益正则条件",
-        "自身策略的超模性",
-        "自身策略与他人策略间的递增差异"
+        "Compact lattice strategy spaces and the paper’s payoff regularity conditions.",
+        "Payoff supermodularity in a player’s own strategy.",
+        "Increasing differences between own and opponents’ strategies."
       ],
-      "conclusion": "相关超模博弈存在极端纯策略均衡；其界与原文合理化策略及相关均衡的界相联系。",
+      "conclusion": "Extremal pure equilibria exist under the stated conditions and bound the relevant rationalizable and equilibrium behaviors.",
       "tools": [
         "lattice-order",
         "fixed-point"
       ],
-      "mechanism": "从上下端点反复施加最优反应，利用序结构控制所有可存续行为。",
+      "mechanism": "Iterate best responses from the upper and lower endpoints to bound surviving strategies.",
       "domains": [
-        "博弈论",
-        "宏观协调",
-        "产业组织"
+        "Game theory",
+        "Macroeconomic coordination",
+        "Industrial organization"
       ],
-      "limitations": "极端界相同不等于所有策略都是均衡，也不保证均衡唯一。",
+      "limitations": "The scope of the bounds is determined by the specified equilibrium and rationalizability notions.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_metadata_and_author_index_checked",
       "entryType": "published",
@@ -252,7 +252,7 @@
     },
     {
       "id": "athey-2001",
-      "title": "不完全信息博弈中的单调纯策略均衡",
+      "title": "Monotone pure equilibria in incomplete-information games",
       "paperTitle": "Single Crossing Properties and the Existence of Pure Strategy Equilibria in Games of Incomplete Information",
       "authors": [
         "Susan Athey"
@@ -261,25 +261,25 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.1111/1468-0262.00223",
       "openUrl": "https://web.mit.edu/athey/www/scpexist.pdf",
-      "summary": "当对手采用非减策略时，玩家的最优反应也保留单调性，这一结构能支持有限行动不完全信息博弈中的纯策略均衡存在。",
+      "summary": "When opponents use nondecreasing strategies, a player has monotone best responses under single crossing. This supports pure-strategy equilibrium for finite actions.",
       "assumptions": [
-        "原文类型分布与效用正则条件",
-        "有限且有序的行动集合",
-        "收益满足原文的单交叉条件 SCC"
+        "Type distributions and utilities satisfy the paper’s regularity conditions.",
+        "Finite ordered action sets.",
+        "Payoffs satisfy the paper’s single-crossing condition."
       ],
-      "conclusion": "存在非减的纯策略纳什均衡；连续行动扩展还需额外连续性或特定结构。",
+      "conclusion": "A nondecreasing pure-strategy Nash equilibrium exists. Continuous-action extensions require further structure or continuity.",
       "tools": [
         "lattice-order",
         "fixed-point",
         "incentive-constraints"
       ],
-      "mechanism": "先限制到单调策略类，再用单交叉性质证明最优反应仍落在该类。",
+      "mechanism": "Restrict to monotone policies and use single crossing to keep best responses within that class.",
       "domains": [
-        "拍卖",
-        "不完全信息博弈",
-        "定价"
+        "Auctions",
+        "Incomplete-information games",
+        "Pricing"
       ],
-      "limitations": "不能把结论推广为所有连续行动、非原子类型博弈都有纯策略均衡。",
+      "limitations": "Check additional hypotheses before applying the result to continuous actions and atomless types.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -289,7 +289,7 @@
     },
     {
       "id": "milgrom-segal-2002",
-      "title": "任意选择集上的包络公式",
+      "title": "Envelope formulas on arbitrary choice sets",
       "paperTitle": "Envelope Theorems for Arbitrary Choice Sets",
       "authors": [
         "Paul Milgrom",
@@ -299,23 +299,23 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.1111/1468-0262.00296",
       "openUrl": "https://web.stanford.edu/~isegal/envelope.pdf",
-      "summary": "即使选择集合没有凸结构，价值函数在可微点仍可满足包络公式；合适的可积控制进一步支持租金的积分表示。",
+      "summary": "The value can satisfy an envelope formula at differentiability points even without a convex choice set. Integrable control supports a global integral formula.",
       "assumptions": [
-        "目标对参数满足相应可微条件",
-        "存在最优选择且价值有限",
-        "要使用全局积分式时，另核对绝对连续性条件"
+        "The objective has the required parameter derivatives.",
+        "An optimizer exists and the value is finite.",
+        "Check absolute continuity for the global integral formula."
       ],
-      "conclusion": "在相应可微点，价值的导数由最优选择处的参数偏导给出。",
+      "conclusion": "At applicable differentiability points, the value derivative equals the objective’s parameter partial derivative at the optimum.",
       "tools": [
         "envelope"
       ],
-      "mechanism": "把价值函数看作一族参数函数的上包络，比较相邻参数的最优值。",
+      "mechanism": "View the value as the upper envelope of parameterized objectives and compare adjacent optimal values.",
       "domains": [
-        "契约理论",
-        "福利分析",
-        "最优停止"
+        "Contract theory",
+        "Welfare analysis",
+        "Optimal stopping"
       ],
-      "limitations": "局部包络条件并不单独建立多维或全局激励相容。",
+      "limitations": "Multidimensional or global incentive compatibility requires a separate argument.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -325,7 +325,7 @@
     },
     {
       "id": "rochet-1987",
-      "title": "准线性可实施性与循环单调",
+      "title": "Quasilinear implementability and cyclical monotonicity",
       "paperTitle": "A necessary and sufficient condition for rationalizability in a quasi-linear context",
       "authors": [
         "Jean-Charles Rochet"
@@ -334,24 +334,24 @@
       "venue": "Journal of Mathematical Economics",
       "sourceUrl": "https://doi.org/10.1016/0304-4068(87)90007-3",
       "openUrl": "",
-      "summary": "在准线性环境中，能否用支付支持一个分配规则可以转化为对类型循环的激励约束。",
+      "summary": "In a quasilinear setting, incentives along cycles determine whether transfers can implement an allocation.",
       "assumptions": [
-        "类型与分配按标准线性方式配对，支付进入效用为加性项",
-        "保留原文的类型域和可实施性定义",
-        "对所有相关有限循环检查循环单调性"
+        "Types and allocations have the standard linear pairing, with additive transfers in utility.",
+        "Use the type domain and implementability definition in the source.",
+        "Check cyclical monotonicity for every relevant finite cycle."
       ],
-      "conclusion": "分配规则的可实施性可由循环单调条件刻画。",
+      "conclusion": "Cyclical monotonicity characterizes implementability of the allocation rule.",
       "tools": [
         "cyclic-monotonicity",
         "convex-duality",
         "incentive-constraints"
       ],
-      "mechanism": "沿虚报循环把各类激励约束相加，消除支付，进而构造效用势。",
+      "mechanism": "Sum misreporting inequalities to cancel payments, then construct a utility potential.",
       "domains": [
-        "机制设计",
-        "多维筛选"
+        "Mechanism design",
+        "Multidimensional screening"
       ],
-      "limitations": "两两单调性在多维中通常不足；非准线性效用不能直接套用。",
+      "limitations": "Multidimensional types generally require cycles beyond pairs. Non-quasilinear utility requires a separate result.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_publication_metadata_and_author_retrospective_checked",
       "entryType": "published",
@@ -361,7 +361,7 @@
     },
     {
       "id": "daskalakis-deckelbaum-tzamos-2017",
-      "title": "多商品垄断的强对偶证书",
+      "title": "Strong duality for a multi-good monopolist",
       "paperTitle": "Strong Duality for a Multiple-Good Monopolist",
       "authors": [
         "Constantinos Daskalakis",
@@ -372,24 +372,24 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.3982/ECTA12618",
       "openUrl": "https://arxiv.org/abs/1409.4150",
-      "summary": "把多商品垄断的最优机制问题写为关于买方效用的优化，并用由类型分布导出的测度和随机占优条件验证最优性。",
+      "summary": "Optimize over the buyer’s utility function. Measures derived from the type distribution and stochastic dominance certify optimality.",
       "assumptions": [
-        "单买方、多商品、加性价值的原文模型",
-        "类型分布满足论文所需支持与正则条件",
-        "机制满足相应激励与参与限制"
+        "The paper’s single-buyer model with additive values over multiple goods.",
+        "The paper’s support and regularity conditions on the type distribution.",
+        "Incentive and participation constraints for the mechanism."
       ],
-      "conclusion": "在论文框架下，机制最优性具有必要且充分的对偶刻画。",
+      "conclusion": "Within this framework, dual feasibility gives a necessary and sufficient optimality characterization.",
       "tools": [
         "convex-duality",
         "optimal-transport",
         "incentive-constraints"
       ],
-      "mechanism": "通过积分表示把收入转为对效用函数的线性泛函，再以对偶测度检验可行扰动。",
+      "mechanism": "Rewrite revenue as a linear functional of utility and use a dual measure to bound every feasible perturbation.",
       "domains": [
-        "拍卖",
-        "多维机制设计"
+        "Auctions",
+        "Multidimensional mechanism design"
       ],
-      "limitations": "并非任意多买方机制的通用求解器；整包出售最优需要额外分布条件。",
+      "limitations": "Additional distributional conditions are needed for pure bundling. Different buyer populations require a separate analysis.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -399,7 +399,7 @@
     },
     {
       "id": "hatfield-milgrom-2005",
-      "title": "合同匹配的稳定配置",
+      "title": "Stable allocations in matching with contracts",
       "paperTitle": "Matching with Contracts",
       "authors": [
         "John William Hatfield",
@@ -409,25 +409,25 @@
       "venue": "American Economic Review",
       "sourceUrl": "https://doi.org/10.1257/0002828054825466",
       "openUrl": "https://milgrom.people.stanford.edu/wp-content/uploads/2005/09/Matching-with-Contracts-AER.pdf",
-      "summary": "把对象、条款和交易双方统一为合同，在替代性选择结构下建立稳定匹配的分析框架。",
+      "summary": "Represent trading parties, objects, and terms as contracts. Substitutable choice structures support stability analysis.",
       "assumptions": [
-        "有限合同集合及原文医生—医院选择结构",
-        "医院选择满足相应替代性与一致性条件",
-        "参与者的选择规则和稳定性定义固定"
+        "Finite contracts and the paper’s doctor–hospital choice structure.",
+        "Hospital choice satisfies the relevant substitutability and consistency conditions.",
+        "Fixed choice rules and notion of stability."
       ],
-      "conclusion": "满足条件时可以构造稳定合同配置，并研究不同稳定配置间的序关系。",
+      "conclusion": "Under the stated conditions a stable allocation exists, and stable allocations can be studied by order.",
       "tools": [
         "lattice-order",
         "fixed-point",
         "incentive-constraints"
       ],
-      "mechanism": "以拒绝和保留合同的迭代来组织不动点，替代性避免被拒合同因菜单缩小而重新制造阻挡。",
+      "mechanism": "Iterated rejection and retention define a fixed point. Substitutability controls how rejection behaves as menus change.",
       "domains": [
-        "匹配",
-        "劳动市场",
-        "市场设计"
+        "Matching",
+        "Labor markets",
+        "Market design"
       ],
-      "limitations": "存在性不自动推出所有激励结论；某些结论另需总需求法则等条件，且应核对后续修正。",
+      "limitations": "Some incentive results require extra hypotheses, including the law of aggregate demand. Consult later corrections.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -437,7 +437,7 @@
     },
     {
       "id": "abdulkadiroglu-sonmez-2003",
-      "title": "学校选择：稳定性与策略性",
+      "title": "Stability and incentives in school choice",
       "paperTitle": "School Choice: A Mechanism Design Approach",
       "authors": [
         "Atila Abdulkadiroğlu",
@@ -447,24 +447,24 @@
       "venue": "American Economic Review",
       "sourceUrl": "https://doi.org/10.1257/000282803322157061",
       "openUrl": "https://www.tayfunsonmez.net/wp-content/uploads/2013/10/AbdulkadirogluSonmez-AER2003.pdf",
-      "summary": "在学生偏好与学校优先序不同的环境中，学生提出的延迟接受机制提供稳定配置，并支持学生如实报告偏好。",
+      "summary": "With student preferences and school priorities, student-proposing deferred acceptance yields stability and supports truthful student reporting.",
       "assumptions": [
-        "有限学生、学校和容量",
-        "学校采用外生严格优先序，学生具有严格偏好",
-        "使用论文的基础学校选择模型和学生提出机制"
+        "Finitely many students, schools, and seats.",
+        "Exogenous strict school priorities and strict student preferences.",
+        "The paper’s baseline school-choice model and student-proposing procedure."
       ],
-      "conclusion": "基础模型中的学生提出延迟接受机制满足稳定性，且学生如实报告是占优策略。",
+      "conclusion": "Student-proposing deferred acceptance is stable in the baseline and makes truthful reporting a dominant strategy for students.",
       "tools": [
         "incentive-constraints",
         "lattice-order"
       ],
-      "mechanism": "持续申请与拒绝使优先序约束在算法过程中保留。",
+      "mechanism": "Repeated applications and rejections enforce priority constraints.",
       "domains": [
-        "教育",
-        "匹配",
-        "市场设计"
+        "Education",
+        "Matching",
+        "Market design"
       ],
-      "limitations": "稳定性与学生整体帕累托效率存在取舍；复杂配额、并列优先序和外部性需单独分析。",
+      "limitations": "Stability can trade off against student Pareto efficiency. Complex quotas, ties, and externalities require separate analysis.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -474,7 +474,7 @@
     },
     {
       "id": "chiappori-mccann-nesheim-2010",
-      "title": "特征价格、稳定匹配与最优运输的对应",
+      "title": "Hedonic equilibrium, stable matching, and optimal transport",
       "paperTitle": "Hedonic price equilibria, stable matching, and optimal transport: equivalence, topology, and uniqueness",
       "authors": [
         "Pierre-André Chiappori",
@@ -485,24 +485,24 @@
       "venue": "Economic Theory",
       "sourceUrl": "https://doi.org/10.1007/s00199-009-0455-z",
       "openUrl": "https://www.cemmap.ac.uk/wp-content/legacy/resources/chiappori/paper_3.pdf",
-      "summary": "在准线性偏好与参与限制下，特征价格均衡、可转移效用稳定匹配和运输问题可以建立结构对应。",
+      "summary": "Under quasilinearity and participation restrictions, hedonic equilibrium, transferable-utility matching, and transport share a representation.",
       "assumptions": [
-        "准线性偏好与可转移效用",
-        "保留原文的参与选择和类型分布",
-        "存在性、唯一性分别核对各自的正则与 twist 条件"
+        "Quasilinear preferences and transferable utility.",
+        "The participation choices and type distributions in the paper.",
+        "Check the regularity and twist conditions separately for existence and uniqueness."
       ],
-      "conclusion": "运输的最优分配可对应稳定匹配及特征价格均衡；唯一性和纯匹配依赖更强假设。",
+      "conclusion": "A transport optimizer can correspond to stable matching and hedonic equilibrium. Pure matching and uniqueness require stronger hypotheses.",
       "tools": [
         "optimal-transport",
         "convex-duality"
       ],
-      "mechanism": "匹配剩余的原始问题与支付势的对偶问题给出共同表示。",
+      "mechanism": "The surplus maximization primal and payment-potential dual give the common representation.",
       "domains": [
-        "劳动经济学",
-        "城市经济学",
-        "匹配"
+        "Labor economics",
+        "Urban economics",
+        "Matching"
       ],
-      "limitations": "文章中的 twist 条件不能被随意替换为一维正向排序；对应也不自动涵盖非准线性效用。",
+      "limitations": "Check the actual twist condition and quasilinearity before applying the correspondence.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -512,7 +512,7 @@
     },
     {
       "id": "galichon-salanie-2022",
-      "title": "含未观测异质性的匹配识别",
+      "title": "Identification in matching with unobserved heterogeneity",
       "paperTitle": "Cupid’s Invisible Hand: Social Surplus and Identification in Matching Models",
       "authors": [
         "Alfred Galichon",
@@ -522,24 +522,24 @@
       "venue": "Review of Economic Studies",
       "sourceUrl": "https://doi.org/10.1093/restud/rdab090",
       "openUrl": "https://arxiv.org/abs/2106.02371",
-      "summary": "在可分离未观测异质性的可转移效用匹配模型中，均衡可表示为社会收益优化，进而连接剩余识别与计算。",
+      "summary": "In transferable-utility matching with separable unobserved heterogeneity, equilibrium solves a social surplus problem that links identification and computation.",
       "assumptions": [
-        "一对一、可转移效用匹配",
-        "未观测异质性满足论文的可分离结构",
-        "识别公式使用给定的未观测异质性分布"
+        "One-to-one transferable-utility matching.",
+        "Unobserved heterogeneity satisfies the paper’s separability assumption.",
+        "Identification uses a specified distribution of unobserved heterogeneity."
       ],
-      "conclusion": "在该结构下可由匹配数据识别相应联合剩余及均衡效用，并设计算法。",
+      "conclusion": "The structure identifies relevant joint surplus and equilibrium utilities from matching data and supports computation.",
       "tools": [
         "convex-duality",
         "optimal-transport"
       ],
-      "mechanism": "把未观测匹配收益归入广义熵项，将稳定性转成可微凸分析中的一阶关系。",
+      "mechanism": "A generalized entropy term represents unobservables and converts stability into convex first-order relations.",
       "domains": [
-        "匹配",
-        "结构计量",
-        "劳动经济学"
+        "Matching",
+        "Structural econometrics",
+        "Labor economics"
       ],
-      "limitations": "不能同时无条件识别任意剩余函数与任意未观测分布。",
+      "limitations": "Joint identification of arbitrary surplus and heterogeneity distributions needs additional information.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -549,7 +549,7 @@
     },
     {
       "id": "kamenica-gentzkow-2011",
-      "title": "贝叶斯说服的凹化表示",
+      "title": "Concavification in Bayesian persuasion",
       "paperTitle": "Bayesian Persuasion",
       "authors": [
         "Emir Kamenica",
@@ -559,24 +559,24 @@
       "venue": "American Economic Review",
       "sourceUrl": "https://doi.org/10.1257/aer.101.6.2590",
       "openUrl": "https://web.stanford.edu/~gentzkow/research/BayesianPersuasion.pdf",
-      "summary": "发送者能承诺信息实验时，可把信号设计改写为后验分布选择；保持先验均值的约束使最优值与凹包络相联系。",
+      "summary": "Sender commitment turns signal design into a choice of posterior laws. The prior-mean constraint connects the optimal value to a concave envelope.",
       "assumptions": [
-        "共同先验与可承诺的信息实验",
-        "接收者按后验最优行动",
-        "采用原文状态、行动及无差异处理条件"
+        "Common prior and commitment to an experiment.",
+        "The receiver optimizes at each posterior.",
+        "Use the paper’s state, action, and tie-breaking assumptions."
       ],
-      "conclusion": "可实施后验分布满足贝叶斯可行性，最优说服值可由相应凹化求得。",
+      "conclusion": "Implementable posterior laws are Bayes plausible, and concavification gives the persuasion value.",
       "tools": [
         "bayes-plausibility",
         "convex-duality"
       ],
-      "mechanism": "对后验做平均保留先验，把信号优化转成信念空间上的几何问题。",
+      "mechanism": "The prior is the mean posterior, yielding a geometric optimization in belief space.",
       "domains": [
-        "信息设计",
-        "政治经济学",
-        "市场营销"
+        "Information design",
+        "Political economy",
+        "Marketing"
       ],
-      "limitations": "无承诺的廉价沟通或有战略互动的多个接收者需要额外约束。",
+      "limitations": "Cheap talk and several strategic receivers require other constraints.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -586,7 +586,7 @@
     },
     {
       "id": "bergemann-morris-2016",
-      "title": "信息扩展与贝叶斯相关均衡",
+      "title": "Information expansions and Bayes correlated equilibrium",
       "paperTitle": "Bayes correlated equilibrium and the comparison of information structures in games",
       "authors": [
         "Dirk Bergemann",
@@ -596,25 +596,25 @@
       "venue": "Theoretical Economics",
       "sourceUrl": "https://doi.org/10.3982/TE1808",
       "openUrl": "https://economics.mit.edu/sites/default/files/publications/paper_79_bce.pdf",
-      "summary": "在给定基础博弈与最低信息结构后，对额外信息所能支持的均衡结果进行刻画，可以归结为带服从约束的联合分布。",
+      "summary": "Fix the base game and minimum information. Joint distributions with obedience constraints characterize outcomes supported by additional information.",
       "assumptions": [
-        "原文有限博弈、共同先验及固定基础信息结构",
-        "允许玩家获得与基础信息兼容的额外信号",
-        "每个玩家按其类型和行动建议满足服从约束"
+        "The paper’s finite game, common prior, and base information structure.",
+        "Additional player signals can extend the base structure.",
+        "Obedience for each player conditional on type and recommendation."
       ],
-      "conclusion": "基础信息的某种扩展中的 BNE 结果，恰对应原框架下的 Bayes correlated equilibrium 结果。",
+      "conclusion": "Bayes–Nash outcomes under some expansion of the base information coincide with Bayes correlated equilibrium outcomes.",
       "tools": [
         "bayes-plausibility",
         "incentive-constraints",
         "partial-identification"
       ],
-      "mechanism": "将未知信号空间消去，但保留状态、信号与建议行动之间的联合概率及偏离不等式。",
+      "mechanism": "Eliminate unspecified signal spaces, retaining the joint law of states, signals, and recommendations and the deviation inequalities.",
       "domains": [
-        "博弈论",
-        "信息设计",
-        "稳健识别"
+        "Game theory",
+        "Information design",
+        "Robust identification"
       ],
-      "limitations": "不能把服从约束删去，也不能把 BCE 与固定信息结构中的 BNE 集合直接等同。",
+      "limitations": "Obedience is essential. A fixed information structure can support a smaller set of equilibrium outcomes.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -624,7 +624,7 @@
     },
     {
       "id": "dworczak-kolotilin-2024",
-      "title": "说服问题的价格对偶",
+      "title": "Price duality for persuasion",
       "paperTitle": "The persuasion duality",
       "authors": [
         "Piotr Dworczak",
@@ -634,23 +634,23 @@
       "venue": "Theoretical Economics",
       "sourceUrl": "https://doi.org/10.3982/TE5900",
       "openUrl": "https://arxiv.org/abs/1910.11392",
-      "summary": "以状态价格函数为说服问题提供对偶描述，把后验可行性和最优性接合在同一个证书中。",
+      "summary": "State prices give a dual representation and certify posterior feasibility and optimality.",
       "assumptions": [
-        "采用论文的一般贝叶斯说服框架",
-        "强对偶充分条件包括目标的相应 Lipschitz 连续性",
-        "矩说服扩展需保留相关矩与状态约束"
+        "Use the paper’s general Bayesian persuasion framework.",
+        "Sufficient conditions for strong duality include the required Lipschitz continuity.",
+        "Moment persuasion retains the relevant moment and state restrictions."
       ],
-      "conclusion": "在相应条件下成立强对偶；最优价格与先验处凹包络的超梯度相联系。",
+      "conclusion": "Under the stated conditions strong duality holds, and optimal prices relate to the supergradient of the concave envelope at the prior.",
       "tools": [
         "bayes-plausibility",
         "convex-duality"
       ],
-      "mechanism": "通过一条支撑上界同时控制所有可行后验，在最优信号支持上实现接触。",
+      "mechanism": "A supporting bound controls all feasible posteriors and is tight on the optimal signal support.",
       "domains": [
-        "信息设计",
-        "凸分析"
+        "Information design",
+        "Convex analysis"
       ],
-      "limitations": "不能因为有限状态线性规划有强对偶，就省略一般空间中的正则性核验。",
+      "limitations": "Verify regularity on the stated belief space, including infinite-dimensional cases.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -660,7 +660,7 @@
     },
     {
       "id": "imbens-angrist-1994",
-      "title": "工具变量识别局部平均处理效应",
+      "title": "Instrumental variables and local average treatment effects",
       "paperTitle": "Identification and Estimation of Local Average Treatment Effects",
       "authors": [
         "Guido W. Imbens",
@@ -670,23 +670,23 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.2307/2951620",
       "openUrl": "https://www.nber.org/papers/t0118",
-      "summary": "在标准二元工具、二元处理的框架中，工具造成的处理变化识别受其影响者的平均效应。",
+      "summary": "With binary instruments and treatment, the treatment changes induced by the instrument identify an average effect for compliers.",
       "assumptions": [
-        "工具独立性及排除限制",
-        "处理选择对工具满足单调性",
-        "第一阶段不为零且潜在结果具有所需矩"
+        "Instrument independence and exclusion.",
+        "Treatment choice is monotone in the instrument.",
+        "A nonzero first stage and required potential outcome moments."
       ],
-      "conclusion": "Wald 比率识别服从者的 LATE，而不是无需额外假设的人群 ATE。",
+      "conclusion": "The Wald ratio identifies complier LATE. A population average requires further assumptions.",
       "tools": [
         "partial-identification"
       ],
-      "mechanism": "把简化式差异拆为不同潜在处理类型的贡献，再由单调性消去反向服从者。",
+      "mechanism": "Decompose the reduced form by treatment type. Monotonicity rules out defiers.",
       "domains": [
-        "因果推断",
-        "劳动经济学",
-        "政策评估"
+        "Causal inference",
+        "Labor economics",
+        "Policy evaluation"
       ],
-      "limitations": "相关性强或回归显著不能替代独立性与排除限制；外推到全体需要额外结构。",
+      "limitations": "Verify independence and exclusion separately from the first stage. Generalization beyond compliers requires structure.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_metadata_checked",
       "entryType": "published",
@@ -696,7 +696,7 @@
     },
     {
       "id": "manski-1990",
-      "title": "有界结果下的处理效应范围",
+      "title": "Treatment effect bounds with bounded outcomes",
       "paperTitle": "Nonparametric Bounds on Treatment Effects",
       "authors": [
         "Charles F. Manski"
@@ -705,23 +705,23 @@
       "venue": "American Economic Review · Papers and Proceedings",
       "sourceUrl": "https://www.jstor.org/stable/2006592",
       "openUrl": "https://ipcid.org/evaluation/outros_temas/Manski%20-%20Nonparametric%20Bounds.pdf",
-      "summary": "当反事实结果不可见且无法支持点识别假设时，用结果的已知范围约束未观测部分，可以保留有意义的处理效应区间。",
+      "summary": "Known outcome bounds restrict missing counterfactuals and can give informative effect intervals under weak assumptions.",
       "assumptions": [
-        "观测实际接受的处理及相应结果",
-        "已知结果的上下界",
-        "明确目标条件总体与观测的处理概率"
+        "Observed treatment and realized outcome.",
+        "Known lower and upper outcome bounds.",
+        "Specified target population and observed treatment probabilities."
       ],
-      "conclusion": "通过对不可见潜在结果的允许取值取极端，可构造非参数识别界。",
+      "conclusion": "Optimizing allowable counterfactual outcomes gives nonparametric identification bounds.",
       "tools": [
         "partial-identification",
         "convex-duality"
       ],
-      "mechanism": "将目标分解为可观测均值和缺失反事实均值，对后者在可行范围上优化。",
+      "mechanism": "Separate observed means from missing counterfactual means and optimize the latter over their feasible ranges.",
       "domains": [
-        "计量经济学",
-        "政策评估"
+        "Econometrics",
+        "Policy evaluation"
       ],
-      "limitations": "界的宽窄反映信息不足；增加点识别假设必须单独说明和检验其可信度。",
+      "limitations": "Bound width reflects available information. State and assess any assumptions added for point identification.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -731,7 +731,7 @@
     },
     {
       "id": "lee-2009",
-      "title": "样本选择下的裁剪识别界",
+      "title": "Trimming bounds under sample selection",
       "paperTitle": "Training, Wages, and Sample Selection: Estimating Sharp Bounds on Treatment Effects",
       "authors": [
         "David S. Lee"
@@ -740,23 +740,23 @@
       "venue": "Review of Economic Studies",
       "sourceUrl": "https://doi.org/10.1111/j.1467-937X.2009.00536.x",
       "openUrl": "https://www.princeton.edu/~davidlee/wp/w11721.pdf",
-      "summary": "处理既影响结果又影响结果是否被观察时，单调选择假设可把组间观察率差异转化为裁剪比例。",
+      "summary": "When treatment affects whether outcomes are observed, monotone selection turns the difference in observation rates into a trimming fraction.",
       "assumptions": [
-        "处理分配具有所需独立性",
-        "处理对是否被观察的影响满足单调性",
-        "目标为相关始终被观察的子群体且相应矩存在"
+        "Treatment assignment satisfies the required independence condition.",
+        "Treatment’s effect on observation is monotone.",
+        "The target is the always-observed subpopulation, with the required moments."
       ],
-      "conclusion": "对观察率较高一组的结果分布进行上下尾裁剪，得到相应平均处理效应的尖锐界。",
+      "conclusion": "Trimming the lower or upper tail of the higher-observation group gives sharp bounds for the target mean treatment effect.",
       "tools": [
         "partial-identification"
       ],
-      "mechanism": "观察率确定多出来的样本份额，将其分别放在结果分布两端形成极端可行分配。",
+      "mechanism": "Observation rates determine an excess observed share. Assign it to either tail for the extreme feasible allocations.",
       "domains": [
-        "劳动经济学",
-        "因果推断",
-        "缺失数据"
+        "Labor economics",
+        "Causal inference",
+        "Missing data"
       ],
-      "limitations": "不是对所有人的 ATE 进行无条件点识别；方向不一致的选择会破坏简单裁剪论证。",
+      "limitations": "The bounds concern the always-observed population and depend on the direction of selection.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -766,7 +766,7 @@
     },
     {
       "id": "rust-1987",
-      "title": "动态离散选择中的递归与估计",
+      "title": "Recursion and estimation in dynamic discrete choice",
       "paperTitle": "Optimal Replacement of GMC Bus Engines: An Empirical Model of Harold Zurcher",
       "authors": [
         "John Rust"
@@ -775,24 +775,24 @@
       "venue": "Econometrica",
       "sourceUrl": "https://www.jstor.org/stable/1911259",
       "openUrl": "https://editorialexpress.com/jrust/papers/zurcher.pdf",
-      "summary": "最优更换问题通过 Bellman 递归连接未来成本与当前选择，再把动态选择概率嵌入结构估计。",
+      "summary": "Bellman recursion links current replacement choices to future costs, and choice probabilities enter structural estimation.",
       "assumptions": [
-        "受控 Markov 状态与相应条件独立结构",
-        "折现及收益满足原文设定",
-        "采用论文未观测偏好冲击和选择模型的分布假设"
+        "Controlled Markov states and the required conditional independence.",
+        "Discounting and payoffs follow the source specification.",
+        "Distributional assumptions on unobserved preference shocks and choice."
       ],
-      "conclusion": "动态规划的解能进入选择概率与似然，从而构造嵌套固定点估计方法。",
+      "conclusion": "The dynamic solution enters choice probabilities and the likelihood in nested fixed-point estimation.",
       "tools": [
         "dynamic-programming",
         "fixed-point"
       ],
-      "mechanism": "内层求解价值递归，外层比较参数对应的观测选择概率。",
+      "mechanism": "The inner loop solves the recursion. The outer loop compares observed choice probabilities across parameters.",
       "domains": [
-        "结构计量",
-        "产业组织",
-        "动态决策"
+        "Structural econometrics",
+        "Industrial organization",
+        "Dynamic decision-making"
       ],
-      "limitations": "计算固定点成功并不证明结构参数已识别；这里索引的是模型表示与估计方法。",
+      "limitations": "Structural identification requires an argument beyond the existence of a computed fixed point.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -802,7 +802,7 @@
     },
     {
       "id": "stachurski-zhang-2021",
-      "title": "状态相关折现的动态规划",
+      "title": "Dynamic programming with state-dependent discounting",
       "paperTitle": "Dynamic programming with state-dependent discounting",
       "authors": [
         "John Stachurski",
@@ -812,24 +812,24 @@
       "venue": "Journal of Economic Theory",
       "sourceUrl": "https://doi.org/10.1016/j.jet.2021.105190",
       "openUrl": "https://arxiv.org/abs/1908.08800",
-      "summary": "允许折现因子随状态变化时，可通过折现过程的长期收缩条件恢复动态规划的标准最优性结构。",
+      "summary": "Long-run contraction of the discount process can recover standard dynamic programming results when discount factors depend on the state.",
       "assumptions": [
-        "折现过程满足原文的 eventual discounting 条件",
-        "状态转移、可行对应和收益满足所需正则性",
-        "无界收益与递归偏好需使用论文对应的扩展条件"
+        "The discount process satisfies the paper’s eventual discounting condition.",
+        "Transitions, feasibility, and payoffs satisfy the required regularity.",
+        "Unbounded payoffs and recursive preferences require the applicable extension conditions."
       ],
-      "conclusion": "在相应条件下恢复 Bellman 解、最优策略及迭代方法的相关结论。",
+      "conclusion": "Under those conditions the Bellman solution, optimal policies, and iteration results follow within the specified scope.",
       "tools": [
         "dynamic-programming",
         "fixed-point"
       ],
-      "mechanism": "不要求每一期都按同一个常数压缩，而控制一段时期累计折现带来的收缩。",
+      "mechanism": "Contraction comes from cumulative discounting over several periods.",
       "domains": [
-        "宏观经济学",
-        "金融",
-        "动态决策"
+        "Macroeconomics",
+        "Finance",
+        "Dynamic decision-making"
       ],
-      "limitations": "平均折现小于一不自动足够；要核对该过程条件与所用函数空间。",
+      "limitations": "Check eventual discounting and the function space explicitly.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -839,7 +839,7 @@
     },
     {
       "id": "stachurski-yang-yang-2024",
-      "title": "从一个初始状态的最优性到所有状态",
+      "title": "From optimality at one initial state to all states",
       "paperTitle": "Dynamic Programming: From Local Optimality to Global Optimality",
       "authors": [
         "John Stachurski",
@@ -847,26 +847,26 @@
         "Ziyue Yang"
       ],
       "year": 2024,
-      "venue": "arXiv · 公开预印本版本",
+      "venue": "arXiv public preprint",
       "sourceUrl": "https://arxiv.org/abs/2411.11062v3",
       "openUrl": "https://arxiv.org/abs/2411.11062v3",
-      "summary": "研究在何种可达性与不可约性条件下，一项策略从单个初始状态达到最优，足以推出它从所有状态最优。",
+      "summary": "Reachability or irreducibility conditions can make a policy that is optimal from one initial state optimal from every state.",
       "assumptions": [
-        "原文动态规划和价值函数的正则条件",
-        "符合所用命题的可达性或不可约性",
-        "单个状态的最优指与全部可行策略比较后的最优"
+        "The paper’s dynamic programming and value regularity conditions.",
+        "Reachability or irreducibility for the relevant proposition.",
+        "The policy is optimal at one state among all feasible policies."
       ],
-      "conclusion": "在论文给出的充分条件下，单状态最优可扩展为全状态最优。",
+      "conclusion": "Under the paper’s sufficient conditions, single-state optimality implies all-state optimality.",
       "tools": [
         "dynamic-programming"
       ],
-      "mechanism": "通过转移过程把其他状态的改进传播到起始状态，与其最优性形成矛盾。",
+      "mechanism": "A reachable improvement at another state propagates back to the starting state, contradicting optimality there.",
       "domains": [
-        "动态规划",
-        "强化学习",
-        "储蓄模型"
+        "Dynamic programming",
+        "Reinforcement learning",
+        "Savings models"
       ],
-      "limitations": "这里的 local 指初始状态范围；绝不等于神经网络参数的任意局部驻点都是全局最优。",
+      "limitations": "Local optimality refers to the initial state. Parametric optimization of a policy class is a different problem.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "preprint_version",
@@ -876,7 +876,7 @@
     },
     {
       "id": "myerson-satterthwaite-1983",
-      "title": "双边交易的效率与激励边界",
+      "title": "Efficiency and incentives in bilateral trade",
       "paperTitle": "Efficient mechanisms for bilateral trading",
       "authors": [
         "Roger B. Myerson",
@@ -886,24 +886,24 @@
       "venue": "Journal of Economic Theory",
       "sourceUrl": "https://doi.org/10.1016/0022-0531(83)90048-0",
       "openUrl": "https://www.cs.princeton.edu/courses/archive/spr10/cos444/papers/myerson_satterthwaite83.pdf",
-      "summary": "买卖双方私有估值下，激励、参与和预算约束可能共同排除事后完全有效的交易机制。",
+      "summary": "With private valuations, incentive, participation, and budget restrictions can rule out ex post efficient trade.",
       "assumptions": [
-        "一名买方和一名卖方、单一物品",
-        "独立私有估值及论文的连续正密度与重叠支持条件",
-        "贝叶斯激励相容、中期个体理性、无外部补贴"
+        "One buyer, one seller, and one good.",
+        "Independent private valuations with the paper’s continuous positive densities and overlapping supports.",
+        "Bayesian incentive compatibility, interim individual rationality, and no outside subsidy."
       ],
-      "conclusion": "在相应非退化交易条件下，不能同时实现这些要求与事后效率。",
+      "conclusion": "Under the nondegenerate trade assumptions, these requirements are incompatible with ex post efficiency.",
       "tools": [
         "incentive-constraints",
         "envelope"
       ],
-      "mechanism": "激励条件产生必须支付的信息租金，与效率配置的总可用交易剩余比较。",
+      "mechanism": "Compare the information rents induced by incentives with the total available gains from efficient trade.",
       "domains": [
-        "机制设计",
-        "双边交易",
-        "市场设计"
+        "Mechanism design",
+        "Bilateral trade",
+        "Market design"
       ],
-      "limitations": "该不可能性依赖参与时点、信息与预算限制；放松某项限制后需要重新分析。",
+      "limitations": "The impossibility depends on participation timing, information, and budget restrictions. Reassess when a restriction is relaxed.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -913,7 +913,7 @@
     },
     {
       "id": "arrow-debreu-1954",
-      "title": "竞争均衡存在性的结构条件",
+      "title": "Conditions for competitive equilibrium existence",
       "paperTitle": "Existence of an Equilibrium for a Competitive Economy",
       "authors": [
         "Kenneth J. Arrow",
@@ -923,22 +923,22 @@
       "venue": "Econometrica",
       "sourceUrl": "https://www.jstor.org/stable/1907353",
       "openUrl": "https://www.math.uchicago.edu/~shmuel/AAT-readings/Econ%20segment/Arrow-DeBreu.pdf",
-      "summary": "通过把消费者、生产者和市场约束组织为抽象经济，证明在精确条件下价格与配置能够同时一致。",
+      "summary": "Express consumers, producers, and market clearing in an abstract economy to prove joint feasibility of prices and allocations.",
       "assumptions": [
-        "有限商品与经济主体的原文模型",
-        "生产集合、偏好和可行资源满足原文的凸性与正则条件",
-        "还需定理 I 或定理 II 的相应资源、禀赋或劳动条件"
+        "The source model has finitely many commodities and agents.",
+        "Production, preferences, and resources satisfy the specified convexity and regularity.",
+        "Check the resources, endowments, or labor assumptions of Theorem I or II."
       ],
-      "conclusion": "原文各组完整假设下存在竞争均衡。",
+      "conclusion": "A competitive equilibrium exists under each full set of hypotheses.",
       "tools": [
         "fixed-point"
       ],
-      "mechanism": "把个体最优性与资源一致性放入同一对应，通过不动点建立联合可行解。",
+      "mechanism": "Combine individual optimality with resource consistency in a correspondence and use a fixed point.",
       "domains": [
-        "一般均衡",
-        "福利经济学"
+        "General equilibrium",
+        "Welfare economics"
       ],
-      "limitations": "只证明存在；原文未据此证明均衡唯一或市场动态稳定。",
+      "limitations": "Uniqueness and dynamic stability require separate results.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -948,7 +948,7 @@
     },
     {
       "id": "crawford-sobel-1982",
-      "title": "廉价沟通中的分区信息传递",
+      "title": "Partition equilibria in cheap talk",
       "paperTitle": "Strategic Information Transmission",
       "authors": [
         "Vincent P. Crawford",
@@ -958,24 +958,24 @@
       "venue": "Econometrica",
       "sourceUrl": "https://doi.org/10.2307/1913390",
       "openUrl": "https://www.haverford.edu/sites/default/files/CrawfordSobel1982.pdf",
-      "summary": "当发送者与接收者的偏好存在有方向的差异时，均衡信息往往以状态分区形式传递，精确信息受到激励约束。",
+      "summary": "A systematic preference gap between sender and receiver limits information transmission and can yield state partitions in equilibrium.",
       "assumptions": [
-        "一维状态与行动及原文的光滑、单峰和单交叉条件",
-        "无成本且不具约束力的消息",
-        "发送者和接收者的偏好具有论文规定的持续偏差"
+        "One-dimensional state and action, with the source’s smoothness, single-peakedness, and single-crossing conditions.",
+        "Costless and nonbinding messages.",
+        "A persistent bias between sender and receiver preferences as in the paper."
       ],
-      "conclusion": "在相应模型中，信息性均衡可用区间分区刻画。",
+      "conclusion": "Informative equilibria in the stated model can be described by interval partitions.",
       "tools": [
         "incentive-constraints",
         "lattice-order"
       ],
-      "mechanism": "分区边界上的发送者无差异条件，必须与区间内接收者最优反应同时相容。",
+      "mechanism": "Sender indifference at boundaries must agree with the receiver’s best reply on each interval.",
       "domains": [
-        "信息经济学",
-        "政治经济学",
-        "组织经济学"
+        "Information economics",
+        "Political economy",
+        "Organizational economics"
       ],
-      "limitations": "无承诺廉价沟通与可承诺实验的贝叶斯说服有不同可行集合。",
+      "limitations": "Cheap talk without commitment has a different feasible set from persuasion with commitment.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "published",
@@ -985,7 +985,7 @@
     },
     {
       "id": "daskalakis-deckelbaum-tzamos-2015",
-      "title": "通过运输构造最优机制",
+      "title": "Constructing optimal mechanisms by transport",
       "paperTitle": "Mechanism Design via Optimal Transport",
       "authors": [
         "Constantinos Daskalakis",
@@ -993,27 +993,27 @@
         "Christos Tzamos"
       ],
       "year": 2015,
-      "venue": "arXiv · 公开预印本版本",
+      "venue": "arXiv public preprint",
       "sourceUrl": "https://arxiv.org/abs/1503.01958v1",
       "openUrl": "https://arxiv.org/abs/1503.01958v1",
-      "summary": "公开稿展示如何用最优运输与对偶理论为多商品销售机制构造最优性证明，并求解若干特殊分布。",
+      "summary": "The public preprint uses transport and duality to certify optimal multi-good sales mechanisms and solve special distributions.",
       "assumptions": [
-        "论文中的单买方加性价值与分布设定",
-        "必须满足所构造运输方案的可行性和对偶条件",
-        "特殊结论分别核对双商品或整包出售条件"
+        "Single-buyer additive values and the paper’s distributions.",
+        "Feasibility and dual conditions for the proposed transport plan.",
+        "Check the separate two-good and bundling conditions for each example."
       ],
-      "conclusion": "该框架可给出一些双商品情形的显式最优机制，并给出整包定价最优的条件。",
+      "conclusion": "The method yields explicit optimal mechanisms for some two-good cases and conditions for optimal bundling.",
       "tools": [
         "optimal-transport",
         "convex-duality",
         "incentive-constraints"
       ],
-      "mechanism": "以运输计划连接收入表示中的测度，构造与候选机制匹配的证书。",
+      "mechanism": "Transport links the measures in the revenue representation to certify the candidate mechanism.",
       "domains": [
-        "机制设计",
-        "算法经济学"
+        "Mechanism design",
+        "Algorithmic economics"
       ],
-      "limitations": "并非对任意隐式分布给出快速精确算法；本条引用指定 arXiv 版本。",
+      "limitations": "The cited arXiv version supplies special-case results. Exact computation for arbitrary implicit distributions requires more.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "preprint_version",
@@ -1023,7 +1023,7 @@
     },
     {
       "id": "kolotilin-corrao-wolitzky-2022",
-      "title": "非线性偏好说服的接触集",
+      "title": "Contact sets in persuasion with nonlinear preferences",
       "paperTitle": "Persuasion with Non-Linear Preferences",
       "authors": [
         "Anton Kolotilin",
@@ -1031,26 +1031,26 @@
         "Alexander Wolitzky"
       ],
       "year": 2022,
-      "venue": "arXiv · 公开预印本版本",
+      "venue": "arXiv public preprint",
       "sourceUrl": "https://arxiv.org/abs/2206.09164v2",
       "openUrl": "https://arxiv.org/abs/2206.09164v2",
-      "summary": "在一维接收者行动及相应单峰结构下，用对偶约束取等的接触集描述最优信号支持。",
+      "summary": "With a one-dimensional receiver action and single-peaked preferences, tight dual constraints characterize the support of optimal signals.",
       "assumptions": [
-        "接收者行动一维且效用满足论文的单峰及正则条件",
-        "使用原文支持一阶刻画的条件",
-        "双状态支持与唯一结构另核对相关非奇异条件"
+        "One-dimensional receiver actions and the paper’s single-peakedness and regularity.",
+        "Use the source’s conditions for a first-order characterization.",
+        "Check the relevant nondegeneracy for binary support and uniqueness claims."
       ],
-      "conclusion": "论文以接触集给出最优性刻画，并推导相应的配对信号结构。",
+      "conclusion": "The contact set characterizes optimality and yields the corresponding pairwise signal structure.",
       "tools": [
         "bayes-plausibility",
         "convex-duality"
       ],
-      "mechanism": "把服从条件与对偶上界同时绑定，取等集合限制最优状态—行动联合分布。",
+      "mechanism": "Tight obedience and dual constraints restrict the joint state–action law.",
       "domains": [
-        "信息设计",
-        "非线性优化"
+        "Information design",
+        "Nonlinear optimization"
       ],
-      "limitations": "不能从一维接收者行动的结论直接推得任意多维行动也只需两状态信号。",
+      "limitations": "The pairwise structure requires the stated conditions, including one-dimensional receiver actions.",
       "formalStatus": "not_formalized",
       "sourceStatus": "primary_source_checked",
       "entryType": "preprint_version",
@@ -1062,10 +1062,10 @@
   "gaps": [
     {
       "id": "gap-transfer-order",
-      "title": "单调比较静态在动态约束下何时保留？",
+      "title": "When does monotone comparative statics survive dynamic constraints?",
       "status": "research_direction_needs_literature_review",
-      "question": "在带状态转移和内生可行集的模型中，哪些条件使静态序比较可以传到价值与策略？",
-      "baseline": "先分别验证格结构、单交叉性与动态递归。",
+      "question": "With state transitions and endogenous feasible sets, which conditions carry a static order comparison over to values and policies?",
+      "baseline": "Check the lattice structure, single crossing, and the recursion.",
       "candidateTools": [
         "lattice-order",
         "dynamic-programming"
@@ -1074,21 +1074,21 @@
         "milgrom-shannon-1994",
         "stachurski-zhang-2021"
       ],
-      "potentialGain": "若证明算子与可行对应保序，可把多期逐例推导压缩为同一传播命题。",
-      "remainingObligation": "证明状态转移、参数变化和可行集对同一偏序兼容；不能只在网格上观察单调。",
-      "evaluation": "报告已去掉的假设、仍需的假设、明确反例及可复现误差；暂不填解决百分比。",
+      "potentialGain": "An order-preserving operator and feasible correspondence could yield one result across periods.",
+      "remainingObligation": "Prove compatibility of transitions, parameter changes, and feasibility with the same order on the entire domain.",
+      "evaluation": "Report relaxed and remaining assumptions, counterexamples, and reproducible errors.",
       "dataNeeds": [
-        "模型参数和状态转移数据",
-        "策略模拟与反例配置"
+        "Model parameters and transition data",
+        "Policy simulations and counterexample configurations"
       ],
-      "note": "这是社区研究任务，不代表已确认文献中无人解决。"
+      "note": "The current scope is a research direction awaiting literature review."
     },
     {
       "id": "gap-multidimensional-ic",
-      "title": "多维激励约束能否形成可复用证书？",
+      "title": "Can multidimensional incentives admit reusable certificates?",
       "status": "research_direction_needs_literature_review",
-      "question": "在一个明确定义的多维筛选模型内，能否由循环单调和对偶证书共同减少需逐项检查的偏离？",
-      "baseline": "现有工具分别提供可实施性刻画和部分模型的最优性验证。",
+      "question": "For a specified screening model, can cycles and dual certificates reduce the deviations that must be checked?",
+      "baseline": "Current methods characterize implementability and certify optimality in selected models.",
       "candidateTools": [
         "cyclic-monotonicity",
         "convex-duality",
@@ -1098,21 +1098,21 @@
         "rochet-1987",
         "daskalakis-deckelbaum-tzamos-2017"
       ],
-      "potentialGain": "把候选机制检验转化为机器可复核的支付构造、循环条件和对偶界。",
-      "remainingObligation": "完整保留类型域、参与约束和所有偏离；证明证书的充分性与适用范围。",
-      "evaluation": "比较被覆盖的类型域和约束，而非用工具名称相似度替代可迁移证明。",
+      "potentialGain": "Express verification through an auditable payment construction, cycle conditions, and dual bound.",
+      "remainingObligation": "Preserve the type domain, participation, and all deviations. Prove sufficiency and scope of the certificate.",
+      "evaluation": "Compare the actual type domains and constraints covered and prove the transfer.",
       "dataNeeds": [
-        "分配规则与支付表",
-        "数值对偶证书和约束残差"
+        "Allocation rules and payment tables",
+        "Numerical dual certificates and constraint residuals"
       ],
-      "note": "不宣称一般多买方多维机制问题已被该路线解决。"
+      "note": "The proposed route concerns the specified screening model."
     },
     {
       "id": "gap-matching-boundary",
-      "title": "替代性或可转移效用失效时，哪部分匹配结构还能保留？",
+      "title": "What remains of matching when substitutes or transferable utility fail?",
       "status": "research_direction_needs_literature_review",
-      "question": "面对合同互补性、外部性或非准线性支付，可否识别一个仍保留稳定性或近似稳定性的最小结构？",
-      "baseline": "合同匹配和运输对应各有自己的结构条件。",
+      "question": "With contract complementarities, externalities, or non-quasilinear payments, what structure still gives exact or approximate stability?",
+      "baseline": "Matching with contracts and transport correspondences use different structural conditions.",
       "candidateTools": [
         "lattice-order",
         "optimal-transport",
@@ -1122,21 +1122,21 @@
         "hatfield-milgrom-2005",
         "chiappori-mccann-nesheim-2010"
       ],
-      "potentialGain": "明确跨模型可迁移的部分与必然失效的部分，减少错误套用稳定匹配结论。",
-      "remainingObligation": "给出新的稳定概念、存在性条件或严格反例；不能只重命名合同。",
-      "evaluation": "报告阻挡集合、稳定性残差和原定理不满足的具体条件。",
+      "potentialGain": "Identify which stability conclusions transfer and where they fail.",
+      "remainingObligation": "Define a stability concept, state existence conditions, or give a counterexample.",
+      "evaluation": "Report blocking sets, stability residuals, and the exact failed assumptions.",
       "dataNeeds": [
-        "匿名偏好/合同数据",
-        "容量、优先序与阻挡检验结果"
+        "Deidentified preference or contract data",
+        "Capacity, priority, and blocking tests"
       ],
-      "note": "属于平台拟议研究方向，范围需先经文献检索限定。"
+      "note": "Scope awaits a literature review."
     },
     {
       "id": "gap-information-robustness",
-      "title": "信息设计结论对承诺和先验的稳健范围",
+      "title": "Robustness of information design to commitment and priors",
       "status": "research_direction_needs_literature_review",
-      "question": "同一政策信息设计在先验不确定或承诺受限时，哪些福利与可实施性结论仍然成立？",
-      "baseline": "凹化、BCE 和价格对偶分别消除不同的信息表示冗余。",
+      "question": "Which welfare and implementability conclusions survive prior uncertainty or limited commitment?",
+      "baseline": "Concavification, BCE, and price duality reduce different parts of the information representation.",
       "candidateTools": [
         "bayes-plausibility",
         "convex-duality",
@@ -1148,21 +1148,21 @@
         "dworczak-kolotilin-2024",
         "crawford-sobel-1982"
       ],
-      "potentialGain": "把信息可行性、服从和稳健福利界放入可比较的共同证书。",
-      "remainingObligation": "证明新的信息实验或沟通过程确实可实施，并保留承诺约束。",
-      "evaluation": "比较不同假设下的可行集合、最优值界及敏感性区间。",
+      "potentialGain": "Compare information feasibility, obedience, and robust welfare bounds in a common certificate.",
+      "remainingObligation": "Prove implementation of the new experiment or communication process under the stated commitment limits.",
+      "evaluation": "Compare feasible sets, objective bounds, and sensitivity ranges as assumptions change.",
       "dataNeeds": [
-        "公开实验设计",
-        "接收者行动与信念数据"
+        "Public experimental designs",
+        "Receiver actions and belief data"
       ],
-      "note": "这些不同模型间不存在仅由关键词匹配给出的自动等价。"
+      "note": "Each comparison needs its own map and proof."
     },
     {
       "id": "gap-evidence-bounds",
-      "title": "样本选择与工具变量信息如何共同收紧识别界？",
+      "title": "Can selection and instruments jointly tighten identification bounds?",
       "status": "research_direction_needs_literature_review",
-      "question": "对于指定数据和目标总体，能否把选择限制、工具变量和结果范围统一为可检验的潜在分布约束？",
-      "baseline": "LATE、无假设界和裁剪界使用不同的识别限制与目标子群体。",
+      "question": "For a specified dataset and population, can selection, instruments, and outcome bounds constrain one latent distribution?",
+      "baseline": "LATE, assumption-free bounds, and trimming bounds target different groups and use different restrictions.",
       "candidateTools": [
         "partial-identification",
         "convex-duality"
@@ -1172,21 +1172,21 @@
         "manski-1990",
         "lee-2009"
       ],
-      "potentialGain": "明确每条额外假设到底收紧了哪些范围，形成可解释的敏感性报告。",
-      "remainingObligation": "证明联合约束可行并建立尖锐性；不能混用不同目标总体的界。",
-      "evaluation": "展示加入每项假设前后的识别区间、置信区间和模型可行性。",
+      "potentialGain": "Show which restrictions tighten which ranges in a sensitivity report.",
+      "remainingObligation": "Prove joint feasibility and sharpness for a common target population.",
+      "evaluation": "Report identified and confidence intervals and feasibility as restrictions are added.",
       "dataNeeds": [
-        "去标识化 CSV 与变量字典",
-        "回归结果、标准误、样本量和识别假设说明"
+        "Deidentified CSV and data dictionary",
+        "Regression results, standard errors, sample size, and identifying assumptions"
       ],
-      "note": "平台只组织研究与复现证据，回归显著性不能替代因果识别。"
+      "note": "Causal interpretation needs its own identification argument."
     },
     {
       "id": "gap-policy-certification",
-      "title": "学习得到的动态策略如何获得全状态证书？",
+      "title": "How can learned dynamic policies be certified across states?",
       "status": "research_direction_needs_literature_review",
-      "question": "可否将策略训练产生的候选解与可达性、Bellman 残差及全状态最优性证书接合？",
-      "baseline": "单状态最优到全状态最优的定理，需要真实的策略最优性及传播条件。",
+      "question": "Connect learned policies with reachability, Bellman residuals, and all-state guarantees.",
+      "baseline": "The one-to-all-state theorem requires genuine policy optimality and a propagation condition.",
       "candidateTools": [
         "dynamic-programming",
         "fixed-point"
@@ -1196,14 +1196,14 @@
         "stachurski-zhang-2021",
         "stachurski-yang-yang-2024"
       ],
-      "potentialGain": "区分训练成功、经验表现良好与经过数学验证的策略最优性。",
-      "remainingObligation": "证明不可约性或可达性，给出覆盖全状态的误差界，并核对策略空间限制。",
-      "evaluation": "分别报告训练损失、样本外表现、Bellman 残差和可验证的最坏情形界。",
+      "potentialGain": "Report training, empirical performance, and mathematically certified optimality separately.",
+      "remainingObligation": "Prove irreducibility or reachability, bound errors across all states, and check policy-class restrictions.",
+      "evaluation": "Report training loss, out-of-sample performance, Bellman residuals, and a verifiable worst-case bound.",
       "dataNeeds": [
-        "状态转移与奖励定义",
-        "固定随机种子、策略代码和验证日志"
+        "State transitions and reward definitions",
+        "Pinned seeds, policy code, and verification logs"
       ],
-      "note": "不把局部数值驻点描述为已经满足原文的最优性假设。"
+      "note": "Check the theorem’s optimality assumptions independently of numerical stationarity."
     }
   ],
   "references": [
