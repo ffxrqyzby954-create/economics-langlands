@@ -7,6 +7,8 @@ import {renderTransferLab} from './transfer-lab.mjs';
 import {renderResearchExchange} from './research-exchange.mjs';
 import {renderReserveInformation} from './reserve-information.mjs';
 import {renderResearchGaps} from './research-gaps.mjs';
+import {renderConjectureSubmission} from './conjecture-submissions.mjs';
+import {renderMathConjectures, renderEconomicRelevance} from './conjecture-catalog.mjs';
 import {parseWorkspaceHash, workspaceHref} from './route-core.mjs';
 import {SPACES,ROUTES,spaceFor,renderDiscover,renderSpace,renderAbout} from './workspace-navigation.mjs';
 
@@ -23,7 +25,7 @@ const app=document.querySelector('#app'),dialog=document.querySelector('#record-
 async function loadJSON(path){const res=await fetch(path);if(!res.ok)throw new Error(`Could not load ${path} (${res.status})`);return res.json();}
 function math(container=document){if(window.renderMathInElement)window.renderMathInElement(container,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false},{left:'$$',right:'$$',display:true}],throwOnError:false,trust:false,strict:'ignore'});}
 function notify(text){const toast=document.querySelector('#toast');toast.textContent=text;toast.hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>toast.hidden=true,4200);}
-function download(name,value,type='application/json'){const blob=new Blob([typeof value==='string'?value:JSON.stringify(value,null,2)+'\n'],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+function download(name,value,type='application/json'){const blob=value instanceof Blob?value:new Blob([typeof value==='string'?value:JSON.stringify(value,null,2)+'\n'],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function localDrafts(){try{return JSON.parse(localStorage.getItem('el-feedback-v1')||'[]').filter(x=>x&&typeof x==='object');}catch{return [];}}
 function getRepo(){return db.project.repository;}
 function linkForRepo(suffix=''){const repo=getRepo();return repo?`https://github.com/${repo}${suffix}`:null;}
@@ -71,7 +73,8 @@ function switchRoute(id,{replace=false,params={}}={}){
 function renderMain(){
  const main=document.querySelector('#main-content');updateNavigation();
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
- const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,'research-gaps':renderResearchGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation};
+ const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,'research-gaps':renderResearchGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation,
+  'conjecture-submissions':renderConjectureSubmission,'math-conjectures':renderMathConjectures,'economic-relevance':renderEconomicRelevance};
  if(workspaceRenderers[route]||route==='formalize'){
   main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
   const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};

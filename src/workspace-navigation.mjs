@@ -1,5 +1,12 @@
 import {escapeHTML as e} from './core.mjs';
 
+export const CONJECTURE_TITLE = 'Math Conjecture Solutions for Economics';
+const conjectureRoutes = [
+  ['math-conjectures', 'Conjectures'],
+  ['economic-relevance', 'Economic Relevance'],
+  ['conjecture-submissions', 'Submit a proof']
+];
+
 export const SPACES = [
   {
     id: 'knowledge', title: 'Literature & Theorem Transfer', name: 'Knowledge', icon: 'file',
@@ -37,13 +44,17 @@ export const SPACES = [
     description: 'Contribute proofs, code, or evidence to a research task.',
     introduction: 'Find independently reviewable tasks with clear acceptance criteria, credit, and version history.',
     pages: [
+      ['conjecture-submissions', CONJECTURE_TITLE, 'Submit a conjecture, its proof, and the economic result it supports.'],
       ['exchange', 'Research Exchange', 'Find tasks in modeling, proofs, data, and institutional review.'],
       ['reserve-info', 'Capital & Information Case Study', 'Read the proof, reproduce the optimum, and see when substitution fails.'],
       ['formalize', 'Community Formalization', 'Turn an economic question into a Lean proposal and collaborate on a proof.'],
       ['proof', 'Proof Lab', 'Inspect proof obligations, arguments, and formal verification status.'],
       ['community', 'Contributions & Governance', 'Read the contribution process, credit policy, and review rules.']
     ],
-    secondary: []
+    secondary: [
+      ['math-conjectures', 'Conjectures', 'Search the Left to Solve problem catalog.'],
+      ['economic-relevance', 'Economic Relevance', 'See which economic questions selected conjectures could answer.']
+    ]
   }
 ];
 
@@ -60,6 +71,12 @@ export const ROUTES = [
 
 const routeLink = (id, label, className = '') => `<a class="${className}" href="#${id}" data-route="${id}">${e(label)}</a>`;
 
+export function conjectureNavigation(active) {
+  return `<nav class="conjecture-nav" aria-label="Conjectures and applications">
+    ${conjectureRoutes.map(([id, title]) => `<a href="#${id}" data-route="${id}"${id === active ? ' aria-current="page"' : ''}>${e(title)}</a>`).join('')}
+  </nav>`;
+}
+
 export function renderDiscover(main, ctx) {
   main.innerHTML = `
     <section class="home-intro" aria-labelledby="home-title">
@@ -75,15 +92,27 @@ export function renderDiscover(main, ctx) {
         </a>
       `).join('')}
     </nav>
-    <a class="home-topic" href="#research-gaps" data-route="research-gaps">
-      <strong>Research Gaps &amp; New Tools</strong>
-      <span>Explore where current methods fall short and propose a mathematical approach.</span>
-    </a>
+    <section class="home-topics" aria-label="Research topics">
+      <a class="home-topic" href="#research-gaps" data-route="research-gaps">
+        <strong>Research Gaps &amp; New Tools</strong>
+        <span>Explore where current methods fall short and propose a mathematical approach.</span>
+      </a>
+      <div class="home-topic-row">
+        <a class="home-topic" href="#conjecture-submissions" data-route="conjecture-submissions">
+          <strong>${e(CONJECTURE_TITLE)}</strong>
+        </a>
+        <nav class="home-topic-links" aria-label="Conjecture catalog">
+          ${routeLink('math-conjectures', 'Conjectures')}
+          ${routeLink('economic-relevance', 'Economic Relevance')}
+        </nav>
+      </div>
+    </section>
     <footer class="home-footer"><span>Economics Langlands</span><span>v${e(ctx.release)}</span></footer>`;
 }
 
 export function renderSpace(main, spaceId, ctx) {
   const space = SPACES.find(item => item.id === spaceId);
+  const more = {knowledge: 'Foundations and correspondences', questions: 'Feedback and revisions', collaborate: 'Conjecture catalog'};
   const entry = ([id, title, description]) => `
     <a class="space-entry" href="#${id}" data-route="${id}">
       <span class="space-entry-icon">${ctx.icon(id)}</span>
@@ -93,7 +122,7 @@ export function renderSpace(main, spaceId, ctx) {
     <section class="space-overview" aria-labelledby="space-title">
       <header class="space-heading"><h1 id="space-title">${e(space.title)}</h1><p>${e(space.introduction)}</p></header>
       <nav class="space-entries" aria-label="${e(space.name)} resources">${space.pages.map(entry).join('')}</nav>
-      ${space.secondary.length ? `<details class="space-additional"><summary>${space.id === 'knowledge' ? 'Foundations and correspondences' : 'Feedback and revisions'}</summary><nav aria-label="More ${e(space.name.toLowerCase())} resources">${space.secondary.map(entry).join('')}</nav></details>` : ''}
+      ${space.secondary.length ? `<details class="space-additional"><summary>${e(more[space.id])}</summary><nav aria-label="More ${e(space.name.toLowerCase())} resources">${space.secondary.map(entry).join('')}</nav></details>` : ''}
       <div class="space-return">${routeLink('discover', 'Back to home', 'text-link')}</div>
     </section>`;
 }

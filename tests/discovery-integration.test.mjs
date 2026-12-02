@@ -62,6 +62,9 @@ test('the new research path stays inside existing subspaces and keeps the homepa
   assert.equal(spaceFor('discovery')?.id,'knowledge');
   assert.equal(spaceFor('exchange')?.id,'collaborate');
   assert.equal(spaceFor('research-gaps')?.id,'questions');
+  for(const route of ['conjecture-submissions','math-conjectures','economic-relevance']){
+    assert.equal(spaceFor(route)?.id,'collaborate');
+  }
   assert.equal(ROUTES.filter(([id])=>id==='discovery').length,1);
   assert.equal(ROUTES.filter(([id])=>id==='exchange').length,1);
   const host={innerHTML:''};
@@ -69,6 +72,9 @@ test('the new research path stays inside existing subspaces and keeps the homepa
   assert.equal((host.innerHTML.match(/class="home-space"/g)||[]).length,SPACES.length);
   assert.equal(SPACES.length,3);
   assert.match(host.innerHTML,/href="#research-gaps"/);
+  for(const route of ['conjecture-submissions','math-conjectures','economic-relevance']){
+    assert.ok(host.innerHTML.includes('href="#'+route+'"'));
+  }
   renderSpace(host,'knowledge',ctx);
   assert.match(host.innerHTML,/href="#discovery"/);
   renderSpace(host,'collaborate',ctx);

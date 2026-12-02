@@ -1,0 +1,82 @@
+.conjecture-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 21px;
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+  font-size: .9375rem;
+}
+.conjecture-nav a,
+.conjecture-links a {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+.conjecture-nav [aria-current="page"] { font-weight: 650; }
+.conjecture-overview h2 { margin: 0; font-size: 1.125rem; }
+.conjecture-overview p { line-height: 1.65; }
+.conjecture-overview summary { cursor: pointer; color: var(--green); }
+.conjecture-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.conjecture-form,
+.conjecture-artifact-fields {
+  display: grid;
+  gap: 15px;
+  max-width: 43rem;
+  margin: 16px 0;
+}
+.conjecture-form label,
+.conjecture-search label { display: grid; gap: 5px; font-weight: 600; }
+.conjecture-form .field,
+.conjecture-search .field { width: 100%; font-weight: 400; font-size: 1rem; }
+.conjecture-form textarea { resize: vertical; }
+.conjecture-form button { justify-self: start; }
+.conjecture-form p { margin: 0; }
+.conjecture-artifacts {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px;
+  background: #fff;
+}
+.conjecture-artifact-fields { margin-bottom: 0; }
+.conjecture-draft { margin-top: 24px; padding-top: 17px; border-top: 1px solid var(--line); }
+.conjecture-draft .button-row { margin: 14px 0; }
+.conjecture-draft pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.conjecture-search {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  max-width: 43rem;
+}
+.conjecture-search label { min-width: 0; flex: 1; }
+.conjecture-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.conjecture-list:not(:empty) {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+.conjecture-item { padding: 18px 22px; }
+.conjecture-item + .conjecture-item { border-top: 1px solid var(--line); }
+.conjecture-item p { margin: 6px 0; }
+.conjecture-math-title { color: var(--green); font-weight: 600; }
+.conjecture-status { color: var(--muted); font-size: .875rem; }
+.conjecture-links,
+.conjecture-pager { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.conjecture-links { margin-top: 10px; font-size: .9375rem; }
+.conjecture-pager { margin-top: 14px; }
+.conjecture-pager[hidden] { display: none; }
+.conjecture-item details { margin-top: 8px; }
+
+@media (max-width: 760px) {
+  .conjecture-item { padding: 16px; }
+  .conjecture-nav { gap: 8px 16px; }
+}

@@ -1,0 +1,69 @@
+name: Math Conjecture Solution for Economics
+description: Submit a conjecture, proof, and a precise economic application.
+title: "[EL:conjecture] "
+body:
+  - type: markdown
+    attributes:
+      value: Submit your argument for public review. Identify the mathematical statement and the result it implies for the economic model.
+  - type: textarea
+    id: conjecture
+    attributes:
+      label: Mathematical conjecture
+      description: State the original conjecture, all quantifiers, and any assumptions used by your proof.
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof or proof reference
+      description: Give the proof, link to it, or explain the scope of the manuscript attached below. Credit its authors.
+    validations:
+      required: true
+  - type: upload
+    id: proof_files
+    attributes:
+      label: Proof documents
+      description: Attach a PDF, plain text, or a ZIP of manuscript sources.
+    validations:
+      accept: ".pdf,.txt,.zip"
+  - type: textarea
+    id: economic_application
+    attributes:
+      label: Economic application
+      description: Define the economic problem and model, state the implication, and name any assumptions needed for the transfer.
+    validations:
+      required: true
+  - type: input
+    id: math_source
+    attributes:
+      label: Original conjecture source
+      description: Link to the original statement or a catalog record.
+  - type: input
+    id: github_url
+    attributes:
+      label: GitHub repository or Pages URL
+      description: Link to the project and identify a commit if the result depends on it.
+  - type: upload
+    id: github_upload
+    attributes:
+      label: GitHub project or Pages source
+      description: Attach a ZIP of the source materials you want to share.
+    validations:
+      accept: ".zip"
+  - type: input
+    id: lean_url
+    attributes:
+      label: Lean proof URL
+      description: Link to the exact Lean source or a shared Lean Playground session.
+  - type: upload
+    id: lean_upload
+    attributes:
+      label: Lean proof source
+      description: Attach a .lean.txt file prepared on Economics Langlands or a ZIP containing the original .lean files.
+    validations:
+      accept: ".txt,.zip"
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Lean toolchain and contributor credit
+      description: If relevant, include the Lean and Mathlib versions, how to reproduce the proof, and the contributors' roles.

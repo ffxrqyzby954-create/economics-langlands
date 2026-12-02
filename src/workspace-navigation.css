@@ -45,6 +45,15 @@
 .home-space-icon svg {width:22px;height:22px}
 .home-space h2 {font-size:1.125rem;font-weight:600;line-height:1.5;margin:0 0 8px}
 .home-space p {font-size:1rem;line-height:1.75;color:var(--muted);margin:0;max-width:18em}
+.home-topics {margin-top:18px;font-size:.9375rem}
+.home-topic,.home-topic-row {display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.home-topic {color:var(--green);text-decoration:none}
+.home-topics > .home-topic,.home-topic-row {padding:12px 0}
+.home-topic:hover strong {text-decoration:underline;text-underline-offset:4px}
+.home-topic span {color:var(--muted)}
+.home-topic-row {border-top:1px solid var(--line);justify-content:space-between}
+.home-topic-links {display:flex;flex-wrap:wrap;gap:8px 18px}
+.home-topic-links a {color:var(--green);text-underline-offset:3px}
 .home-footer {display:flex;align-items:center;justify-content:space-between;gap:20px;color:#7b8a80;font-size:.8125rem;margin-top:34px;padding-top:20px;border-top:1px solid #e1e8e2}
 .space-overview {max-width:850px;margin:13px auto 40px}
 .space-heading {margin-bottom:30px}
@@ -96,6 +105,8 @@
   .home-space h2,.home-space p {grid-column:2;margin:0}
   .home-space h2 {font-size:1.0625rem}
   .home-space p {font-size:.9375rem;max-width:none}
+  .home-topic {display:grid}
+  .home-topic-row {display:grid;gap:10px}
   .home-footer {margin-top:24px;font-size:.8125rem;align-items:flex-start}
   .home-footer>span:first-child {max-width:22em}
   .space-overview {margin:12px auto 25px}

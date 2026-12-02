@@ -3,6 +3,7 @@ import {parseRepositoryURL} from './community-core.mjs';
 
 export const EXCHANGE_DRAFT_KEY = 'el-exchange-drafts-v1';
 export const EXCHANGE_CACHE_KEY = 'el-exchange-public-cache-v1';
+export const ISSUE_URL_LIMIT = 7500;
 export const ROLES = [
   {id:'economic-model',name:'Economic model',person:'Theoretical economist',icon:'axioms'},
   {id:'mathematics',name:'Mathematical proof',person:'Mathematical researcher',icon:'transfer'},
@@ -129,11 +130,11 @@ export function taskIssueMarkdown(task,project) {
 
 export function issueDraft(repo,{kind='project',title='',body=''}) {
   const fullName=parseRepositoryURL(`https://github.com/${repo}`).fullName;
-  if(!['project','contribution','task','idea'].includes(kind))throw new Error('Invalid issue kind.');
+  if(!['project','contribution','task','idea','conjecture'].includes(kind))throw new Error('Invalid issue kind.');
   const fullBody=String(body);const url=new URL(`https://github.com/${fullName}/issues/new`);
   url.searchParams.set('title',`[EL:${kind}] ${text(title,200)}`);url.searchParams.set('body',fullBody);
   let truncated=false;
-  if(url.href.length>7500){truncated=true;url.searchParams.set('body','Paste the complete draft exported from the website or attach the exported file.\n\nStatus: public proposal awaiting review.\nInclude relevant sources, credit, and AI disclosure.');}
+  if(url.href.length>ISSUE_URL_LIMIT){truncated=true;url.searchParams.set('body','Paste the complete draft exported from the website or attach the exported file.\n\nStatus: public proposal awaiting review.\nInclude relevant sources, credit, and AI disclosure.');}
   return {url:url.href,fullBody,truncated};
 }
 
