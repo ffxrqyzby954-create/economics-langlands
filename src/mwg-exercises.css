@@ -1,0 +1,59 @@
+.mwg-overview {max-width:1100px}
+.mwg-heading {margin-bottom:24px}
+.mwg-heading > p {font-size:1rem;line-height:1.7;color:var(--muted);margin:0}
+.mwg-coverage {display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:16px;color:var(--muted);font-size:.875rem}
+.mwg-coverage strong {color:var(--green)}
+.mwg-coverage a {color:var(--green);text-underline-offset:3px}
+.mwg-heading > .mwg-count-note {margin-top:8px;font-size:.875rem}
+.mwg-layout {display:grid;grid-template-columns:minmax(215px,260px) minmax(0,1fr);align-items:start;gap:22px}
+.mwg-index,.mwg-exercise {min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+.mwg-index h2,.mwg-exercise h2 {font-size:1.25rem;margin:0 0 12px;line-height:1.4}
+.mwg-index label {display:block;margin:12px 0 5px;color:var(--ink);font-size:.875rem}
+.mwg-index .field {display:block;width:100%;min-height:42px;font:inherit;font-size:.875rem}
+.mwg-index .mwg-checkbox {display:flex;align-items:center;gap:7px;min-height:32px}
+.mwg-checkbox input {accent-color:var(--green);margin:0}
+.mwg-result-count {font-size:.875rem;margin:8px 0}
+.mwg-exercise-list {list-style:none;margin:0;padding:0;max-height:450px;overflow:auto;scrollbar-width:thin}
+.mwg-exercise-list a {display:flex;flex-direction:column;gap:2px;padding:8px 9px;line-height:1.45;color:var(--ink);text-decoration:none;border-radius:5px}
+.mwg-exercise-list a:hover,.mwg-exercise-list a[aria-current] {background:var(--green-soft)}
+.mwg-exercise-list a[aria-current] strong {color:var(--green)}
+.mwg-exercise-list a:focus-visible {outline:2px solid var(--green);outline-offset:-2px}
+.mwg-exercise-list strong {font-variant-numeric:tabular-nums;font-size:.9375rem}
+.mwg-exercise-list span {color:var(--muted);font-size:.875rem}
+.mwg-exercise {padding:clamp(16px,3vw,30px)}
+.mwg-exercise-header {margin-bottom:22px}
+.mwg-exercise-header p {margin:0;font-size:.875rem}
+.mwg-section {border-top:1px solid var(--line);padding:20px 0 6px}
+.mwg-section h3 {font-size:1.125rem;color:var(--green);margin:0 0 12px}
+.mwg-step h4 {font-size:1rem;margin:14px 0 4px}
+.mwg-step p,.mwg-meaning p,.mwg-unavailable {margin:0 0 12px;font-size:1rem;line-height:1.75;overflow-wrap:anywhere}
+.mwg-step .katex-display {overflow-x:auto;overflow-y:hidden;padding-bottom:3px}
+.mwg-figure {margin:0}
+.mwg-illustration {display:block;width:min(100%,450px);height:auto;margin:18px auto}
+.mwg-proof-map,.mwg-map-nodes {list-style:none;display:grid;gap:0;padding:0;margin:0}
+.mwg-proof-map {max-width:580px;margin:18px auto 20px}
+.mwg-map-stage + .mwg-map-stage {position:relative;padding-top:24px}
+.mwg-map-stage + .mwg-map-stage::before {position:absolute;content:'';top:0;left:50%;height:24px;width:1px;background:#759484}
+.mwg-map-nodes {position:relative;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:8px}
+.mwg-map-nodes[data-branches="2"] {--branch-inset:calc((100% - 8px) / 4)}
+.mwg-map-nodes[data-branches="3"] {--branch-inset:calc((100% - 16px) / 6)}
+.mwg-map-node {position:relative;display:grid;align-items:center;padding:10px;border:1px solid var(--line);border-radius:7px;text-align:center;line-height:1.45;font-size:.875rem;background:#f7faf8;min-width:0;overflow-wrap:anywhere}
+.mwg-map-stage + .mwg-map-stage .mwg-map-node::before,
+.mwg-map-stage:not(:last-child) .mwg-map-node::after {position:absolute;content:'';height:8px;width:1px;left:50%;background:#759484}
+.mwg-map-stage + .mwg-map-stage .mwg-map-node::before {top:-9px}
+.mwg-map-stage:not(:last-child) .mwg-map-node::after {bottom:-9px}
+.mwg-map-stage + .mwg-map-stage .mwg-map-nodes:has(li + li)::before,
+.mwg-map-stage:not(:last-child) .mwg-map-nodes:has(li + li)::after {position:absolute;content:'';left:var(--branch-inset);right:var(--branch-inset);height:1px;background:#759484}
+.mwg-map-stage + .mwg-map-stage .mwg-map-nodes:has(li + li)::before {top:-8px}
+.mwg-map-stage:not(:last-child) .mwg-map-nodes:has(li + li)::after {bottom:-8px}
+.mwg-map-stage:first-child .mwg-map-node,.mwg-map-stage:last-child .mwg-map-node {color:var(--green);background:var(--green-soft);font-weight:600}
+.mwg-meaning {border-left:3px solid #9cb8aa;padding:8px 0 8px 14px}
+.mwg-meaning h4 {font-size:1rem;color:var(--green);margin:0 0 6px}
+.mwg-meaning p:last-child {margin-bottom:0}
+@media (max-width:860px) {
+  .mwg-layout {grid-template-columns:1fr;gap:14px}
+  .mwg-exercise-list {max-height:145px}
+}
+@media (max-width:480px) {
+  .mwg-map-node {padding:7px}
+}

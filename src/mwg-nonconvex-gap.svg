@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 154">
+  <title>Nonconvex feasibility gap</title>
+  <rect x="1" y="1" width="438" height="152" rx="9" fill="#fbfdfb" stroke="#dce3e0"/>
+  <path d="M68 68H372" stroke="#76a087" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="68" cy="68" r="6" fill="#255f4c"/>
+  <circle cx="372" cy="68" r="6" fill="#255f4c"/>
+  <circle cx="220" cy="68" r="6" fill="#fbfdfb" stroke="#94622a" stroke-width="2"/>
+  <g fill="#172e29" font-family="system-ui,sans-serif" font-size="15" text-anchor="middle">
+    <text x="220" y="37">Every containing half-space includes the segment</text>
+    <text x="68" y="101">(0, 0)</text>
+    <text x="372" y="101">(2, 0)</text>
+    <text x="220" y="101">(1, 0)</text>
+    <text x="68" y="123">Feasible</text>
+    <text x="372" y="123">Feasible</text>
+    <text x="220" y="123" fill="#94622a">Infeasible</text>
+  </g>
+</svg>

@@ -16,6 +16,8 @@ results, derived observations, implementation work, and open obligations.
 
 The site is in English. [Research Gaps & New Tools](https://ffxrqyzby954-create.github.io/economics-langlands/#research-gaps) starts with three examples pairing an economic limitation with a mathematical approach and a proposed test. Visitors can draft an idea in the browser, then review and post it as a public GitHub issue.
 
+[MWG Exercise Solutions](https://ffxrqyzby954-create.github.io/economics-langlands/#mwg-exercises) indexes 714 numbered exercises across the 23 chapters of Mas-Colell, Whinston, and Green's *Microeconomic Theory* (Oxford University Press, 1995, ISBN 9780195073409). The count follows the chapter-end exercise lists in the [1995 edition](https://moodle.umontpellier.fr/pluginfile.php/904638/mod_resource/content/1/Mas-colell%2C%20Whinston%2C%20Green%20-%201995%20-%20Oxford%20University%20Press.pdf). Lettered subparts count under their parent number, and exercises listed as occurring in the chapter are counted once. Published entries pair an AI-written derivation with a proof map and economic interpretation. Each entry gives the exercise number and its listing page.
+
 ## A complete reproducible case · v0.5.0
 
 **[Capital reserves and information acquisition](https://ffxrqyzby954-create.github.io/economics-langlands/#reserve-info)**

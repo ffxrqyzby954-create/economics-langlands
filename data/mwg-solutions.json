@@ -1,0 +1,2613 @@
+{
+  "1.B.1": {
+    "title": "Transitivity with a strict comparison",
+    "steps": [
+      {
+        "body": [
+          "Take \\(x\\succ y\\succeq z\\). Since \\(x\\succeq y\\) and \\(y\\succeq z\\), transitivity gives \\(x\\succeq z\\). If \\(z\\succeq x\\), then \\(y\\succeq z\\succeq x\\) would give \\(y\\succeq x\\), contradicting \\(x\\succ y\\). Hence \\(x\\succ z\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start with \\(x\\succ y\\succeq z\\)"
+      ],
+      [
+        "Get \\(x\\succeq z\\) by transitivity",
+        "Rule out \\(z\\succeq x\\) through \\(y\\)"
+      ],
+      [
+        "Conclude \\(x\\succ z\\)"
+      ]
+    ],
+    "meaning": [
+      "If a consumer strictly prefers one bundle to another, moving from the second bundle to a weakly worse option preserves the strict ranking."
+    ]
+  },
+  "1.B.2": {
+    "title": "The structure of strict preference and indifference",
+    "steps": [
+      {
+        "label": "(i) Strict preference",
+        "body": [
+          "The definition \\(x\\succ y\\) requires \\(x\\succeq y\\) and rules out \\(y\\succeq x\\). With \\(y=x\\) these requirements conflict, giving irreflexivity. For \\(x\\succ y\\) and \\(y\\succ z\\), transitivity gives \\(x\\succeq z\\). If \\(z\\succeq x\\), then \\(z\\succeq x\\succeq y\\) implies \\(z\\succeq y\\), a contradiction. Thus \\(x\\succ z\\)."
+        ]
+      },
+      {
+        "label": "(ii) Indifference",
+        "body": [
+          "Completeness gives \\(x\\succeq x\\), so \\(x\\sim x\\). Symmetry follows because \\(x\\sim y\\) requires both \\(x\\succeq y\\) and \\(y\\succeq x\\). If \\(x\\sim y\\) and \\(y\\sim z\\), chaining weak comparisons in both directions yields \\(x\\succeq z\\) and \\(z\\succeq x\\), hence \\(x\\sim z\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Complete and transitive weak preference"
+      ],
+      [
+        "Exclude strict self-comparisons and reversals",
+        "Chain weak comparisons in both directions"
+      ],
+      [
+        "Strict order and equivalence classes of ties"
+      ]
+    ],
+    "meaning": [
+      "Indifferent bundles can be grouped into classes. The consumer can strictly rank those classes while treating any two bundles from the same class as interchangeable."
+    ]
+  },
+  "1.B.3": {
+    "title": "Increasing transformations of utility",
+    "steps": [
+      {
+        "body": [
+          "Write \\(v=f\\circ u\\). Since \\(f\\) is strictly increasing, \\(a\\ge b\\) implies \\(f(a)\\ge f(b)\\). Conversely, \\(a<b\\) would imply \\(f(a)<f(b)\\). Thus \\(u(x)\\ge u(y)\\) holds exactly when \\(v(x)\\ge v(y)\\), and both are equivalent to \\(x\\succeq y\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Utility represents the ranking"
+      ],
+      [
+        "Strict increase preserves inequalities and ties",
+        "A reversed comparison contradicts strict increase"
+      ],
+      [
+        "The transformed utility ranks every pair identically"
+      ]
+    ],
+    "meaning": [
+      "Utility levels can change even when every choice is preserved. For instance, replacing a utility index with its exponential changes utility gaps without changing which bundles the consumer selects."
+    ]
+  },
+  "1.B.4": {
+    "title": "When scores represent the whole preference",
+    "steps": [
+      {
+        "body": [
+          "Compare the scores for any pair \\(x,y\\). If \\(u(x)=u(y)\\), the indifference implication yields \\(x\\succeq y\\). If \\(u(x)>u(y)\\), the strict implication gives \\(x\\succ y\\). If \\(u(x)<u(y)\\), applying the strict implication with the arguments reversed gives \\(y\\succ x\\), which rules out \\(x\\succeq y\\). These cases establish \\(x\\succeq y\\) if and only if \\(u(x)\\ge u(y)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Compare the two scores"
+      ],
+      [
+        "Equal scores imply a tie",
+        "A higher score implies strict preference",
+        "A lower score rules out weak preference"
+      ],
+      [
+        "Score comparison recovers weak preference in both directions"
+      ]
+    ],
+    "meaning": [
+      "To use a numerical score as an ordinal utility index, its ties and strict differences must agree with observed preference. A score that changes some strict preferences into ties can change the entire set of optimal bundles."
+    ]
+  },
+  "1.B.5": {
+    "title": "Utility representation on a finite set",
+    "steps": [
+      {
+        "label": "Construct a score",
+        "body": [
+          "For each \\(x\\in X\\), let \\(L(x)=\\{z\\in X:x\\succeq z\\}\\) and set \\(u(x)=|L(x)|\\). Transitivity gives \\(L(y)\\subseteq L(x)\\) whenever \\(x\\succeq y\\)."
+        ]
+      },
+      {
+        "label": "Distinguish strict comparisons from ties",
+        "body": [
+          "If \\(x\\succ y\\), the inclusion is strict: \\(x\\in L(x)\\) by completeness, while \\(x\\notin L(y)\\). Finiteness gives \\(u(x)>u(y)\\). If \\(x\\sim y\\), the sets are equal and the scores coincide. Completeness leaves only these cases and the reverse strict comparison, so \\(u\\) represents \\(\\succeq\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Finite alternatives and a rational ranking"
+      ],
+      [
+        "Form the weak lower contour set of each option"
+      ],
+      [
+        "Strict preference strictly enlarges the set",
+        "Indifference leaves the set unchanged"
+      ],
+      [
+        "Count the set to obtain ordinal utility"
+      ]
+    ],
+    "meaning": [
+      "A finite menu with well-ordered alternatives and ties always admits a numerical ranking. The differences between the assigned numbers depend on the size of the menu and carry no information about preference intensity."
+    ]
+  },
+  "1.C.1": {
+    "title": "Expanding a menu under the weak axiom",
+    "steps": [
+      {
+        "label": "Apply the observed comparison",
+        "body": [
+          "On the two-element menu, \\(x\\) is selected and \\(y\\) is rejected. If \\(y\\) were selected on the larger menu where \\(x\\) is also available, WARP would require that \\(y\\) also be selected on the smaller menu. Thus the expanded choice set excludes \\(y\\)."
+        ]
+      },
+      {
+        "label": "List the possibilities",
+        "body": [
+          "The choice set is a nonempty subset of \\(\\{x,z\\}\\), so it can be \\(\\{x\\}\\), \\(\\{z\\}\\), or \\(\\{x,z\\}\\). These are achievable with \\(x\\succ z\\), \\(z\\succ x\\), or \\(x\\sim z\\), respectively, while keeping \\(x\\succ y\\) and placing \\(z\\) above \\(y\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Choose x over y when both are feasible"
+      ],
+      [
+        "Adding z keeps x and y feasible"
+      ],
+      [
+        "WARP excludes y"
+      ],
+      [
+        "x, z, or a tie can win the larger menu"
+      ]
+    ],
+    "meaning": [
+      "Adding a product can displace the previously selected product. It cannot revive a rejected product while its revealed superior remains available under the weak axiom."
+    ]
+  },
+  "1.C.2": {
+    "title": "The two-menu form of WARP",
+    "steps": [
+      {
+        "label": "WARP implies the joint-choice condition",
+        "body": [
+          "Suppose both \\(x,y\\) are available on each of two menus \\(B,D\\), with \\(x\\in C(B)\\) and \\(y\\in C(D)\\). WARP implies \\(x\\in C(D)\\). Interchange the names of the alternatives and menus and apply WARP again to get \\(y\\in C(B)\\)."
+        ]
+      },
+      {
+        "label": "The condition implies WARP",
+        "body": [
+          "Under the same hypotheses, joint inclusion of \\(x,y\\) in both chosen sets immediately supplies the required \\(x\\in C(D)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Two overlapping menus select different members of a shared pair"
+      ],
+      [
+        "Apply WARP from the first menu to the second",
+        "Apply WARP in the opposite direction"
+      ],
+      [
+        "Both shared alternatives must be selected in both menus"
+      ]
+    ],
+    "meaning": [
+      "The two observations are consistent with a common ranking only if they reveal a tie between the shared items. This inference requires observing the entire set of selected items on each menu."
+    ]
+  },
+  "1.C.3": {
+    "title": "Strict revelation, cycles, and triple menus",
+    "steps": [
+      {
+        "label": "(a) Two definitions",
+        "body": [
+          "Write \\(xR y\\) when \\(x\\) is selected on a menu containing \\(y\\). Its asymmetric part \\(xR y\\) and not \\(yR x\\) immediately yields a menu that selects \\(x\\) and omits \\(y\\). Conversely, if a menu selects \\(x\\) and omits \\(y\\), any joint menu that chose \\(y\\) would violate WARP. Without WARP, two joint menus can strictly choose opposite members of the same pair. For example, select only \\(x\\) from \\(\\{x,y\\}\\) and only \\(y\\) from \\(\\{x,y,z\\}\\). Then the direct witness exists even though both weak revelations hold."
+        ]
+      },
+      {
+        "label": "(b) Transitivity can fail",
+        "body": [
+          "On the three binary menus, select \\(x\\) over \\(y\\), \\(y\\) over \\(z\\), and \\(z\\) over \\(x\\). Each pair appears on only one menu, so WARP holds. The induced strict relation contains the three-cycle and is not transitive."
+        ]
+      },
+      {
+        "label": "(c) Triple menus restore transitivity",
+        "body": [
+          "Suppose \\(x\\) is strictly revealed above \\(y\\) and \\(y\\) strictly above \\(z\\). On \\(\\{x,y,z\\}\\), choosing \\(y\\) would contradict the first revealed comparison, and choosing \\(z\\) would contradict the second. Nonemptiness forces the choice set to be \\(\\{x\\}\\). The triple thus witnesses strict revelation of \\(x\\) above \\(z\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Define weak revelation through feasible choices"
+      ],
+      [
+        "WARP equates strict witness and asymmetric revelation"
+      ],
+      [
+        "Pair menus alone allow a cycle",
+        "A triple menu eliminates both lower alternatives"
+      ],
+      [
+        "With all triples, strict revelation is transitive"
+      ]
+    ],
+    "meaning": [
+      "Pairwise data can pass a local consistency test even when the choices cannot come from a single ranking. Joint menus expose cycles by asking the consumer to select something while every alternative has a revealed superior."
+    ]
+  },
+  "1.D.1": {
+    "title": "Multiple preferences can explain the same choice",
+    "steps": [
+      {
+        "label": "Construct observationally equivalent rankings",
+        "body": [
+          "Let \\(X=\\{x,y,z\\}\\) and observe only the full menu, with \\(C(X)=\\{x\\}\\). Both \\(x\\succ y\\succ z\\) and \\(x\\succ z\\succ y\\) yield exactly this choice. They disagree on a comparison the data never isolate."
+        ]
+      },
+      {
+        "label": "See what complete pair data identify",
+        "body": [
+          "For any two distinct alternatives the maximizing set on the pair is \\(\\{x\\}\\) for \\(x\\succ y\\), \\(\\{y\\}\\) for \\(y\\succ x\\), and \\(\\{x,y\\}\\) for \\(x\\sim y\\). If all pair menus are observed, any rationalizing preference must agree with these comparisons everywhere. Thus there can be at most one rationalization."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Observe only the winner on the full menu"
+      ],
+      [
+        "Rank y ahead of z",
+        "Rank z ahead of y"
+      ],
+      [
+        "Both rankings select x"
+      ],
+      [
+        "Pair menus identify the hidden comparisons"
+      ]
+    ],
+    "meaning": [
+      "Observed demand can identify a consumer's best option without identifying their second choice. A counterfactual menu that removes the winner can distinguish preferences that the original data leave observationally equivalent."
+    ]
+  },
+  "1.D.2": {
+    "title": "An optimum on every finite menu",
+    "steps": [
+      {
+        "body": [
+          "Enumerate the nonempty menu as \\(b_1,\\ldots,b_k\\). Start with \\(m_1=b_1\\) and at step \\(j\\) keep an alternative weakly preferred between \\(m_{j-1}\\) and \\(b_j\\), which exists by completeness. Transitivity implies that \\(m_j\\) is weakly preferred to every alternative seen by step \\(j\\). Consequently \\(m_k\\) is maximal in \\(B\\), so \\(C^*(B,\\succeq)\\ne\\varnothing\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start from one feasible alternative"
+      ],
+      [
+        "Compare the current leader with the next alternative"
+      ],
+      [
+        "Transitivity preserves the leader's dominance of past options"
+      ],
+      [
+        "The final leader is an optimum"
+      ]
+    ],
+    "meaning": [
+      "A finite menu always supports a best feasible choice under a rational preference. Infinite menus may require more structure, such as continuity and compactness, to ensure the best attainable utility is achieved."
+    ]
+  },
+  "1.D.3": {
+    "title": "Why a triple menu exposes a revealed cycle",
+    "steps": [
+      {
+        "body": [
+          "Retain the binary choices \\(x\\) over \\(y\\), \\(y\\) over \\(z\\), and \\(z\\) over \\(x\\). On the full menu, selecting \\(x\\) would reverse the strict observation from \\(\\{z,x\\}\\). Selecting \\(y\\) would reverse \\(\\{x,y\\}\\), and selecting \\(z\\) would reverse \\(\\{y,z\\}\\). Each possible choice violates WARP. Since the full menu has to select at least one alternative, no extension can satisfy WARP."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "The binary observations form a strict cycle"
+      ],
+      [
+        "Selecting x conflicts with z over x",
+        "Selecting y conflicts with x over y",
+        "Selecting z conflicts with y over z"
+      ],
+      [
+        "Every nonempty triple choice violates WARP"
+      ]
+    ],
+    "meaning": [
+      "A single added menu can turn a hidden contradiction into a testable one. In a choice experiment, expanding the menu can be more informative than repeating pairwise questions that already agree with WARP."
+    ]
+  },
+  "1.D.4": {
+    "title": "Path invariance of preference maximization",
+    "steps": [
+      {
+        "label": "Winners of the union survive the first round",
+        "body": [
+          "Let \\(S=B_1\\cup B_2\\) and \\(T=C(B_1)\\cup C(B_2)\\). Any \\(x\\in C(S)\\) maximizes on every component menu containing it, so \\(x\\in T\\) and it also maximizes on \\(T\\subseteq S\\)."
+        ]
+      },
+      {
+        "label": "A survivor that wins the final round also wins globally",
+        "body": [
+          "For any \\(z\\in S\\), choose a component \\(B_i\\) containing \\(z\\) and one winner \\(w_i\\in C(B_i)\\). If \\(x\\in C(T)\\), then \\(x\\succeq w_i\\) because \\(w_i\\in T\\), and \\(w_i\\succeq z\\). Transitivity gives \\(x\\succeq z\\). This holds for every \\(z\\in S\\), so \\(C(S)=C(T)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "The same rational preference applies on all menus"
+      ],
+      [
+        "All global winners survive at least one component menu",
+        "Every rejected option is covered by a component winner"
+      ],
+      [
+        "A final-stage winner beats every original option"
+      ],
+      [
+        "The two ways of choosing agree, including ties"
+      ]
+    ],
+    "meaning": [
+      "A decision maker can shortlist the best options from separate groups and compare the shortlists without losing any global optimum. This inference uses unchanged preferences and preserves all ties."
+    ]
+  },
+  "1.D.5": {
+    "title": "The stochastic-choice triangle inequality",
+    "steps": [
+      {
+        "label": "Reduce each ranking to three indicators",
+        "body": [
+          "Let \\((I_1,I_2,I_3)\\) record \\(x\\succ y\\), \\(y\\succ z\\), and \\(z\\succ x\\) in a strict ranking. Transitivity prevents three successes and also prevents zero successes, since the reverse cycle is impossible. Consequently \\(1\\le I_1+I_2+I_3\\le2\\) for each ranking. If all three directed probabilities equal \\(a\\), taking expectations gives \\(1/3\\le a\\le2/3\\)."
+        ]
+      },
+      {
+        "label": "Construct distributions attaining both endpoints",
+        "body": [
+          "Give weight \\(1/3\\) each to \\(x\\succ y\\succ z,\\ y\\succ z\\succ x,\\ z\\succ x\\succ y\\). Each directed comparison is true in two of these rankings, so \\(a=2/3\\). Reverse all three rankings to get \\(a=1/3\\). A mixture putting weight \\(3a-1\\) on the first distribution and \\(2-3a\\) on the second produces every intermediate \\(a\\)."
+        ]
+      },
+      {
+        "label": "Apply to the proposed probabilities",
+        "body": [
+          "For (a), \\(a=1/2\\) is given by an equal mixture of these endpoint distributions, equivalently a uniform draw from all six rankings. For (b), \\(a=1/4\\) violates the lower bound. For (c), the symmetric family is rationalizable exactly on \\([1/3,2/3]\\), including both endpoints."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Choose a distribution over six strict rankings"
+      ],
+      [
+        "Each ranking agrees with one or two cyclic comparisons"
+      ],
+      [
+        "Expectation bounds the common probability",
+        "Mix two symmetric endpoint distributions"
+      ],
+      [
+        "Feasible exactly for the interval from 1/3 to 2/3"
+      ]
+    ],
+    "meaning": [
+      "A population of individually consistent consumers can display a majority cycle because different people favor different pairs. But a sufficiently strong cycle cannot be explained by a fixed distribution of rational rankings across the three menus."
+    ]
+  },
+  "2.D.1": {
+    "title": "A lifetime budget in present value",
+    "steps": [
+      {
+        "body": [
+          "Denote consumption at the two dates by \\(c_1,c_2\\) and their prices in a common date-zero unit by \\(p_1,p_2>0\\). The Walrasian budget is \\(\\{(c_1,c_2)\\in\\mathbb R_+^2:p_1c_1+p_2c_2\\le w\\}\\). With identical spot goods and the first good as numeraire, a gross interest rate \\(1+r\\) gives \\(c_1+c_2/(1+r)\\le w\\) when borrowing and saving face the same rate. Any separate credit restriction needs its own constraint."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Date-index the two consumption goods"
+      ],
+      [
+        "Discount future costs to the wealth date"
+      ],
+      [
+        "Present-value spending is bounded by initial wealth"
+      ]
+    ],
+    "meaning": [
+      "Intertemporal trade changes the relative price of future consumption. A higher return to saving lowers the present cost of a future unit when its future spot price is held fixed."
+    ]
+  },
+  "2.D.2": {
+    "title": "The budget price of leisure",
+    "steps": [
+      {
+        "body": [
+          "Let \\(T\\) denote the available hours and \\(l=T-h\\) the hours worked. With wage \\(1\\), the consumer can buy \\(x\\) only if \\(px\\le l\\). The budget is therefore \\(x\\ge0,\\ 0\\le h\\le T,\\ px+h\\le T\\). If \\(T\\) is measured in hours per day it could be \\(24\\). A nonlabor endowment \\(m\\), if present, adds \\(m\\) to the right-hand side."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Split the time endowment into work and leisure"
+      ],
+      [
+        "Earnings equal hours of work"
+      ],
+      [
+        "One hour of leisure uses one unit of full income"
+      ]
+    ],
+    "meaning": [
+      "Leisure has an opportunity cost even without a market purchase. At a unit wage, an extra hour of leisure reduces the resources available for consumption by one unit."
+    ]
+  },
+  "2.D.3": {
+    "title": "When a budget inherits nonconvexity",
+    "steps": [
+      {
+        "label": "(a) Mutually exclusive alternatives",
+        "body": [
+          "The depicted consumption set is the union of the two nonnegative axes, because the consumer cannot be in both places at the specified time. The budget contains \\((w/p_1,0)\\) and \\((0,w/p_2)\\). Their midpoint is affordable but physically infeasible, so this budget is nonconvex."
+        ]
+      },
+      {
+        "label": "(b) Convex consumption set",
+        "body": [
+          "For \\(x,y\\in B_{p,w}\\) and \\(t\\in[0,1]\\), convexity of \\(X\\) makes \\(z=tx+(1-t)y\\) feasible physically. Linearity gives \\(p\\cdot z=t\\,p\\cdot x+(1-t)p\\cdot y\\le w\\). Thus \\(z\\in B_{p,w}\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Affordability intersects the consumption set with a half-space"
+      ],
+      [
+        "A midpoint can require consuming both mutually exclusive goods",
+        "With convex X every mixture stays in X"
+      ],
+      [
+        "A convex consumption set guarantees a convex budget"
+      ]
+    ],
+    "meaning": [
+      "Linear prices preserve affordability of mixtures. Physical exclusivity can still rule out those mixtures, as when two consumption opportunities occur at the same time in different places."
+    ]
+  },
+  "2.D.4": {
+    "title": "An overtime premium creates a nonconvex budget",
+    "steps": [
+      {
+        "body": [
+          "Use hours worked \\(l\\) instead of leisure, an affine change of coordinates. At the eight-hour threshold \\(l_0\\), the upper consumption frontier is piecewise affine with a strictly larger net slope immediately to the right than to the left in the figure. Call the two slopes \\(a<b\\). For small \\(\\delta>0\\) the frontier endpoints at \\(l_0-\\delta,l_0+\\delta\\) are feasible. Their midpoint has consumption \\(f(l_0)+(b-a)\\delta/2>f(l_0)\\), which is infeasible. Hence the budget is nonconvex."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Take feasible frontier bundles on either side of the overtime kink"
+      ],
+      [
+        "The right marginal wage exceeds the left marginal wage"
+      ],
+      [
+        "Their midpoint lies above the earnings frontier"
+      ]
+    ],
+    "meaning": [
+      "With overtime pay an average of two affordable work-consumption choices may be unaffordable. A household's optimum can shift abruptly between hours regimes as wages or taxes change."
+    ]
+  },
+  "2.E.1": {
+    "title": "Nominal invariance and expenditure adding up",
+    "steps": [
+      {
+        "label": "Homogeneity",
+        "body": [
+          "Let \\(P=p_1+p_2+p_3\\). The demand coordinates have the form \\(s_i(p)w/p_i\\), with shares \\(s=(p_2,p_3,\\beta p_1)/P\\). Scaling prices and wealth by any \\(\\lambda>0\\) preserves the shares and each ratio \\(w/p_i\\), for both values of \\(\\beta\\) under consideration."
+        ]
+      },
+      {
+        "label": "Walras’ law",
+        "body": [
+          "Total spending is \\(w(p_2+p_3+\\beta p_1)/P\\). It equals \\(w\\) for \\(\\beta=1\\) and is strictly below \\(w\\) when \\(0<\\beta<1\\) and \\(p_1,w>0\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Write each demand as a share of wealth divided by its price"
+      ],
+      [
+        "Rescale prices and wealth together",
+        "Sum the three expenditure shares"
+      ],
+      [
+        "Homogeneous for all allowed β. Budget exhausts only at β = 1."
+      ]
+    ],
+    "meaning": [
+      "Changing the unit of account does not change real demand. Budget exhaustion is a separate restriction on how the chosen quantities use resources."
+    ]
+  },
+  "2.E.2": {
+    "title": "The Cournot and Engel elasticity restrictions",
+    "steps": [
+      {
+        "body": [
+          "For each positive quantity \\(x_i\\), let \\(b_i=p_ix_i/w\\), \\(\\varepsilon_{ik}=(p_k/x_i)\\partial_{p_k}x_i\\) and \\(\\eta_i=(w/x_i)\\partial_w x_i\\). Differentiating \\(p\\cdot x=w\\) in \\(p_k\\), then multiplying by \\(p_k/w\\), gives \\(\\sum_i b_i\\varepsilon_{ik}+b_k=0\\). Differentiating in wealth gives \\(\\sum_i p_i\\partial_w x_i=1\\), equivalently \\(\\sum_i b_i\\eta_i=1\\). At a zero quantity the original derivative identities remain the appropriate formulation."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Differentiate the budget identity"
+      ],
+      [
+        "Price derivative includes direct spending on good k",
+        "Wealth derivative equals one"
+      ],
+      [
+        "Reweight elasticities by budget shares"
+      ]
+    ],
+    "meaning": [
+      "Demand responses across goods have to add up to a feasible response for the whole budget. Elasticity estimates from separate equations can be tested jointly against these identities."
+    ]
+  },
+  "2.E.3": {
+    "title": "The aggregate response to a uniform price rise",
+    "steps": [
+      {
+        "body": [
+          "Euler’s identity for degree-zero demand gives \\(D_px\\,p+wD_wx=0\\). Left-multiply by \\(p^\\top\\) and use \\(p^\\top D_wx=1\\) from Walras’ law, obtaining \\(p^\\top D_px\\,p=-w\\). Equivalently \\(p\\cdot x(tp,w)=w/t\\), so the derivative at \\(t=1\\) is \\(-w\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Scale all prices with nominal wealth held fixed"
+      ],
+      [
+        "Homogeneity converts the change into a real wealth change"
+      ],
+      [
+        "Original-price expenditure falls at rate w"
+      ]
+    ],
+    "meaning": [
+      "A uniform price increase makes the exact same nominal income buy less. In original-price units, the proportional decline in total purchasing power follows from the budget identity even if individual goods move in different directions."
+    ]
+  },
+  "2.E.4": {
+    "title": "Linear Engel curves",
+    "steps": [
+      {
+        "body": [
+          "By degree-one homogeneity in wealth, \\(x(p,w)=w\\,x(p,1)\\) for \\(w>0\\). Hence \\(D_wx(p,w)=x(p,1)=x(p,w)/w\\). The wealth elasticity of every good with positive demand is \\(1\\). Individual Engel functions are straight lines through the origin, and the bundle-valued Engel curve is a ray. Walras’ law makes the fixed-price expenditure shares sum to one."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Demand is homogeneous of degree one in wealth"
+      ],
+      [
+        "Differentiate the linear wealth factor"
+      ],
+      [
+        "Unit wealth elasticities and a fixed bundle ray"
+      ]
+    ],
+    "meaning": [
+      "At a fixed price vector, consumers spend each extra dollar in the same proportions as the original budget. Income affects the scale of the bundle while its composition stays fixed."
+    ]
+  },
+  "2.E.5": {
+    "title": "Zero cross-price effects and fixed shares",
+    "steps": [
+      {
+        "body": [
+          "Zero cross-price derivatives on the connected positive price domain and wealth linearity give \\(x_i(p,w)=w f_i(p_i)\\). Joint degree-zero homogeneity now implies \\(\\lambda f_i(\\lambda p_i)=f_i(p_i)\\) for every \\(\\lambda>0\\). Taking \\(p_i=1\\) gives \\(f_i(t)=a_i/t\\) with \\(a_i=f_i(1)\\). Thus \\(x_i=a_i w/p_i\\). Nonnegative demand gives \\(a_i\\ge0\\), with strict positivity when the good is consumed. Walras’ law gives \\(\\sum_i a_i=1\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Cross-price derivatives vanish and demand is linear in wealth"
+      ],
+      [
+        "Each quantity depends only on its own price and wealth"
+      ],
+      [
+        "Price homogeneity forces inverse own-price dependence"
+      ],
+      [
+        "Budget exhaustion makes the constant shares sum to one"
+      ]
+    ],
+    "meaning": [
+      "Zero cross-price effects leave little flexibility when paired with scale restrictions. An observer can summarize this demand system using fixed shares even though physical quantities change with prices."
+    ]
+  },
+  "2.E.6": {
+    "title": "Check the three demand derivative identities",
+    "steps": [
+      {
+        "body": [
+          "For \\(\\beta=1\\) write \\(x_i=w r_i\\), where \\(r_i=p_{i+1}/(Pp_i)\\) and indices wrap from 3 to 1. The function \\(r_i\\) is homogeneous of degree \\(-1\\), so \\((D_pr_i)p=-r_i\\). This gives \\(D_px\\,p+wD_wx=0\\)."
+        ]
+      },
+      {
+        "body": [
+          "Since \\(\\sum_i p_i r_i=1\\), we have \\(p^\\top D_wx=1\\). Differentiating the same identity in \\(p_k\\) gives \\(\\sum_i p_i\\partial_{p_k}r_i=-r_k\\). Multiplying by \\(w\\) yields \\(p^\\top D_px=-x^\\top\\). These are the three identities."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the cyclic share formula with β = 1"
+      ],
+      [
+        "Apply Euler’s identity to each demand coefficient",
+        "Differentiate the adding-up identity in prices and wealth"
+      ],
+      [
+        "Verify homogeneity, Cournot aggregation, and Engel aggregation"
+      ]
+    ],
+    "meaning": [
+      "These derivative checks are useful when specifying or estimating a demand system. They constrain all three margin responses even before any preferences are recovered."
+    ]
+  },
+  "2.E.7": {
+    "title": "Recovering a missing demand equation",
+    "steps": [
+      {
+        "body": [
+          "Since \\(p_1x_1=\\alpha w\\), the accounting identity forces \\(p_2x_2=(1-\\alpha)w\\), so \\(x_2=(1-\\alpha)w/p_2\\). Both quantities are degree zero jointly in \\((p,w)\\). Nonnegative expenditure on each good requires \\(0\\le\\alpha\\le1\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Observe spending on the first good"
+      ],
+      [
+        "Assign remaining wealth to the second good"
+      ],
+      [
+        "Both demands depend on wealth-to-price ratios"
+      ]
+    ],
+    "meaning": [
+      "In a two-good demand system, expenditure on one good pins down spending on the other if the budget is exhausted. One equation can therefore be inferred from the other in empirical work."
+    ]
+  },
+  "2.E.8": {
+    "title": "Elasticities are log derivatives",
+    "steps": [
+      {
+        "body": [
+          "For \\(x_\\ell>0\\), the chain rule gives \\(\\partial_{\\log p_k}\\log x_\\ell=(p_k/x_\\ell)\\partial_{p_k}x_\\ell\\). Similarly \\(\\partial_{\\log w}\\log x_\\ell=(w/x_\\ell)\\partial_wx_\\ell\\). In the stated log-linear specification these derivatives equal the respective coefficients on \\(\\log p_1,\\log p_2,\\log w\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Take logs of positive quantities and covariates"
+      ],
+      [
+        "Apply the chain rule for a price",
+        "Apply the chain rule for wealth"
+      ],
+      [
+        "Log-linear slopes give constant fitted elasticities"
+      ]
+    ],
+    "meaning": [
+      "A coefficient in this specification measures the percentage response in demand to a one-percent change in a price or in income, holding the other regressors fixed. A causal interpretation requires a separate identification argument."
+    ]
+  },
+  "2.F.1": {
+    "title": "WARP for single-valued demand",
+    "steps": [
+      {
+        "body": [
+          "Let \\(a=x(p,w)\\) and \\(b=x(p',w')\\). When \\(a\\ne b\\) and \\(p\\cdot b\\le w\\), both \\(a,b\\) are on the first menu and the consumer selects \\(a\\). If \\(p'\\cdot a\\le w'\\), both are on the second menu and the consumer selects \\(b\\), so the set-valued WARP in Chapter 1 is violated by the two singleton choices. Conversely every such WARP violation corresponds to two distinct mutually affordable demands. Thus the condition is \\(p'\\cdot a>w'\\) whenever \\(p\\cdot b\\le w\\) and \\(a\\ne b\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Treat competitive budgets as menus"
+      ],
+      [
+        "Translate availability to a price dot product"
+      ],
+      [
+        "Reject a pair of distinct mutually affordable choices"
+      ]
+    ],
+    "meaning": [
+      "Prices and observed expenditure let an analyst test whether two observed choices contradict a stable ranking, even if the underlying utility index is unknown."
+    ]
+  },
+  "2.F.2": {
+    "title": "A revealed-preference cycle with no pairwise reversal",
+    "steps": [
+      {
+        "label": "Compute all expenditure comparisons",
+        "body": [
+          "Put prices in rows and bundles in columns. The expenditure matrix is \\[\\begin{pmatrix}8&9&8\\\\8&8&9\\\\9&8&8\\end{pmatrix}.\\] With budgets of \\(8\\), row 1 selects bundle 1 while bundle 3 was feasible, row 2 selects bundle 2 while bundle 1 was feasible, and row 3 selects bundle 3 while bundle 2 was feasible."
+        ]
+      },
+      {
+        "label": "Test pairwise and global consistency",
+        "body": [
+          "For any pair the other off-diagonal entry is \\(9\\), so WARP holds for the three observed menus. Yet a preference with these unique maxima would require \\(x^1\\succ x^3\\succ x^2\\succ x^1\\), which is impossible by transitivity."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Compute cost of each bundle on each budget"
+      ],
+      [
+        "Each pair has only one direction of revealed preference"
+      ],
+      [
+        "The three supported comparisons form a directed cycle"
+      ],
+      [
+        "The observations satisfy WARP and fail rationalizability"
+      ]
+    ],
+    "meaning": [
+      "A two-observation revealed-preference test can miss an inconsistency that requires linking three budget observations. An empirical demand test needs to look for longer cycles."
+    ]
+  },
+  "2.F.3": {
+    "title": "Revealed preference from incomplete purchase data",
+    "steps": [
+      {
+        "label": "(a)–(d) Affordability",
+        "body": [
+          "Let \\(q\\) be the second-year quantity of good 2. The first-year budget is \\(20{,}000\\), and the second-year budget is \\(12{,}000+80q\\). The second bundle costs \\(12{,}000+100q\\) in year 1, so the first bundle is revealed preferred if \\(q\\le80\\). The first bundle costs \\(18{,}000\\) in year 2, so the second is revealed preferred if \\(q\\ge75\\). Both hold for \\(75\\le q\\le80\\), a WARP violation since the bundles differ. Every \\(q\\) yields at least one revealed comparison. With \\(q\\) unobserved, neither a particular comparison nor a violation is guaranteed."
+        ]
+      },
+      {
+        "label": "(e) Inferiority of good 1",
+        "body": [
+          "At year-2 prices, budget \\(18{,}000\\) is Slutsky compensation for the year-1 bundle. Compensated demand for good 2 is at least \\(100\\) after its price falls. Budget exhaustion therefore puts compensated demand for good 1 at at most \\(100\\). If \\(q<75\\), the actual year-2 budget is below this compensated budget and its demand for good 1 is \\(120\\). Thus there is an income range with inferior good 1 at year-2 prices."
+        ]
+      },
+      {
+        "label": "(f) Inferiority of good 2",
+        "body": [
+          "Compensate in reverse by giving the consumer \\(12{,}000+100q\\) at year-1 prices. With the price of good 2 raised, its compensated demand is at most \\(q\\). If \\(80<q<100\\), this budget exceeds \\(20{,}000\\) while demand for good 2 falls below \\(100\\), establishing inferiority at year-1 prices. No other WARP-consistent range forces either conclusion from these comparisons."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Let q be the missing purchase quantity"
+      ],
+      [
+        "Compare costs at both observed price vectors",
+        "Compensate in both directions to isolate price effects"
+      ],
+      [
+        "Identify mutual affordability and ranges that imply inferiority"
+      ]
+    ],
+    "meaning": [
+      "Revealed preference can use partial purchase data without taking utility as observed. Slutsky compensation then yields an income-effect inference even though prices and incomes changed together."
+    ]
+  },
+  "2.F.4": {
+    "title": "Quantity indices and welfare comparisons",
+    "steps": [
+      {
+        "label": "(a) Laspeyres",
+        "body": [
+          "If \\(L_Q<1\\), the new bundle costs less than the old one at the old prices. The new bundle was feasible when the old bundle was chosen, so the old bundle is revealed preferred."
+        ]
+      },
+      {
+        "label": "(b) Paasche",
+        "body": [
+          "If \\(P_Q>1\\), the old bundle costs less than the new one at the new prices. The old bundle was feasible when the new bundle was chosen, so the new bundle is revealed preferred."
+        ]
+      },
+      {
+        "label": "(c) Nominal expenditure",
+        "body": [
+          "Rescale every new price and new wealth by the same positive factor. All budget sets, demands and revealed preferences remain unchanged. The expenditure ratio is multiplied by that factor and can be placed on either side of one while preserving either welfare ordering."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Compare the two bundles using a common price vector"
+      ],
+      [
+        "Old prices test the old budget",
+        "New prices test the new budget"
+      ],
+      [
+        "Nominal expenditure growth can change with no change in either budget"
+      ]
+    ],
+    "meaning": [
+      "Quantity indices can give one-sided information about whether buying options improved. Total spending also reflects the price level, so spending growth alone cannot identify welfare growth."
+    ]
+  },
+  "2.F.5": {
+    "title": "When the law of demand holds without compensation",
+    "steps": [
+      {
+        "label": "Use a compensated comparison",
+        "body": [
+          "Fix \\(w\\), let \\(x=x(p,w),x'=x(p',w)\\), and put \\(A=p'\\cdot x,\\ B=p\\cdot x'\\). At compensating wealth \\(A\\), demand at \\(p'\\) is \\((A/w)x'\\) by degree-one wealth homogeneity. WARP forces its old-price cost to be at least \\(w\\), with equality possible when the compensated demand is \\(x\\). Hence \\(AB\\ge w^2\\)."
+        ]
+      },
+      {
+        "label": "Remove the wealth adjustment",
+        "body": [
+          "Since \\(A,B>0\\), the arithmetic–geometric mean inequality gives \\(A+B\\ge2w\\). Walras’ law now yields \\((p'-p)\\cdot(x'-x)=2w-A-B\\le0\\). Infinitesimally, \\(D_wx=x/w\\) gives \\(d^\\top D_px\\,d=d^\\top Sd-(d\\cdot x)^2/w\\le0\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start with two demands at common nominal wealth"
+      ],
+      [
+        "Use WARP and linear wealth scaling to bound cross-expenditures"
+      ],
+      [
+        "Apply the arithmetic–geometric mean inequality"
+      ],
+      [
+        "Price changes and quantity changes have a nonpositive dot product"
+      ]
+    ],
+    "meaning": [
+      "In this demand class, increasing wealth scales every good proportionally. The income effect then reinforces the aggregate compensated inequality in the direction of the price change."
+    ]
+  },
+  "2.F.6": {
+    "title": "Normalize wealth when testing WARP",
+    "steps": [
+      {
+        "body": [
+          "Fix any \\(w_0>0\\). Homogeneity implies \\(x(p,w)=x((w_0/w)p,w_0)\\), and \\(p\\cdot b\\le w\\) is equivalent to \\(((w_0/w)p)\\cdot b\\le w_0\\). Rescale each of two observations independently this way. Their choices and both affordability comparisons are invariant, so a WARP test at \\(w_0\\) is sufficient. Necessity follows by restricting the original axiom to menus with wealth \\(w_0\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Choose a common nominal wealth"
+      ],
+      [
+        "Independently rescale each budget"
+      ],
+      [
+        "Preserve twin affordability statements"
+      ],
+      [
+        "The restricted and full WARP tests are equivalent"
+      ]
+    ],
+    "meaning": [
+      "A common nominal budget does not restrict the set of real budget menus when all price ratios to wealth can vary. It is a convenient normalization for testing consistency."
+    ]
+  },
+  "2.F.7": {
+    "title": "The price vector is a Slutsky null direction",
+    "steps": [
+      {
+        "label": "Right null vector",
+        "body": [
+          "With \\(S=D_px+D_wx\\,x^\\top\\), Euler’s identity gives \\(D_px\\,p=-wD_wx\\). Since \\(x^\\top p=w\\), this yields \\(Sp=0\\)."
+        ]
+      },
+      {
+        "label": "Left null vector",
+        "body": [
+          "The differentiated budget identities are \\(p^\\top D_px=-x^\\top\\) and \\(p^\\top D_wx=1\\). Substituting gives \\(p^\\top S=0\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Form the Slutsky matrix"
+      ],
+      [
+        "Use price–wealth homogeneity for Sp",
+        "Differentiate the budget identity for the left product"
+      ],
+      [
+        "The price vector is in both null spaces"
+      ]
+    ],
+    "meaning": [
+      "A compensated scaling of all prices changes only the unit of account, so there is no quantity response. Compensated quantity adjustments also have zero first-order value at the original prices."
+    ]
+  },
+  "2.F.8": {
+    "title": "Convert substitution effects into elasticities",
+    "steps": [
+      {
+        "body": [
+          "Multiply \\(S_{\\ell k}=\\partial_{p_k}x_\\ell+\\partial_w x_\\ell\\,x_k\\) by \\(p_k/x_\\ell\\), for \\(x_\\ell>0\\). The first term gives the ordinary price elasticity \\(\\varepsilon_{\\ell k}\\). Write the second term as \\((w/x_\\ell)\\partial_w x_\\ell\\,(p_kx_k/w)\\). Thus the compensated elasticity is \\(\\varepsilon_{\\ell k}+b_k\\eta_\\ell\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Scale the substitution derivative by price over quantity"
+      ],
+      [
+        "Identify the ordinary price elasticity",
+        "Factor the wealth correction into share times elasticity"
+      ],
+      [
+        "Add the income compensation term"
+      ]
+    ],
+    "meaning": [
+      "This formula recovers local compensated substitution from ordinary elasticity estimates and expenditure shares. A good with a large share causes a larger wealth adjustment when its price changes."
+    ]
+  },
+  "2.F.9": {
+    "title": "Quadratic-form tests for substitution matrices",
+    "steps": [
+      {
+        "label": "(a) Symmetric part",
+        "body": [
+          "Every real vector \\(v\\) satisfies \\(v^\\top(A+A^\\top)v=2v^\\top Av\\), so both strict and weak negativity are equivalent. Principal-minor signs alone do not suffice for arbitrary nonsymmetric matrices. The example \\(A=\\begin{pmatrix}-1&3\\\\0&-1\\end{pmatrix}\\) has negative diagonal entries and positive determinant but \\(v^\\top Av=1\\) at \\(v=(1,1)\\)."
+        ]
+      },
+      {
+        "label": "(b) Rank one in two goods",
+        "body": [
+          "Choose nonzero \\(u=(p_2,-p_1)^\\top\\). Since \\(Sp=0\\) and \\(p^\\top S=0\\), the row and column spaces both lie on \\(\\operatorname{span}(u)\\). Thus \\(S=\\gamma uu^\\top\\); rank one implies \\(\\gamma\\ne0\\). Both diagonal entries have the sign of \\(\\gamma\\) because prices are positive. Negative semidefiniteness holds exactly when either diagonal entry is negative."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Identify what the quadratic form can see"
+      ],
+      [
+        "The skew component cancels from vᵀAv",
+        "Two-goods Slutsky matrices live on one price-orthogonal direction"
+      ],
+      [
+        "Test negativity on the relevant symmetric form"
+      ]
+    ],
+    "meaning": [
+      "A numerical implementation should test the symmetric part for the compensated demand inequality. In a two-good system only one independent compensated substitution direction is available."
+    ]
+  },
+  "2.F.10": {
+    "title": "A local Slutsky test can miss a violation elsewhere",
+    "steps": [
+      {
+        "label": "(a) Evaluate the equal-price matrix",
+        "body": [
+          "At \\(w=1\\), put \\(P=\\sum_j p_j\\), \\(r_i=p_{i+1}/(Pp_i)\\) with cyclic indices. Then \\(S_{ij}=\\partial_{p_j}r_i+r_ir_j\\). At \\(p=(1,1,1)\\) this simplifies to \\(S_{ij}=(\\mathbf 1_{j=i+1}-\\mathbf 1_{j=i})/3\\). It is nonsymmetric and \\(v^\\top Sv=-\\sum_i(v_i-v_{i+1})^2/6\\le0\\)."
+        ]
+      },
+      {
+        "label": "(b) Find a positive quadratic form",
+        "body": [
+          "At \\(p=(1,1,\\epsilon)\\), \\(P=2+\\epsilon\\). The upper-left block is \\(P^{-2}\\begin{pmatrix}-P&1+2\\epsilon\\\\0&-3\\epsilon\\end{pmatrix}\\). For \\(v=(1,3,0)\\) the quadratic form is \\((1-22\\epsilon)/P^2>0\\) when \\(0<\\epsilon<1/22\\). Differentiable WARP demand must have a negative semidefinite Slutsky matrix everywhere, so this demand fails WARP."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Differentiate the cyclic expenditure shares"
+      ],
+      [
+        "At equal prices the form is a negative sum of squares",
+        "With the third price small, the test direction has a positive form"
+      ],
+      [
+        "A valid local sign does not establish global revealed preference"
+      ]
+    ],
+    "meaning": [
+      "Model checks at a single reference price can miss economically relevant violations after a large relative-price move. Here the matrix gives opposite conclusions at two points of the same demand system."
+    ]
+  },
+  "2.F.11": {
+    "title": "Two goods force Slutsky symmetry",
+    "steps": [
+      {
+        "body": [
+          "With two goods, \\(p^\\perp\\) has dimension one. Both \\(Sp=0\\) and \\(S^\\top p=0\\) hold. Hence the row and column spaces of \\(S\\) lie in the same one-dimensional space. Taking \\(u=(p_2,-p_1)^\\top\\), we get \\(S=\\gamma uu^\\top\\) for some real \\(\\gamma\\), including \\(\\gamma=0\\). This representation is symmetric."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Price is a left and right null vector"
+      ],
+      [
+        "Both row and column spaces lie in the same line"
+      ],
+      [
+        "The matrix is a scalar times a symmetric outer product"
+      ]
+    ],
+    "meaning": [
+      "With two goods, symmetry follows from accounting and homogeneity alone. With more goods, symmetry supplies an additional restriction on whether demand comes from preferences."
+    ]
+  },
+  "2.F.12": {
+    "title": "Utility maximization implies WARP",
+    "steps": [
+      {
+        "body": [
+          "Take two distinct unique maximizing bundles \\(x,x'\\). If \\(x'\\) is feasible when \\(x\\) is chosen, uniqueness implies \\(x\\succ x'\\). If \\(x\\) is feasible when \\(x'\\) is chosen, the same reasoning implies \\(x'\\succ x\\), a contradiction. Thus distinct maximizing bundles cannot be mutually affordable. If the full set of optima contains ties, the corresponding statement uses the set-valued weak axiom."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "The same rational preference generates two unique choices"
+      ],
+      [
+        "A rejected feasible bundle is strictly worse"
+      ],
+      [
+        "Opposite strict comparisons cannot both hold"
+      ]
+    ],
+    "meaning": [
+      "Mutually affordable switches between distinct unique choices are evidence against a fixed preference ordering under the observed budgets. If the consumer can be indifferent, the full choice correspondence matters."
+    ]
+  },
+  "2.F.13": {
+    "title": "WARP and compensated demand with ties",
+    "steps": [
+      {
+        "label": "(a) The correspondence version",
+        "body": [
+          "Write \\(D=D(p,w)\\) and \\(D'=D(p',w')\\). If \\(x\\in D,\\ x'\\in D'\\) and both are affordable on both menus, WARP requires \\(x'\\in D\\) and \\(x\\in D'\\). Equivalently, if \\(p\\cdot x'\\le w\\) and \\(x'\\notin D\\), then \\(p'\\cdot x>w'\\)."
+        ]
+      },
+      {
+        "label": "(b) and (c) Compensate the second menu",
+        "body": [
+          "For (b), strict affordability \\(p\\cdot x'<w\\) and Walras’ law imply \\(x'\\notin D\\). Part (a) therefore gives \\(p'\\cdot x>w'\\). For (c), set \\(w'=p'\\cdot x\\). By Walras’ law \\(p'\\cdot x'=w'\\), so the compensated dot product is \\((p'-p)\\cdot(x'-x)=w-p\\cdot x'\\). When \\(x'\\notin D\\), (a) forces \\(p\\cdot x'>w\\). When \\(x'\\in D\\), Walras’ law gives equality."
+        ]
+      },
+      {
+        "label": "(d) Recover WARP from the compensated law",
+        "body": [
+          "Suppose distinct observations are mutually affordable. Interpolate prices to \\(\\hat p=t p+(1-t)p'\\) so that \\(\\hat p\\cdot x=\\hat p\\cdot x'=\\hat w\\), with an endpoint allowed. Pick \\(z\\in D(\\hat p,\\hat w)\\). The compensated law applied from each observation gives \\(p\\cdot z\\ge w\\) and \\(p'\\cdot z\\ge w'\\). If both cross-affordabilities are strict, then \\(0<t<1\\) and \\(\\hat w=\\hat p\\cdot x<t w+(1-t)w'\\le\\hat p\\cdot z\\), contradicting Walras’ law. If only \\(p\\cdot x'=w\\) holds with equality, compensate directly from \\(x'\\) to the original \\(p,w\\) and take \\(z=x\\). The sign forces \\(p'\\cdot x\\ge w'\\), contradicting strict cross-affordability. The other single-equality case is symmetric. If both are equal, the strictness clause of the compensated law forces \\(x'\\in D\\) and \\(x\\in D'\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Keep the full set of optimal bundles on each menu"
+      ],
+      [
+        "On a compensated budget, compare the old-price cost of every new optimum"
+      ],
+      [
+        "For the converse, interpolate to a budget through both bundles"
+      ],
+      [
+        "Mutual affordability is possible only when both are joint optima"
+      ]
+    ],
+    "meaning": [
+      "The compensated demand law distinguishes a genuine switch from a tie. With multiple optimizers it permits alternative optimal choices on overlapping budgets while still excluding inconsistent switches."
+    ]
+  },
+  "2.F.14": {
+    "title": "WARP implies nominal homogeneity",
+    "steps": [
+      {
+        "body": [
+          "For any \\(\\lambda>0\\), the price–wealth pairs \\((p,w)\\) and \\((\\lambda p,\\lambda w)\\) generate the same set. Each chosen bundle is affordable under both pairs. If the bundles were distinct, WARP would rule out that mutual affordability. Thus \\(x(\\lambda p,\\lambda w)=x(p,w)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Scale all prices and wealth by the same number"
+      ],
+      [
+        "The two feasible sets are identical"
+      ],
+      [
+        "Two distinct choices would violate WARP"
+      ],
+      [
+        "The selected bundle is invariant"
+      ]
+    ],
+    "meaning": [
+      "Changing the unit of currency cannot change a single-valued choice that depends consistently on the budget menu."
+    ]
+  },
+  "2.F.15": {
+    "title": "WARP with a nonsymmetric Slutsky matrix",
+    "steps": [
+      {
+        "label": "Compute the price-normalized quadratic form",
+        "body": [
+          "At \\(p_3=1\\), Walras’ law gives \\(x_3=w-p_1x_1-p_2x_2\\). The first two demands are wealth-independent, so the upper-left block of \\(S\\) is \\(A=\\begin{pmatrix}-1&1\\\\0&-1\\end{pmatrix}\\). As \\(Sp=0=p^\\top S\\), write \\(u=(v_1-p_1v_3,v_2-p_2v_3)^\\top\\). Then \\(v^\\top Sv=u^\\top Au=-u_1^2+u_1u_2-u_2^2<0\\) unless \\(v\\) is proportional to \\(p\\). The unequal off-diagonal entries of \\(A\\) show that \\(S\\) is nonsymmetric."
+        ]
+      },
+      {
+        "label": "Check finite compensation",
+        "body": [
+          "Normalize both price vectors to have third coordinate one and scale their wealth accordingly. The compensated expenditure comparison is invariant to this normalization because the new-price cost difference is zero and the old-price cost difference is rescaled positively. Under the normalization the compensated dot product is \\(\\Delta^\\top A\\Delta\\) with \\(\\Delta=(p_1'-p_1,p_2'-p_2)\\). It is strictly negative if \\(\\Delta\\ne0\\). Equal normalized prices under compensation yield identical demands. The compensated law therefore gives WARP."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Normalize the third price"
+      ],
+      [
+        "Remove the Slutsky null direction to use a two-dimensional form"
+      ],
+      [
+        "Use the same negative quadratic form for finite compensated moves"
+      ],
+      [
+        "WARP holds although cross-substitution is asymmetric"
+      ]
+    ],
+    "meaning": [
+      "Revealed preference imposes a negative compensated price response, but that sign alone does not guarantee symmetry. Symmetry tests add information about whether the choices can come from utility maximization."
+    ]
+  },
+  "2.F.16": {
+    "title": "A zero quadratic form is compatible with WARP failure",
+    "steps": [
+      {
+        "label": "(a) Check the basics",
+        "body": [
+          "All coordinates are ratios with the same scale in numerator and denominator. The first two expenditure terms cancel, while \\(p_3x_3=w\\). Hence homogeneity and Walras’ law hold."
+        ]
+      },
+      {
+        "label": "(b) Find a reversal",
+        "body": [
+          "At \\((p,w)=((1,1,1),1)\\) the demand is \\((1,-1,1)\\). At \\((p',w')=((2,1,1),2)\\) it is \\((1,-2,2)\\). They are distinct, and each bundle costs exactly the wealth of either observation when priced at that observation’s prices. This violates WARP."
+        ]
+      },
+      {
+        "label": "(c) Calculate the Slutsky matrix",
+        "body": [
+          "\\[S=\\begin{pmatrix}0&1/p_3&-p_2/p_3^2\\\\-1/p_3&0&p_1/p_3^2\\\\p_2/p_3^2&-p_1/p_3^2&0\\end{pmatrix}.\\] It is skew-symmetric, so \\(v^\\top Sv=0\\) for every real \\(v\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Verify scale invariance and exact expenditure"
+      ],
+      [
+        "Find two distinct mutually affordable demands",
+        "Differentiate to get a skew-symmetric substitution matrix"
+      ],
+      [
+        "Weak negativity of the quadratic form alone does not imply WARP"
+      ]
+    ],
+    "meaning": [
+      "A purely rotational local response can leave the quadratic-form diagnostic identically zero. Actual demand data can still show a reversal because the global weak axiom excludes distinct choices that remain affordable in both directions."
+    ]
+  },
+  "2.F.17": {
+    "title": "Fixed proportions have zero substitution effects",
+    "steps": [
+      {
+        "label": "(a)–(c) Choice and consistency",
+        "body": [
+          "Set \\(P=\\sum_j p_j\\), so \\(x=(w/P)\\mathbf 1\\). Simultaneously scaling \\(p,w\\) leaves this unchanged and \\(p^\\top x=w\\). This is the unique demand from \\(u(x)=\\min_i x_i\\) at positive prices, since achieving any given minimum costs the least when all coordinates equal it. In particular WARP holds."
+        ]
+      },
+      {
+        "label": "(d) Slutsky matrix",
+        "body": [
+          "We have \\(D_px=-(w/P^2)\\mathbf 1\\mathbf 1^\\top\\) and \\(D_wx\\,x^\\top=(w/P^2)\\mathbf 1\\mathbf 1^\\top\\). Hence \\(S=0\\), which is symmetric and negative semidefinite. It is not negative definite."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Demand is an equal-proportions bundle"
+      ],
+      [
+        "Budget exhaustion pins down the common quantity",
+        "Cost minimization yields a unique optimum"
+      ],
+      [
+        "The price and wealth terms of the Slutsky matrix cancel"
+      ]
+    ],
+    "meaning": [
+      "With perfect complements a compensated price change cannot substitute one good for another. Ordinary price effects reflect the changing cost of assembling the same consumption recipe."
+    ]
+  },
+  "3.B.1": {
+    "title": "From strong monotonicity to local nonsatiation",
+    "steps": [
+      {
+        "label": "(a)",
+        "body": [
+          "If \\(y\\gg x\\), all coordinates of \\(y\\) are larger, so \\(y\\ge x\\) and \\(y\\ne x\\). Strong monotonicity then gives \\(y\\succ x\\), as required for monotonicity."
+        ]
+      },
+      {
+        "label": "(b)",
+        "body": [
+          "Given \\(x\\) and any neighborhood of radius \\(\\epsilon>0\\), choose \\(0<t<\\epsilon/\\sqrt L\\) and let \\(y=x+t\\mathbf 1\\). The upper-closed consumption domain makes \\(y\\) feasible, and \\(y\\gg x\\) gives \\(y\\succ x\\) by monotonicity. This proves local nonsatiation."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Strongly monotone preferences"
+      ],
+      [
+        "Any strictly larger bundle is strictly preferred"
+      ],
+      [
+        "Raise all coordinates by an arbitrarily small amount"
+      ],
+      [
+        "Every neighborhood contains a strictly preferred bundle"
+      ]
+    ],
+    "meaning": [
+      "Budget exhaustion often needs only the last property. Consumers can prefer a small change near any feasible bundle without valuing more of each good separately."
+    ]
+  },
+  "3.B.2": {
+    "title": "Nonsatiation strengthens weak monotonicity",
+    "steps": [
+      {
+        "body": [
+          "Take \\(x\\gg y\\) and choose a radius less than \\(\\min_i(x_i-y_i)\\). Local nonsatiation gives a feasible \\(z\\succ y\\) within that radius of \\(y\\), so \\(x\\gg z\\). Weak monotonicity gives \\(x\\succeq z\\). Transitivity then yields \\(x\\succ y\\): if \\(y\\succeq x\\), transitivity would give \\(y\\succeq z\\), a contradiction."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start with x strictly larger than y in every coordinate"
+      ],
+      [
+        "Find a nearby better bundle z while x still dominates it"
+      ],
+      [
+        "Weak monotonicity ranks x at least as high as z"
+      ],
+      [
+        "Transitivity yields strict preference for x over y"
+      ]
+    ],
+    "meaning": [
+      "If a consumer weakly values joint increases and is never locally satiated, increasing every good strictly improves the bundle. The argument uses the positive gap in every coordinate."
+    ]
+  },
+  "3.B.3": {
+    "title": "A convex preference with an economic bad",
+    "steps": [
+      {
+        "body": [
+          "On \\(\\mathbb R_+^2\\), take \\(u(x)=x_1-2x_2\\). The contour of value \\(c\\) is the line \\(x_1=2x_2+c\\), and the weakly preferred region is the half-plane on the side of larger \\(x_1\\). These upper contour sets are convex. Adding any small amount of good 1 increases utility, giving local nonsatiation. Yet \\((1,1)\\gg(0,0)\\) and \\(u(1,1)=-1<0=u(0,0)\\), so monotonicity fails."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Value good 1 and dislike good 2"
+      ],
+      [
+        "Parallel upper contour half-planes are convex",
+        "A small increase in good 1 always helps"
+      ],
+      [
+        "Increasing both goods may lower utility"
+      ]
+    ],
+    "meaning": [
+      "Convex choice models can accommodate an economic bad such as pollution. Local gains remain possible even though larger bundles in every coordinate can be worse."
+    ]
+  },
+  "3.C.1": {
+    "title": "Geometry of lexicographic preference",
+    "steps": [
+      {
+        "label": "Order and monotonicity",
+        "body": [
+          "For distinct bundles, compare the first differing coordinate. This selects exactly one strict direction. If \\(x\\succ y\\succ z\\), the earlier of the first differing coordinates from the two comparisons gives the strict direction for \\(x,z\\). If those coordinates coincide, both strict inequalities at that coordinate chain. Thus the order is complete and transitive. For \\(x\\ge y,\\ x\\ne y\\), the first difference is positive, giving strong monotonicity."
+        ]
+      },
+      {
+        "label": "Strict convexity",
+        "body": [
+          "Suppose distinct \\(a,b\\) are both weakly above \\(x\\). At the earliest coordinate at which either differs from \\(x\\), each coordinate is at least \\(x_i\\) and some coordinate is strictly higher. A nontrivial convex combination is therefore strictly above \\(x\\) in the lexicographic order."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Compare bundles by their earliest unequal coordinate"
+      ],
+      [
+        "The earliest differences determine order and monotonicity",
+        "A mixture keeps every earlier tie and gains at the first difference"
+      ],
+      [
+        "The relation is rational, strongly monotone, and strictly convex"
+      ]
+    ],
+    "meaning": [
+      "Absolute priority for one good can coexist with convexity and monotonicity. Smooth trade-offs and continuity require additional assumptions."
+    ]
+  },
+  "3.C.2": {
+    "title": "A continuous utility has a closed preference graph",
+    "steps": [
+      {
+        "body": [
+          "Suppose \\(x_n\\succeq y_n\\), \\(x_n\\to x\\), and \\(y_n\\to y\\). Representation gives \\(u(x_n)-u(y_n)\\ge0\\). By continuity its limit is \\(u(x)-u(y)\\ge0\\), so \\(x\\succeq y\\). This is continuity of the preference relation in the closed-graph definition."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Preference comparisons are utility inequalities"
+      ],
+      [
+        "Pass each utility difference to the limit"
+      ],
+      [
+        "The weak preference survives convergence of both bundles"
+      ]
+    ],
+    "meaning": [
+      "A sequence of preferred bundles cannot become strictly worse merely because both bundles are perturbed by vanishing amounts, when the utility representation is continuous."
+    ]
+  },
+  "3.C.3": {
+    "title": "From closed contour sets to joint continuity",
+    "steps": [
+      {
+        "label": "Find an alternative strictly in between",
+        "body": [
+          "If \\(y\\succ x\\), the closed sets \\(\\{z:z\\succeq y\\}\\) and \\(\\{z:x\\succeq z\\}\\) are disjoint and nonempty. They cannot cover the connected domain \\(\\mathbb R_+^L\\). Pick \\(z\\) outside both. Completeness gives \\(y\\succ z\\succ x\\)."
+        ]
+      },
+      {
+        "label": "Test sequences on both sides",
+        "body": [
+          "The strict upper and lower contours of \\(z\\) are open as complements of the corresponding weak contours. If \\(x_n\\to x,\\ y_n\\to y\\), eventually \\(y_n\\succ z\\succ x_n\\). Thus a sequence with \\(x_n\\succeq y_n\\) cannot converge to a pair with \\(y\\succ x\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Assume a strict reversal at the limiting pair"
+      ],
+      [
+        "Connectedness leaves an intermediate bundle"
+      ],
+      [
+        "Open strict contours preserve both comparisons nearby"
+      ],
+      [
+        "A strict reversal cannot appear at the limit"
+      ]
+    ],
+    "meaning": [
+      "A middle bundle anchors the comparison when two offers are changing at once. Connectedness matters because the argument needs an available alternative strictly between the limiting rankings."
+    ]
+  },
+  "3.C.4": {
+    "title": "An ordering can be representable and discontinuous",
+    "steps": [
+      {
+        "body": [
+          "Take \\(u(x_1,x_2)=\\mathbf 1_{\\{x_1\\ge1\\}}+x_2\\). This function defines a complete transitive order. For \\(x_n=(1-1/n,0)\\) with \\(n\\ge 2\\) and \\(y=(0,1/2)\\), \\(y\\succ x_n\\). Yet \\(x_n\\to(1,0)\\), which is strictly preferred to \\(y\\). Hence the preference graph is not closed."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Assign utility a discrete gain at one unit of good 1"
+      ],
+      [
+        "The comparison stays below y along the sequence"
+      ],
+      [
+        "At the threshold, the ordering reverses"
+      ]
+    ],
+    "meaning": [
+      "A minimum threshold can confer a benefit that nearby quantities fail to deliver. A real-valued preference index is still possible, but continuity-based comparative statics need separate justification."
+    ]
+  },
+  "3.C.5": {
+    "title": "Utility coordinates for homothetic and quasilinear preferences",
+    "steps": [
+      {
+        "label": "(a) Homotheticity",
+        "body": [
+          "A degree-one representation preserves comparisons under a common positive scaling. For the converse, use the origin as the zero-utility class. On any ray \\(tx\\) strictly above zero, preference strictly increases in \\(t\\): a weak reversal at a contraction ratio \\(a\\in(0,1)\\) could be iterated and passed to the origin by continuity, a contradiction. On a ray below zero preference strictly decreases. Pick a reference bundle on each side of zero that occurs. Any bundle \\(z\\) on one side ties a unique point on that reference ray. The ray starts arbitrarily close to zero. Far enough along it, the ranking against \\(z\\) reverses, since scaling such a comparison back to the unit reference point brings \\(z/t\\) arbitrarily close to zero. Continuity gives the tie. Its positive or negative signed ray parameter is a utility index. Scaling \\(z\\) multiplies the parameter by the same factor."
+        ]
+      },
+      {
+        "label": "(b) Quasilinearity",
+        "body": [
+          "For a fixed reference \\(\\bar z\\) of nonnumeraire goods, seek \\((0,z)\\sim(\\phi(z),\\bar z)\\). Each such tie is unique by strict increase in the first good. Two nonnumeraire bundles are equivalent for this construction if a finite first-good transfer makes them indifferent. This is an equivalence relation by translation invariance. Every class is open in the nonnumeraire domain: \\((-\\epsilon,z)\\prec(0,z)\\prec(\\epsilon,z)\\) brackets sufficiently nearby bundles by continuity, and then the intermediate value argument finds a transfer. Connectedness implies a single class. Translation invariance now gives \\(u(x_1,z)=x_1+\\phi(z)\\). Conversely, the displayed form strictly increases in the numeraire and preserves comparisons when both first coordinates shift equally."
+        ]
+      },
+      {
+        "label": "Cardinal form",
+        "body": [
+          "The same ordinal ranking admits increasing transformations that no longer have either displayed form. For example, exponentiating a nonconstant degree-one or quasilinear representation generally destroys its linear scaling or translation rule."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use invariance of the underlying ranking"
+      ],
+      [
+        "Compare to a reference ray for homotheticity",
+        "Use a numeraire transfer for quasilinearity"
+      ],
+      [
+        "Read off a utility coordinate with the required linear rule"
+      ]
+    ],
+    "meaning": [
+      "Homothetic scaling describes comparing differently sized baskets. Quasilinearity prices trade-offs against one numeraire. Each restriction permits a useful utility normalization, and a nonlinear rescaling can obscure that normalization."
+    ]
+  },
+  "3.C.6": {
+    "title": "The perfect substitutes, Cobb–Douglas, and Leontief limits",
+    "steps": [
+      {
+        "label": "(a) Linear utility",
+        "body": [
+          "At \\(\\rho=1\\), utility is \\(a_1x_1+a_2x_2\\), with constant-slope indifference lines."
+        ]
+      },
+      {
+        "label": "(b) Cobb–Douglas limit",
+        "body": [
+          "Normalize the positive weights to \\(b_i=a_i/(a_1+a_2)\\), changing utility only by a positive factor at each \\(\\rho\\). With positive quantities, \\(\\log(\\sum_i b_i x_i^\\rho)=\\rho\\sum_i b_i\\log x_i+o(\\rho)\\). Dividing by \\(\\rho\\) and exponentiating gives \\(x_1^{b_1}x_2^{b_2}\\), ordinally equivalent to \\(x_1^{a_1}x_2^{a_2}\\)."
+        ]
+      },
+      {
+        "label": "(c) Leontief limit",
+        "body": [
+          "Write \\(m=\\min(x_1,x_2)>0\\). For negative \\(\\rho\\), \\((\\sum_i b_i x_i^\\rho)^{1/\\rho}=m(\\sum_i b_i(x_i/m)^\\rho)^{1/\\rho}\\). The term in parentheses stays between the positive weight of a minimal coordinate and one. Its power approaches one as \\(\\rho\\to-\\infty\\), so the limit is \\(m\\). The conventional boundary extension has value zero when one coordinate is zero."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Normalize the CES weights"
+      ],
+      [
+        "At ρ = 1, use the weighted sum",
+        "At ρ near zero, expand log utility",
+        "At large negative ρ, factor out the minimum"
+      ],
+      [
+        "Substitutes, Cobb–Douglas, and perfect complements"
+      ]
+    ],
+    "meaning": [
+      "The CES family varies the ease of substitution across goods. The minimum limit requires the goods in fixed proportions, whereas the linear endpoint permits a consumer to switch entirely to the cheaper way of obtaining utility."
+    ]
+  },
+  "3.D.1": {
+    "title": "Three properties of Cobb–Douglas demand",
+    "steps": [
+      {
+        "body": [
+          "For \\(u=a\\log x_1+(1-a)\\log x_2\\), \\(0<a<1\\), the budget binds, and equating the marginal utilities per dollar gives \\(x=(aw/p_1,(1-a)w/p_2)\\). Joint scaling of \\(p,w\\) preserves both ratios. Expenditure is \\(aw+(1-a)w=w\\). The pair is unique because utility is strictly concave on the positive orthant, so the demand correspondence is a convex singleton."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Optimize a strictly concave logarithmic utility"
+      ],
+      [
+        "Scale the price–wealth ratios",
+        "Add up the two constant spending shares"
+      ],
+      [
+        "Demand is homogeneous, budget-exhausting, and unique"
+      ]
+    ],
+    "meaning": [
+      "Each good absorbs a constant fraction of income under Cobb–Douglas preferences. This provides a convenient benchmark for demand systems and for departures from constant shares."
+    ]
+  },
+  "3.D.2": {
+    "title": "Four properties of Cobb–Douglas indirect utility",
+    "steps": [
+      {
+        "label": "Formula and monotonicity",
+        "body": [
+          "For \\(b=1-a\\) and \\(a,b>0\\), \\(v(p,w)=\\log w-a\\log p_1-b\\log p_2+a\\log a+b\\log b\\). The coefficients sum to one, so common rescaling of \\(p,w\\) preserves \\(v\\). The formula is continuous, strictly increasing in \\(w\\), and decreasing in each price."
+        ]
+      },
+      {
+        "label": "Quasiconvexity",
+        "body": [
+          "For any \\(\\bar v\\), the sublevel condition is \\(w\\le K p_1^a p_2^b\\) with \\(K>0\\) depending on \\(\\bar v,a,b\\). The weighted geometric mean is concave on positive prices, so its hypograph is convex."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Substitute optimal Cobb–Douglas demands into utility"
+      ],
+      [
+        "Check scale invariance, continuity, and monotonicity",
+        "Rewrite a utility sublevel as a concave hypograph"
+      ],
+      [
+        "All four indirect utility properties hold"
+      ]
+    ],
+    "meaning": [
+      "The indirect utility function expresses attainable welfare in terms of things we can observe, prices and nominal wealth. The price index specifies the wealth threshold for reaching a target welfare level."
+    ]
+  },
+  "3.D.3": {
+    "title": "When utility and demand scale with wealth",
+    "steps": [
+      {
+        "label": "(a) Forward implication",
+        "body": [
+          "The budget at wealth \\(tw\\) is \\(t\\) times the budget at \\(w\\). If \\(u(tx)=tu(x)\\), the entire set of optimizers scales by \\(t\\), and its maximal utility also scales by \\(t\\). Thus for single-valued demand, \\(x(p,w)=w\\,x(p,1)\\) and \\(v(p,w)=w\\,v(p,1)\\). The wealth path is a ray and each strictly positive quantity has wealth elasticity one."
+        ]
+      },
+      {
+        "label": "(b) Recover utility when the goods are desirable",
+        "body": [
+          "With continuous monotone preferences, convex upper contour sets, and local nonsatiation, \\(v(p,w)=w\\,v(p,1)\\) gives \\(e(p,\\bar u)=\\bar u/v(p,1)\\) at positive utility targets. Monotonicity makes each upper contour set comprehensive, so it is identified by its supporting expenditure inequalities \\(p\\cdot y\\ge e(p,\\bar u)\\) at all strictly positive \\(p\\). For a point outside it, separation gives a nonnegative normal, and a small positive perturbation preserves the strict separation. Scaling the expenditure inequalities therefore scales the upper contour sets, which gives \\(u(tx)=tu(x)\\)."
+        ]
+      },
+      {
+        "label": "Scope of the converse",
+        "body": [
+          "Differentiability and strict quasiconcavity alone do not identify utility on never-demanded bundles. For example, \\(u(x_1,x_2)=x_1-x_2^2\\) is strictly quasiconcave and locally nonsatiated. Its demand is \\((w/p_1,0)\\), so \\(v=w/p_1\\) is linear in wealth even though utility is not degree one. The converse uses the standard desirability condition, or another condition ensuring that the upper contour sets can be recovered from positive-price expenditures."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Scale the wealth constraint and utility together"
+      ],
+      [
+        "A degree-one utility yields proportional demand"
+      ],
+      [
+        "For the reverse direction, invert indirect utility into expenditure"
+      ],
+      [
+        "Recover scaled contour sets when positive prices identify them"
+      ]
+    ],
+    "meaning": [
+      "Proportional demand is a direct implication of homothetic normalization. Inferring preferences from such demand requires enough supporting prices to distinguish baskets the consumer never chooses."
+    ]
+  },
+  "3.D.4": {
+    "title": "Quasilinear demand and the numeraire corner",
+    "steps": [
+      {
+        "label": "(a) and (b) Unrestricted numeraire",
+        "body": [
+          "Set \\(z=(x_2,\\ldots,x_L)\\). With \\(p_1=1\\), budget exhaustion allows \\(x_1=w-p_{-1}\\cdot z\\). Maximizing utility is equivalent to maximizing \\(\\phi(z)-p_{-1}\\cdot z\\), independently of \\(w\\). At the optimum \\(z^*(p)\\), \\(\\partial_w x_1=1\\) and \\(v(p,w)=w+\\max_z[\\phi(z)-p_{-1}\\cdot z]\\)."
+        ]
+      },
+      {
+        "label": "(c) Nonnegative numeraire",
+        "body": [
+          "With two goods, \\(x_2\\in[0,w/p_2]\\). Write \\(q^*(p)\\) for the unrestricted optimum of \\(\\phi(q)-p_2q\\), assuming the finite optimum as in the exercise. Strict convexity of preference with an unrestricted numeraire gives strict concavity of \\(\\phi\\); thus the constrained optimum is \\(x_2=\\min\\{q^*(p),w/p_2\\}\\) and \\(x_1=w-p_2x_2\\). The restriction leaves the optimum unchanged when \\(w\\ge p_2q^*(p)\\). It binds strictly in the sense of changing demand below that threshold."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Substitute the budget identity into quasilinear utility"
+      ],
+      [
+        "Unrestricted wealth enters as an additive constant"
+      ],
+      [
+        "A nonnegative numeraire caps the other purchase"
+      ],
+      [
+        "Wealth matters below the affordability threshold"
+      ]
+    ],
+    "meaning": [
+      "Quasilinear models assign extra income to the numeraire when the preferred nonnumeraire purchase is affordable. At low wealth, feasibility can reintroduce income effects."
+    ]
+  },
+  "3.D.5": {
+    "title": "CES Marshallian demand and substitution",
+    "steps": [
+      {
+        "label": "(a) Optimal demand",
+        "body": [
+          "For \\(\\rho<1,\\ \\rho\\ne0\\), put \\(\\sigma=1/(1-\\rho)\\), \\(D=p_1^{1-\\sigma}+p_2^{1-\\sigma}\\), and \\(P=D^{1/(1-\\sigma)}\\). The interior condition \\(x_1^{\\rho-1}/x_2^{\\rho-1}=p_1/p_2\\) and budget exhaustion give \\(x_i=w p_i^{-\\sigma}/D\\), and substitution gives \\(v=w/P\\). The strictly quasiconcave CES preference guarantees the optimum, with positive demand at positive prices and wealth."
+        ]
+      },
+      {
+        "label": "(b) Demand properties",
+        "body": [
+          "The demands exhaust wealth, are unique, and are invariant under common rescaling of prices and wealth. The unit price index \\(P\\) is continuous, degree one and increasing in each price. It is concave as the minimum expenditure to reach unit utility. Hence \\(v=w/P\\) is continuous, price-nonincreasing, strictly wealth-increasing, and degree zero jointly. Its positive sublevels are the convex hypographs \\(w\\le\\bar v P(p)\\)."
+        ]
+      },
+      {
+        "label": "(c) Limits",
+        "body": [
+          "As \\(\\rho\\to1^-\\), the least expensive good receives the whole budget if its price is strictly lower. With tied prices the CES limit splits evenly, a member of the full linear demand set consisting of all budget-line bundles. The limiting value is \\(w/\\min_i p_i\\). As \\(\\rho\\to-\\infty\\), \\(\\sigma\\to0\\) and \\(x_i\\to w/(p_1+p_2)\\), the unique Leontief optimum. Its utility limit is the same common quantity."
+        ]
+      },
+      {
+        "label": "(d) Substitution elasticity",
+        "body": [
+          "Since \\(x_2/x_1=(p_1/p_2)^\\sigma\\), the log-ratio elasticity in the exercise is \\(\\sigma\\). It is one for Cobb–Douglas, zero for Leontief, and unbounded in the perfect-substitutes limit. At the linear endpoint itself demand can jump and a finite derivative need not exist."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the marginal utility ratio and budget exhaustion"
+      ],
+      [
+        "Solve for the quantity ratio",
+        "Insert it into the budget for levels"
+      ],
+      [
+        "Take limits of the price index and expenditure shares"
+      ],
+      [
+        "The log ratio responds with elasticity σ"
+      ]
+    ],
+    "meaning": [
+      "The same parameter governs both the response of demand shares to relative prices and the limiting substitution possibilities. A tie at the linear limit shows why a demand correspondence can be more informative than a pointwise limit."
+    ]
+  },
+  "3.D.6": {
+    "title": "Stone–Geary demand and subsistence spending",
+    "steps": [
+      {
+        "label": "(a) Normalize the exponents",
+        "body": [
+          "With positive exponents, raising utility to the reciprocal of their sum is a strictly increasing transformation. Let the normalized exponents be \\(a_i>0\\), with \\(\\sum_i a_i=1\\)."
+        ]
+      },
+      {
+        "label": "(b) Solve on supernumerary wealth",
+        "body": [
+          "On the subsistence domain \\(x_i\\ge b_i\\), let \\(W=w-p\\cdot b\\). For \\(W>0\\), maximize \\(\\sum_i a_i\\log(x_i-b_i)\\). With multiplier \\(\\lambda\\), the first-order conditions give \\(x_i-b_i=a_i/(\\lambda p_i)\\). Summing expenditures yields \\(\\lambda=1/W\\). Thus \\(x_i=b_i+a_iW/p_i\\) and \\(v=W\\prod_i(a_i/p_i)^{a_i}\\). At \\(W=0\\) the unique feasible bundle is \\(b\\)."
+        ]
+      },
+      {
+        "label": "(c) Check the properties",
+        "body": [
+          "Demand is unique, scales correctly when \\(p,w\\) are both multiplied, and spends \\(p\\cdot b+W=w\\). Write \\(P=\\prod_i(p_i/a_i)^{a_i}\\). The value \\(v=W/P\\) is continuous, degree zero, increasing in wealth, and nonincreasing in each price on its feasible domain. Its nonnegative sublevel condition is \\(w\\le p\\cdot b+\\bar v P(p)\\), a convex hypograph by concavity of the weighted geometric mean."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Spend enough to reach all subsistence quantities"
+      ],
+      [
+        "Allocate remaining wealth via Cobb–Douglas shares"
+      ],
+      [
+        "Substitute demand back into the normalized utility"
+      ],
+      [
+        "Demand has a subsistence intercept and a linear income slope"
+      ]
+    ],
+    "meaning": [
+      "Subsistence spending makes average spending shares vary with income even when marginal spending shares are constant. This gives a simple model of Engel curves beyond the unshifted Cobb–Douglas case."
+    ]
+  },
+  "3.D.8": {
+    "title": "An adding-up identity for indirect utility",
+    "steps": [
+      {
+        "body": [
+          "Degree-zero homogeneity gives \\(v(tp,tw)=v(p,w)\\) for \\(t>0\\). Differentiate at \\(t=1\\) to obtain \\(p\\cdot\\nabla_p v+w\\,\\partial_w v=0\\). Rearranging yields the requested identity."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Proportional changes in prices and wealth leave the budget unchanged"
+      ],
+      [
+        "Differentiate in the common scale"
+      ],
+      [
+        "The weighted price and wealth derivatives cancel"
+      ]
+    ],
+    "meaning": [
+      "The welfare gain from a small proportional income increase offsets the welfare loss from a same-size proportional increase in all prices."
+    ]
+  },
+  "3.E.1": {
+    "title": "Compare the two consumer multiplier systems",
+    "steps": [
+      {
+        "label": "Expenditure minimization",
+        "body": [
+          "At a regular optimum, form \\(\\mathcal L=p\\cdot x+\\lambda(\\bar u-u(x))-\\mu\\cdot x\\) with \\(\\lambda,\\mu_i\\ge0\\). Stationarity gives \\(p-\\lambda\\nabla u(x)=\\mu\\ge0\\); complementary slackness gives \\(x\\cdot[p-\\lambda\\nabla u(x)]=0\\). The target binds for \\(\\bar u>u(0)\\) by continuity and positive prices. Since some \\(x_i>0\\), stationarity on that coordinate implies \\(\\lambda>0\\)."
+        ]
+      },
+      {
+        "label": "Utility maximization",
+        "body": [
+          "The utility-maximization conditions are \\(\\nabla u(x)\\le\\eta p\\) and \\(x\\cdot[\\eta p-\\nabla u(x)]=0\\). At the matching budget and target, take \\(\\eta=1/\\lambda\\). Both systems give the same interior tangency and the same boundary inequalities."
+        ]
+      },
+      {
+        "label": "Regularity",
+        "body": [
+          "Differentiability by itself does not guarantee a nonzero constraint gradient. For example, a monotone transform \\(u(x)=(x-1)^3\\) has its derivative zero at the cost-minimizing bundle for target zero. The multiplier calculation uses the usual constraint qualification."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Minimize cost at a target utility"
+      ],
+      [
+        "Write stationarity and slackness for nonnegative quantities"
+      ],
+      [
+        "Invert the multiplier to recover the utility-maximization conditions"
+      ],
+      [
+        "The two systems describe the same regular tangency"
+      ]
+    ],
+    "meaning": [
+      "One multiplier prices a marginal increment of utility in dollars. The other measures marginal utility per dollar. Their reciprocal relation is the local version of expenditure–utility duality."
+    ]
+  },
+  "3.E.2": {
+    "title": "Cobb–Douglas expenditure and compensated demand",
+    "steps": [
+      {
+        "label": "Formulas",
+        "body": [
+          "For \\(u(x)=x_1^a x_2^{1-a}\\) with \\(0<a<1\\), write \\(P=(p_1/a)^a(p_2/(1-a))^{1-a}\\). The unit spending shares give \\(e(p,\\bar u)=\\bar u P\\) and \\(h_i=a_i e/p_i\\), where \\(a_1=a,\\ a_2=1-a\\)."
+        ]
+      },
+      {
+        "label": "Check both lists of properties",
+        "body": [
+          "The weighted geometric mean is increasing, continuous, degree one and concave in prices. Hence expenditure has the stated price properties and increases strictly in positive target utility. The Hicksian quantities are degree zero in prices, satisfy \\(u(h)=\\bar u\\), and form a singleton by strict quasiconcavity and positive prices. Thus the solution set is convex as well."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Solve for unit cost and insert the target utility"
+      ],
+      [
+        "Check the weighted price index",
+        "Check homogeneity and exact target utility for the bundle"
+      ],
+      [
+        "Expenditure and compensated demand have the required properties"
+      ]
+    ],
+    "meaning": [
+      "The Cobb–Douglas price index converts a target living standard into a cost. The compensated basket preserves that utility while reallocating expenditure across changed prices."
+    ]
+  },
+  "3.E.3": {
+    "title": "Compactness gives an expenditure minimizer",
+    "steps": [
+      {
+        "body": [
+          "Choose any bundle \\(x_0\\) attaining the target or better. Restrict attention to \\(\\{x\\ge0:u(x)\\ge\\bar u,\\ p\\cdot x\\le p\\cdot x_0\\}\\), since any more expensive bundle cannot improve on \\(x_0\\). Continuity makes the set closed. Positive prices bound each \\(x_i\\) by \\((p\\cdot x_0)/p_i\\). The restricted set is nonempty and compact, so the continuous cost function attains a minimum there."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start with one bundle that reaches the utility target"
+      ],
+      [
+        "Discard bundles more expensive than that bundle"
+      ],
+      [
+        "Positive prices bound the remaining quantities"
+      ],
+      [
+        "A continuous cost attains its minimum on the compact set"
+      ]
+    ],
+    "meaning": [
+      "An expenditure formula has economic content only if the target can be purchased and the minimal cost is attained. Positive prices let one prove existence even when the full consumption set is unbounded."
+    ]
+  },
+  "3.E.4": {
+    "title": "Convexity and uniqueness of Hicksian demand",
+    "steps": [
+      {
+        "label": "Convex optimizer set",
+        "body": [
+          "An upper contour set is convex under convex preferences. Two cost-minimizers in it have the same cost, and every mixture is feasible and has that same cost. Therefore the Hicksian demand set is convex."
+        ]
+      },
+      {
+        "label": "Correct condition for uniqueness",
+        "body": [
+          "Strictly convex preferences, represented by strictly quasiconcave utility, make the midpoint of two distinct minimizers strictly exceed the target. Continuity then allows a small proportional contraction that still meets the target at lower positive cost, which is impossible. The printed phrase “strictly convex” for \\(u\\) alone does not give uniqueness. For example, \\(u(x)=x_1^2+x_2^2\\) at \\(p=(1,1)\\), \\(\\bar u=1\\), has both \\((1,0)\\) and \\((0,1)\\) as cost-minimizers."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the upper contour set as the constraint"
+      ],
+      [
+        "A convex contour keeps mixtures feasible"
+      ],
+      [
+        "Strictly convex preference makes a mixed optimum overshoot"
+      ],
+      [
+        "Contract the mixture to contradict equal minimum cost"
+      ]
+    ],
+    "meaning": [
+      "Strict preference for mixtures is what removes ties between cost-minimizing baskets. Convexity of the numerical utility function is a different condition and can reward specialization."
+    ]
+  },
+  "3.E.5": {
+    "title": "Unit expenditure scales with a degree-one utility",
+    "steps": [
+      {
+        "body": [
+          "For any \\(t>0\\), \\(u(x)\\ge t\\bar u\\) if and only if \\(u(x/t)\\ge\\bar u\\). Thus every bundle feasible for the scaled target is \\(t\\) times a bundle feasible for the original target. Its cost scales by \\(t\\), so \\(h(p,t\\bar u)=t h(p,\\bar u)\\) and \\(e(p,t\\bar u)=t e(p,\\bar u)\\), including the correspondence interpretation."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Rescale the target utility by t"
+      ],
+      [
+        "Rescale the feasible contour by t"
+      ],
+      [
+        "Every feasible expenditure scales by t"
+      ],
+      [
+        "Both optimal bundles and minimum cost scale proportionally"
+      ]
+    ],
+    "meaning": [
+      "With this utility normalization a unit cost index suffices to price every positive welfare target. The same spending proportions can be used at any target for fixed prices."
+    ]
+  },
+  "3.E.6": {
+    "title": "The CES unit expenditure index",
+    "steps": [
+      {
+        "label": "Demand and cost",
+        "body": [
+          "For the unweighted CES form, put \\(\\sigma=1/(1-\\rho)\\), \\(D=\\sum_i p_i^{1-\\sigma}\\), and \\(P=D^{1/(1-\\sigma)}\\) for \\(\\rho<1,\\ \\rho\\ne0\\). Since \\(v=w/P\\), the spending needed for target \\(\\bar u>0\\) is \\(e=\\bar u P\\). Plugging that wealth into the Marshallian demand gives \\(h_i=\\bar u P p_i^{-\\sigma}/D\\)."
+        ]
+      },
+      {
+        "label": "Verify the stated properties",
+        "body": [
+          "Uniform price scaling multiplies \\(e\\) and leaves \\(h\\) unchanged. The explicit formula gives continuity, strict increase in the utility target and nondecrease in prices. Concavity in prices follows because minimization over the same utility contour is an infimum of linear price functions. The target binds, and strictly convex preferences give a unique bundle on the positive target contour."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Solve indirect utility for wealth at the target"
+      ],
+      [
+        "The inverse gives the CES price index",
+        "Insert that expenditure into ordinary demand"
+      ],
+      [
+        "Verify concavity, scaling, and exact compensation"
+      ]
+    ],
+    "meaning": [
+      "The expenditure index measures the price of holding welfare fixed. Easier substitution affects both the change in this cost and the composition of the compensated basket."
+    ]
+  },
+  "3.E.7": {
+    "title": "Quasilinear compensated demand",
+    "steps": [
+      {
+        "body": [
+          "For \\(u(x_1,z)=x_1+\\phi(z)\\) with unrestricted \\(x_1\\), the cheapest first-good quantity at any \\(z\\) is \\(\\bar u-\\phi(z)\\). Hence \\(e(p,\\bar u)=p_1\\bar u+\\min_{z\\ge0}[p_{-1}\\cdot z-p_1\\phi(z)]\\). The minimizers in \\(z\\) depend only on prices; the target is met by changing \\(x_1\\). If the first good has a nonnegativity constraint, the same formula applies where that constraint is slack."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the numeraire to hit the utility target"
+      ],
+      [
+        "The target enters cost as an additive term"
+      ],
+      [
+        "Optimize the other goods using prices only"
+      ],
+      [
+        "Expenditure is affine in target utility"
+      ]
+    ],
+    "meaning": [
+      "When the numeraire adjusts freely, compensating a buyer to a new utility target changes numeraire holdings without changing the rest of the chosen basket at those prices."
+    ]
+  },
+  "3.E.8": {
+    "title": "Verify expenditure–utility inversion directly",
+    "steps": [
+      {
+        "body": [
+          "Let \\(u(x)=x_1^a x_2^{1-a}\\), \\(a_1=a,\\ a_2=1-a\\), and \\(P=\\prod_i(p_i/a_i)^{a_i}\\). The indirect utility is \\(v=w/P\\) and expenditure is \\(e=\\bar u P\\), so \\(v(p,e(p,\\bar u))=\\bar u\\) and \\(e(p,v(p,w))=w\\). Demand is \\(x_i=a_iw/p_i\\) and compensated demand is \\(h_i=a_i\\bar u P/p_i\\). Substituting the matching wealth or utility yields \\(h(p,\\bar u)=x(p,e(p,\\bar u))\\) and \\(x(p,w)=h(p,v(p,w))\\). With a log normalization, replace \\(w/P\\) by \\(\\log(w/P)\\) and \\(\\bar u P\\) by \\(e^{\\bar u}P\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the same utility normalization in both problems"
+      ],
+      [
+        "Invert wealth and target utility",
+        "Match ordinary and compensated quantities"
+      ],
+      [
+        "Both pairs of dual identities hold"
+      ]
+    ],
+    "meaning": [
+      "The same bundle solves the two consumer problems after the budget and utility target are matched. This gives two equivalent ways to compute a welfare compensation."
+    ]
+  },
+  "3.E.9": {
+    "title": "Duality between indirect utility and expenditure properties",
+    "steps": [
+      {
+        "label": "From indirect utility to expenditure",
+        "body": [
+          "At fixed \\(p\\), \\(e(p,\\cdot)\\) is the inverse of the continuous, strictly increasing \\(v(p,\\cdot)\\) on the attained range. Thus it is strictly increasing. Since \\(v\\) is nonincreasing in \\(p\\), the same target costs weakly more at higher prices. The equality \\(v(tp,te(p,\\bar u))=\\bar u\\) gives price homogeneity of degree one. For each \\(\\bar u\\), the sublevel set \\(v(p,w)\\le\\bar u\\) is precisely \\(w\\le e(p,\\bar u)\\). Its convexity is concavity of \\(e\\) in \\(p\\). Continuity of the inverse jointly in \\(p,\\bar u\\) follows by bracketing the solution in \\(w\\) and preserving the strict brackets by continuity."
+        ]
+      },
+      {
+        "label": "From expenditure to indirect utility",
+        "body": [
+          "Invert the same relations. Strict increase in target utility gives \\(v\\) strictly increasing in wealth. Nondecrease of expenditure in prices gives \\(v\\) price-nonincreasing. Degree-one expenditure gives \\(v(tp,tw)=v(p,w)\\). Expenditure concavity yields convex indirect-utility sublevel sets by the hypograph identity. Bracket the inverse in utility and use continuity of expenditure to get continuity of \\(v\\), on the common domains of inversion."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Invert wealth and utility at each price"
+      ],
+      [
+        "Homogeneity becomes the corresponding scaling property",
+        "Monotonicity and continuity transfer through inversion"
+      ],
+      [
+        "Expenditure hypographs are indirect-utility sublevel sets"
+      ],
+      [
+        "Concavity and quasiconvexity correspond"
+      ]
+    ],
+    "meaning": [
+      "Two descriptions encode the same cost-of-living comparison. A property that is difficult to check in utility units may be easier to check as a shape restriction on expenditure."
+    ]
+  },
+  "3.E.10": {
+    "title": "Transfer behavior between ordinary and compensated demand",
+    "steps": [
+      {
+        "label": "From ordinary demand to the compensated law",
+        "body": [
+          "Let \\(h=h(p,\\bar u)\\) and \\(h'=h(p',\\bar u)\\) be single-valued as in the proposition. By the dual identities and the ordinary budget equation, \\(p\\cdot h=e(p,\\bar u)\\) and \\(p'\\cdot h'=e(p',\\bar u)\\). Since \\(h'\\) attains \\(\\bar u\\), if \\(p\\cdot h'<e(p,\\bar u)\\) then indirect utility at that smaller expense would reach \\(\\bar u\\), contradicting its strict wealth monotonicity and the inversion identity. Thus \\(p\\cdot h\\le p\\cdot h'\\). Switching the prices gives \\(p'\\cdot h'\\le p'\\cdot h\\). Adding yields \\((p'-p)\\cdot(h'-h)\\le0\\)."
+        ]
+      },
+      {
+        "label": "From compensated to ordinary demand",
+        "body": [
+          "Write \\(x(p,w)=h(p,v(p,w))\\). Degree-zero homogeneity follows from homogeneity of \\(h\\) in prices and of \\(v\\) in \\((p,w)\\). All such compensated choices have cost \\(e(p,v(p,w))=w\\). Convexity or uniqueness transfers directly from the compensated set at that utility target."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Match the ordinary and compensated choices at the same utility"
+      ],
+      [
+        "Compare each compensated bundle at both prices"
+      ],
+      [
+        "Add the cost inequalities to get the demand law"
+      ],
+      [
+        "Use the reverse dual identity for ordinary demand properties"
+      ]
+    ],
+    "meaning": [
+      "Hicksian demand holds living standards fixed, which permits a direction-of-substitution test. Ordinary demand adds the wealth mapping needed to buy that living standard."
+    ]
+  },
+  "3.F.1": {
+    "title": "Recover a closed convex set from half-spaces",
+    "steps": [
+      {
+        "body": [
+          "The set \\(K\\) lies in every half-space that contains it. If \\(x\\notin K\\) and \\(K\\) is nonempty, let \\(y\\) be the closest point of \\(K\\) to \\(x\\), which exists by closedness and restriction to a sufficiently large ball. Convexity gives \\((x-y)\\cdot(z-y)\\le0\\) for every \\(z\\in K\\), by differentiating squared distance toward \\(z\\) at \\(y\\). The resulting closed half-space contains \\(K\\) and excludes \\(x\\), since \\((x-y)\\cdot(x-y)>0\\). Thus every point outside \\(K\\) is excluded by at least one containing half-space. The empty case follows from intersecting all half-spaces."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Take any point outside the closed convex set"
+      ],
+      [
+        "Project it to the closest feasible point"
+      ],
+      [
+        "Use the projection direction as a separating normal"
+      ],
+      [
+        "The collection of all supporting bounds recovers the set"
+      ]
+    ],
+    "meaning": [
+      "Dual price bounds can encode an entire convex opportunity set. A suitably chosen price direction exposes any bundle that the set cannot deliver."
+    ]
+  },
+  "3.F.2": {
+    "title": "A nonconvex gap can escape all linear separation",
+    "steps": [
+      {
+        "body": [
+          "Take \\(K=\\{(0,0),(2,0)\\}\\). Its midpoint \\((1,0)\\) belongs to every half-space containing both endpoints. More generally, if \\(K\\) is nonconvex there are \\(a,b\\in K\\) and \\(t\\in(0,1)\\) with \\(x=ta+(1-t)b\\notin K\\). Any containing half-space is convex, so it contains \\(x\\) as well. In particular no such half-space can separate \\(x\\) from \\(K\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Choose two feasible endpoints of a missing segment"
+      ],
+      [
+        "Every linear inequality valid at both endpoints holds at their mixture"
+      ],
+      [
+        "The infeasible midpoint survives all linear bounds"
+      ]
+    ],
+    "meaning": [
+      "Linear prices alone can describe a convexified production or consumption possibility that is unavailable in the original economy. An indivisibility can create such an invisible gap."
+    ]
+  },
+  "3.G.1": {
+    "title": "Derive Shephard’s lemma from Roy’s identity",
+    "steps": [
+      {
+        "body": [
+          "Differentiate \\(v(p,e(p,\\bar u))=\\bar u\\) with respect to \\(p_i\\) at fixed \\(\\bar u\\). This gives \\(v_{p_i}+v_w e_{p_i}=0\\). At differentiability points with \\(v_w>0\\), Roy’s identity gives \\(e_{p_i}=-v_{p_i}/v_w=x_i(p,e(p,\\bar u))=h_i(p,\\bar u)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Hold indirect utility fixed at the target"
+      ],
+      [
+        "Differentiate the inverse relationship"
+      ],
+      [
+        "Apply Roy’s identity to the resulting derivative ratio"
+      ],
+      [
+        "The expenditure gradient is compensated demand"
+      ]
+    ],
+    "meaning": [
+      "The derivative of the cost of maintaining utility is the amount of the good that must be paid for at the compensated optimum."
+    ]
+  },
+  "3.G.2": {
+    "title": "Check the demand duality identities for Cobb–Douglas",
+    "steps": [
+      {
+        "label": "Expenditure and demand",
+        "body": [
+          "Write \\(u(x)=x_1^a x_2^b\\), \\(a+b=1\\), \\(a,b>0\\). Put \\(a_1=a,\\ a_2=b\\) and \\(P=\\prod_i(p_i/a_i)^{a_i}\\). Then \\(e=\\bar u P,\\ h_i=a_i e/p_i,\\ v=w/P,\\ x_i=a_i w/p_i\\). Differentiating \\(e\\) gives \\(e_{p_i}=h_i\\), and differentiating \\(v\\) gives \\(-v_{p_i}/v_w=x_i\\)."
+        ]
+      },
+      {
+        "label": "Substitution",
+        "body": [
+          "At \\(e=w\\), the derivative holding utility fixed is \\(\\partial_{p_j}h_i=w(a_i a_j-\\mathbf1_{i=j}a_i)/(p_i p_j)\\). Differentiating \\(x_i\\) in price and adding \\(x_j\\partial_wx_i\\) gives the same matrix, verifying the Slutsky equation. It is symmetric, has \\(p\\) in its null space, and its quadratic form in \\(d\\) equals \\(-w\\,\\operatorname{Var}_{a_i}(d_i/p_i)\\le0\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use the same price index for direct and inverse demand"
+      ],
+      [
+        "Differentiate expenditure for compensated quantities",
+        "Differentiate indirect utility for ordinary quantities"
+      ],
+      [
+        "Ordinary derivative plus wealth compensation equals the expenditure Hessian"
+      ],
+      [
+        "Its form is a negative weighted variance"
+      ]
+    ],
+    "meaning": [
+      "Cobb–Douglas makes all the dual formulas observable from a single price index. Its compensated demand response only depends on relative price changes, reflected in the variance of those changes."
+    ]
+  },
+  "3.G.3": {
+    "title": "Slutsky effects in the linear expenditure system",
+    "steps": [
+      {
+        "label": "(a) Hicksian demand and expenditure",
+        "body": [
+          "Use subsistence bundle \\(b\\), positive shares \\(a_i\\) summing to one, and \\(P=\\prod_i(p_i/a_i)^{a_i}\\). Since \\(v=(w-p\\cdot b)/P\\), inversion gives \\(e=p\\cdot b+\\bar uP\\) and \\(h_i=b_i+a_i\\bar uP/p_i\\). For a positive target, expenditure is degree one, continuous, nondecreasing and concave in prices, and strictly increasing in the target. Its concavity follows from the weighted geometric mean. Demand is degree zero in prices, unique, and attains the target exactly."
+        ]
+      },
+      {
+        "label": "(b) and (c) Derivative identities",
+        "body": [
+          "The price derivative of \\(e\\) is \\(b_i+\\bar u a_iP/p_i=h_i\\). Write \\(W=w-p\\cdot b\\). In \\(\\partial_{p_j}x_i+x_j\\partial_wx_i\\) the two terms involving \\(b_j\\) cancel, giving \\(S_{ij}=W(a_i a_j-\\mathbf1_{i=j}a_i)/(p_i p_j)\\), the Hicksian derivative at \\(\\bar u=W/P\\)."
+        ]
+      },
+      {
+        "label": "(d) and (e) Sign and rank",
+        "body": [
+          "For \\(W>0\\), diagonal entries equal \\(-W a_i(1-a_i)/p_i^2<0\\). Cross terms are symmetric. The quadratic form is \\(-W\\operatorname{Var}_{a_i}(d_i/p_i)\\), so it is negative semidefinite with kernel exactly the span of \\(p\\). With three goods it has rank two."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Separate subsistence from the discretionary budget"
+      ],
+      [
+        "Invert indirect utility to get expenditure"
+      ],
+      [
+        "Differentiate the cost or apply the Slutsky equation"
+      ],
+      [
+        "The two methods give the same symmetric weighted-variance matrix"
+      ]
+    ],
+    "meaning": [
+      "Subsistence quantities shape ordinary income and price responses but cancel from the compensated derivative except through discretionary wealth. This is useful for distinguishing minimum consumption needs from substitution."
+    ]
+  },
+  "3.G.8": {
+    "title": "Roy’s identity at unit wealth",
+    "steps": [
+      {
+        "body": [
+          "Differentiate \\(v(p,\\lambda w)=v(p,w)+\\log\\lambda\\) in \\(\\lambda\\) at one. This gives \\(w v_w(p,w)=1\\), so \\(v_w(p,1)=1\\). Roy’s identity at \\(w=1\\) reduces to \\(x(p,1)=-\\nabla_p v(p,1)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Use logarithmic scale behavior in wealth"
+      ],
+      [
+        "The wealth derivative equals the reciprocal of wealth"
+      ],
+      [
+        "At unit wealth the denominator in Roy’s identity is one"
+      ]
+    ],
+    "meaning": [
+      "For this utility normalization, observing how indirect utility changes with price suffices to read off unit-budget demands without a separate scale factor."
+    ]
+  },
+  "3.G.9": {
+    "title": "Recover the Slutsky matrix from indirect utility",
+    "steps": [
+      {
+        "body": [
+          "Let \\(g=\\nabla_p v,\\ m=v_w>0,\\ H=D_{pp}^2 v,\\ k=\\nabla_p v_w,\\ a=v_{ww}\\). Roy’s identity gives \\(x=-g/m\\). Differentiate that ratio with respect to prices and wealth and insert the results in \\(S=D_px+D_wx\\,x^\\top\\). This gives \\[S=-\\frac Hm+\\frac{g k^\\top+k g^\\top}{m^2}-\\frac{a\\,g g^\\top}{m^3}.\\] All derivatives are evaluated at the same \\((p,w)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Apply Roy’s identity to recover quantities"
+      ],
+      [
+        "Differentiate the ratio in prices",
+        "Differentiate it in wealth"
+      ],
+      [
+        "Add the wealth adjustment to recover the symmetric form"
+      ]
+    ],
+    "meaning": [
+      "A differentiable indirect utility function contains both ordinary demand and the compensated price response. The formula permits an integrability check directly from a proposed welfare representation."
+    ]
+  },
+  "3.G.10": {
+    "title": "Conditions on a Gorman-form indirect utility",
+    "steps": [
+      {
+        "label": "Scale, monotonicity, and continuity",
+        "body": [
+          "For \\(v(p,w)=a(p)+b(p)w\\) on positive prices and all \\(w>0\\), wealth monotonicity requires \\(b(p)>0\\). Joint degree-zero homogeneity is equivalent to \\(a(tp)=a(p)\\) and \\(b(tp)=b(p)/t\\). Continuity is equivalent to continuity of both coefficients, since they can be recovered from \\(v\\) at two different wealths. Nonincrease in each price for every positive \\(w\\) requires both \\(a\\) and \\(b\\) to be nonincreasing in that price, as seen by letting wealth tend to zero or grow without bound."
+        ]
+      },
+      {
+        "label": "Quasiconvexity",
+        "body": [
+          "For every utility bound \\(\\bar v\\), the positive-wealth hypograph \\(0<w\\le(\\bar v-a(p))/b(p)\\) must be convex. Thus the implied expenditure formula has to be concave in prices on its relevant positive range, with convex price domain for each nonempty sublevel. Together these conditions give the indirect-utility properties in Proposition 3.D.3."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Write the indirect utility as intercept plus wealth slope"
+      ],
+      [
+        "Match common scaling and price monotonicity",
+        "Rewrite every utility sublevel as a price-index hypograph"
+      ],
+      [
+        "Validate the Gorman form using the four indirect-utility conditions"
+      ]
+    ],
+    "meaning": [
+      "Affine dependence on wealth is valuable for aggregation. It still has to fit consistent price responses and an expenditure function with the shape implied by cost minimization."
+    ]
+  },
+  "3.G.11": {
+    "title": "Gorman form implies a linear wealth-expansion path",
+    "steps": [
+      {
+        "body": [
+          "For \\(v=a(p)+b(p)w\\), Roy’s identity gives \\(x(p,w)=-\\nabla_p a(p)/b(p)-w\\,\\nabla_p b(p)/b(p)\\) at differentiability points with \\(b(p)>0\\). At fixed \\(p\\), this is an affine line in wealth for the bundle, and each good’s Engel function is affine. The feasible wealth domain selects a portion of that line."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Differentiate the affine indirect utility"
+      ],
+      [
+        "Divide by the fixed wealth slope"
+      ],
+      [
+        "Demand is an intercept plus a constant marginal spending vector"
+      ]
+    ],
+    "meaning": [
+      "Wealth changes move the consumer along a straight expansion path. The intercept can capture nonproportional initial demands even when marginal demands are constant."
+    ]
+  },
+  "3.G.12": {
+    "title": "Homothetic and quasilinear cases of Gorman form",
+    "steps": [
+      {
+        "label": "Homothetic",
+        "body": [
+          "A homothetic wealth path is a ray, so the demand intercept \\(-\\nabla_p a/b\\) must be zero. On the connected price domain this makes \\(a\\) constant. Conversely \\(a\\) constant gives \\(v-a=b(p)w\\), whose positive-wealth scaling is homothetic for the preferences represented under the standard duality assumptions."
+        ]
+      },
+      {
+        "label": "Quasilinear",
+        "body": [
+          "Normalize the numeraire price \\(p_1=1\\). Its freely adjustable quantity absorbs the marginal dollar, so the remaining demands are wealth-independent. Roy’s identity then gives \\(\\partial_{p_j}b=0\\) for all \\(j\\ne1\\). Combined with degree-minus-one homogeneity, this is \\(b(p)=k/p_1\\) for some \\(k>0\\). In normalized prices the wealth slope is constant, and after an affine utility normalization the indirect utility has the quasilinear form \\(w+\\tilde a(p)\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Start with an affine wealth response"
+      ],
+      [
+        "Homothetic paths set the demand intercept to zero",
+        "Quasilinear paths confine marginal spending to the numeraire"
+      ],
+      [
+        "These cases impose different restrictions on a and b"
+      ]
+    ],
+    "meaning": [
+      "With homothetic tastes, additional wealth scales the whole basket. With an unconstrained quasilinear numeraire, additional wealth changes just that good."
+    ]
+  },
+  "3.G.13": {
+    "title": "Polynomial indirect utility restricts the dimension of expansion paths",
+    "steps": [
+      {
+        "body": [
+          "At fixed \\(p\\), let \\(v=\\sum_{k=0}^n a_k(p)w^k\\). Then \\(\\nabla_p v=\\sum_{k=0}^n \\nabla_p a_k(p)w^k\\). At wealths where \\(v_w>0\\), Roy’s identity makes \\(x\\) this same vector polynomial multiplied by the common scalar \\(-1/v_w\\). It lies in the span of the \\(n+1\\) fixed price-gradient vectors for every such wealth. The dimension can be smaller if these vectors are dependent or \\(L<n+1\\)."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Collect the price gradients of the polynomial coefficients"
+      ],
+      [
+        "Wealth changes only their scalar weights"
+      ],
+      [
+        "Roy’s scalar rescaling preserves their span"
+      ],
+      [
+        "The expansion path has dimension at most n + 1"
+      ]
+    ],
+    "meaning": [
+      "Restricted indirect-utility forms imply low-dimensional expenditure responses across many goods. This gives a testable implication for Engel curves when prices are held fixed."
+    ]
+  },
+  "3.G.18": {
+    "title": "Every compensated substitute graph is connected",
+    "steps": [
+      {
+        "body": [
+          "Draw an undirected edge \\(i\\)--\\(j\\) when \\(S_{ij}\\ge0\\), using symmetry of the Hicksian derivative. If the graph is disconnected, choose a nonempty proper component \\(A\\). Every cross term \\(S_{ij}\\) with \\(i\\in A,j\\notin A\\) is strictly negative. Let \\(z_i=p_i\\) on \\(A\\) and \\(z_i=0\\) elsewhere. Since \\(Sp=0\\), \\[0=z^\\top Sp=z^\\top Sz+\\sum_{i\\in A,\\ j\\notin A} p_i S_{ij}p_j.\\] Positive prices make the cross sum negative, forcing \\(z^\\top Sz>0\\), which violates negative semidefiniteness. Thus there is a path of weak substitutes between any two goods."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Connect pairwise weak substitutes in a graph"
+      ],
+      [
+        "A disconnected component has only negative cross effects"
+      ],
+      [
+        "Slutsky adding up then forces a positive quadratic form"
+      ],
+      [
+        "Negative semidefiniteness implies connectivity"
+      ]
+    ],
+    "meaning": [
+      "Some pairs of goods can be compensated complements. The entire set of goods still cannot split into groups whose every cross-group response is strictly complementary at the same point."
+    ]
+  },
+  "3.H.3": {
+    "title": "Recover indirect utility from minimum expenditure",
+    "steps": [
+      {
+        "body": [
+          "At prices \\(p\\), a target \\(\\bar u\\) is attainable with wealth \\(w\\) exactly if \\(e(p,\\bar u)\\le w\\), under the stated attainment conditions. Hence \\(v(p,w)=\\sup\\{\\bar u:e(p,\\bar u)\\le w\\}\\). With a strictly increasing continuous expenditure function, this is ordinary inversion on its range."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Ask which utility targets fit the observed budget"
+      ],
+      [
+        "Compare each target’s minimum cost with wealth"
+      ],
+      [
+        "Take the largest attainable utility"
+      ]
+    ],
+    "meaning": [
+      "A cost-of-living schedule already encodes the best standard of living that each budget can purchase."
+    ]
+  },
+  "3.H.5": {
+    "title": "Recover expenditure and direct utility",
+    "steps": [
+      {
+        "label": "Recover expenditure",
+        "body": [
+          "For a given target, \\(e(p,\\bar u)=\\inf\\{w:v(p,w)\\ge\\bar u\\}\\), or the unique inverse if the target is attained and indirect utility strictly increases with wealth."
+        ]
+      },
+      {
+        "label": "Recover the contours",
+        "body": [
+          "For each target, construct \\(K_{\\bar u}=\\{x\\ge0:p\\cdot x\\ge e(p,\\bar u)\\text{ for every }p\\gg0\\}\\). Under continuous convex monotone preferences, separation with a nonnegative normal, approximated by strictly positive normals, recovers the upper contour from these bounds. Thus \\(u(x)=\\sup\\{\\bar u:x\\in K_{\\bar u}\\}\\) on the observed utility scale. Equivalently, \\(u(x)=\\inf_{p\\gg0}v(p,p\\cdot x)\\) under those same identification conditions."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Invert indirect utility to obtain expenditure at each target"
+      ],
+      [
+        "Collect positive-price bounds for that target"
+      ],
+      [
+        "Reconstruct its upper contour"
+      ],
+      [
+        "Read the bundle’s utility from its highest contour"
+      ]
+    ],
+    "meaning": [
+      "Observing indirect utility over budgets can identify direct preferences when all contours are exposed by the relevant supporting prices. Unrevealed nonconvexities require additional information."
+    ]
+  },
+  "3.H.6": {
+    "title": "A utility representation for constant expenditure shares",
+    "steps": [
+      {
+        "body": [
+          "Let \\(a_i\\ge0\\), \\(\\sum_i a_i=1\\), and restrict products to positive shares. With \\(u(x)=\\prod_{i:a_i>0}x_i^{a_i}\\), logarithmic first-order conditions give \\(p_ix_i=a_i w\\), with zero spending on zero-share goods. Thus the observed demand is generated by these Cobb–Douglas preferences. At this utility normalization \\(v=w/P(p)\\), where \\(P(p)=\\prod_{i:a_i>0}(p_i/a_i)^{a_i}\\). Inversion gives \\(e(p,\\bar u)=\\bar uP(p)\\). Any increasing renormalization of utility reindexes the expenditure targets accordingly."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Read fixed spending shares from observed demands"
+      ],
+      [
+        "Build the corresponding Cobb–Douglas ranking"
+      ],
+      [
+        "Compute the weighted geometric price index"
+      ],
+      [
+        "Multiply unit cost by the target utility"
+      ]
+    ],
+    "meaning": [
+      "A complete demand system with constant shares can be represented by Cobb–Douglas tastes. The observations identify behavior and the cost of the associated reference basket after choosing a utility scale."
+    ]
+  },
+  "3.H.7": {
+    "title": "Identify the perfect-complements upper contour",
+    "steps": [
+      {
+        "label": "(a) Unit-target expenditure",
+        "body": [
+          "For the equal-quantity demand in 2.F.17, the Slutsky matrix is zero. Therefore \\(D_p h(p,1)=0\\) wherever the compensated demand is expressed through the smooth ordinary demand. Since \\(h((1,\\ldots,1),1)=\\mathbf1\\) at the normalized reference, connected positive prices imply \\(h(p,1)=\\mathbf1\\) everywhere. Hence \\(e(p,1)=\\sum_i p_i\\)."
+        ]
+      },
+      {
+        "label": "(b) Contour",
+        "body": [
+          "The bounds \\(p\\cdot x\\ge\\sum_i p_i\\) for every positive \\(p\\) hold exactly when \\(x_i\\ge1\\) for every \\(i\\), by concentrating the price vector on each coordinate in turn. Under the convex monotone contour identification of this section, this is the upper contour of the unit bundle. The utility index \\(\\min_i x_i\\) realizes it."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Read zero substitution from equal-quantity ordinary demand"
+      ],
+      [
+        "Compensated quantities stay at one of each good"
+      ],
+      [
+        "Price the fixed basket for every positive vector"
+      ],
+      [
+        "The contour requires at least one unit of each good"
+      ]
+    ],
+    "meaning": [
+      "With complements, the cost of preserving welfare is just the price of a fixed bundle. Raising another component cannot make up for having less than one unit of a required good."
+    ]
+  },
+  "3.I.5": {
+    "title": "Quasilinear preferences equate EV and CV",
+    "steps": [
+      {
+        "body": [
+          "With fixed numeraire price one and an unrestricted numeraire as in the definition, write \\(v(p,w)=w+s(p)\\) and \\(e(p,\\bar u)=\\bar u-s(p)\\). Write \\(u^j=w+s(p^j)\\) at the two price vectors. Then \\(\\mathrm{CV}=w-e(p^1,u^0)=s(p^1)-s(p^0)\\) and \\(\\mathrm{EV}=e(p^0,u^1)-w=s(p^1)-s(p^0)\\). The same holds where any numeraire constraint is slack for all the comparisons."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Express indirect utility as wealth plus a price term"
+      ],
+      [
+        "Calculate the wealth adjustment at new prices",
+        "Calculate the equivalent adjustment at old prices"
+      ],
+      [
+        "Both equal the same price-term difference"
+      ]
+    ],
+    "meaning": [
+      "When there are no relevant wealth effects on the nonnumeraire demands, the dollar valuation of a price reform is invariant to the choice of reference price."
+    ]
+  },
+  "3.I.6": {
+    "title": "Aggregate compensating variation and budget-feasible transfers",
+    "steps": [
+      {
+        "body": [
+          "For each person \\(i\\), set \\(u_i^0=v_i(p^0,w_i)\\) and \\(w_i'=e_i(p^1,u_i^0)\\), the wealth needed at the new prices to restore the old utility. Since \\(\\mathrm{CV}_i=w_i-w_i'\\), positive aggregate CV gives \\(\\sum_i w_i'<\\sum_i w_i\\). The dual identity gives \\(v_i(p^1,w_i')=u_i^0\\) for each person. Thus restoring every original utility is feasible under the original total wealth, with a strictly positive residual to allocate."
+        ]
+      }
+    ],
+    "map": [
+      [
+        "Take each household’s original utility as its target"
+      ],
+      [
+        "Compute the income needed at the new prices"
+      ],
+      [
+        "Add the compensation bills"
+      ],
+      [
+        "Positive aggregate CV leaves resources after restoring all utilities"
+      ]
+    ],
+    "meaning": [
+      "The test describes potential compensation. A government still needs a transfer mechanism to turn an aggregate surplus into an improvement for each affected household."
+    ]
+  }
+}

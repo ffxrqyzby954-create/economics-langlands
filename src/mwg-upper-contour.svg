@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 266">
+  <title>Upper contour of u = x₁ − 2x₂</title>
+  <rect x="1" y="1" width="438" height="264" rx="9" fill="#fbfdfb" stroke="#dce3e0"/>
+  <path d="M112 218 360 104V218Z" fill="#dceee2"/>
+  <path d="M50 218H386M50 218V36" stroke="#63706c" stroke-width="1.5" fill="none"/>
+  <path d="M112 218 360 104" stroke="#255f4c" stroke-width="2" fill="none"/>
+  <circle cx="112" cy="218" r="4" fill="#255f4c"/>
+  <g fill="#172e29" font-family="system-ui,sans-serif" font-size="15">
+    <text x="31" y="38">x₂</text>
+    <text x="388" y="224">x₁</text>
+    <text x="93" y="243">(1, 0)</text>
+    <text x="275" y="119">u = 1</text>
+    <text x="219" y="198">u ≥ 1</text>
+  </g>
+</svg>

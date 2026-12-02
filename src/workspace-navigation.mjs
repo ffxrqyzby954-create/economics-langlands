@@ -1,6 +1,7 @@
 import {escapeHTML as e} from './core.mjs';
 
 export const CONJECTURE_TITLE = 'Math Conjecture Solutions for Economics';
+const MWG_TITLE = 'MWG Exercise Solutions';
 const conjectureRoutes = [
   ['math-conjectures', 'Conjectures'],
   ['economic-relevance', 'Economic Relevance'],
@@ -16,7 +17,8 @@ export const SPACES = [
       ['literature', 'Compare Papers & Tools', 'Import papers and compare their tools, assumptions, and scope.'],
       ['discovery', 'Theorem Transfer', 'Map objects across models and record what must be proved for the result to carry over.'],
       ['theorems', 'Theorem Library', 'Find results, their mathematical mechanisms, and citations.'],
-      ['brainstorm', 'Research Canvas', 'Connect papers, tools, and questions to develop a research idea.']
+      ['brainstorm', 'Research Canvas', 'Connect papers, tools, and questions to develop a research idea.'],
+      ['mwg-exercises', MWG_TITLE, 'Study the exercises with AI solutions, proof maps, and economic interpretations.']
     ],
     secondary: [
       ['atlas', 'Research Atlas', 'Browse research records and their dependencies.'],
@@ -106,6 +108,9 @@ export function renderDiscover(main, ctx) {
           ${routeLink('economic-relevance', 'Economic Relevance')}
         </nav>
       </div>
+      <a class="home-topic home-topic-row" href="#mwg-exercises" data-route="mwg-exercises">
+        <strong>${e(MWG_TITLE)}</strong>
+      </a>
     </section>
     <footer class="home-footer"><span>Economics Langlands</span><span>v${e(ctx.release)}</span></footer>`;
 }
