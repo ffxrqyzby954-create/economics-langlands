@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-01T11:55:37Z",
+  "updatedAt": "2026-12-02T08:52:22Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -16579,6 +16579,182 @@
       "lastSeenAt": "2026-11-30T16:42:32Z"
     },
     {
+      "id": "doi:10.2139/ssrn.7773940",
+      "doi": "10.2139/ssrn.7773940",
+      "title": "The Transmission of Euro Area Monetary Policy Shocks in the Belgian Firm-to-Firm Production Network",
+      "authors": [
+        "Emmanuel Dhyne",
+        "Glenn Magerman",
+        "Alberto Palazzolo"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7773940",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7773940",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7773519",
+      "doi": "10.2139/ssrn.7773519",
+      "title": "Funnel-Aware Policy Learning for Online Experiments",
+      "authors": [
+        "Haozhe XU",
+        "Kan Xu"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7773519",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7773519",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7772659",
+      "doi": "10.2139/ssrn.7772659",
+      "title": "Regulation without Borders: The Economics of Extraterritorial Supply-Chain Regulation in Developing Countries",
+      "authors": [
+        "Samuel Chang",
+        "Hans Bonde Christensen"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7772659",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7772659",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "investors"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7772301",
+      "doi": "10.2139/ssrn.7772301",
+      "title": "Why Boulder Isn't Baltimore: Amenities, Crime Thresholds, and the Local Effects of Crime Policy",
+      "authors": [
+        "Philip E. Graves"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7772301",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7772301",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economies",
+        "wages"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7771720",
+      "doi": "10.2139/ssrn.7771720",
+      "title": "Unequal Connections: Friendship Networks and Racial Labor Market Gaps",
+      "authors": [
+        "Effrosyni Adamopoulou",
+        "Tristany Armangué-Jubert",
+        "Nezih Guner",
+        "Alessandro Ruggieri"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7771720",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7771720",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "labor market",
+        "wage",
+        "wages"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7771659",
+      "doi": "10.2139/ssrn.7771659",
+      "title": "Translating Corporate Climate Disclosure Into Contractual Accountability For Urban Heat Adaptation Doctrinal Limits And Procurement Design In Singapore",
+      "authors": [
+        "Albert Tan"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7771659",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7771659",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "financial",
+        "investors"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.7761220",
       "doi": "10.2139/ssrn.7761220",
       "title": "Market Power, Technological Change, and the Post-Pandemic Labor Share Decline",
@@ -16606,7 +16782,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7758640",
@@ -16634,7 +16810,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7757521",
@@ -16670,7 +16846,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7757499",
@@ -16708,7 +16884,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7756323",
@@ -16742,7 +16918,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754225",
@@ -16772,7 +16948,403 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7753282",
+      "doi": "10.2139/ssrn.7753282",
+      "title": "A Forefront Framework for Sustainable Aquaponics Modelingand Design",
+      "authors": [
+        "Alexey Mikhaylov",
+        "Mir Sayed Shah Danish",
+        "Tomonobu Senjyu Senjyu",
+        "Najib Rahman Sabory",
+        "Mahdi Khosravy",
+        "Maria Luisa Grilli",
+        "Hemayatullah Majidi"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7753282",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7753282",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7736961",
+      "doi": "10.2139/ssrn.7736961",
+      "title": "Demographic Economics, Intergenerational Human Capital, and Sustainable Urban-Social Development: A Khánh Coefficient (κ HUM ) and TKQE Framework for Long-Run Vitality",
+      "authors": [
+        "Kim Khanh Nguyen"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7736961",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7736961",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "economies",
+        "economy"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7736678",
+      "doi": "10.2139/ssrn.7736678",
+      "title": "Endogenous Market Segmentation in Entrepreneurial Finance: Downside Risk, Dilution, and the Choice between Debt and Equity",
+      "authors": [
+        "Joo-Heon Lee"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7736678",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7736678",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance",
+        "investor"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7735462",
+      "doi": "10.2139/ssrn.7735462",
+      "title": "Green Finance and Job Creation: Analyzing Employment Effects in China's Manufacturing Industry Within Green Finance Innovation and Reform Pilot Zones",
+      "authors": [
+        "Bowen Fu",
+        "Yixiang Zhang",
+        "Sholeh A. Maani",
+        "Le Wen"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7735462",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7735462",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics",
+        "Labor and development economics",
+        "Econometrics and causal inference"
+      ],
+      "matchedKeywords": [
+        "difference-in-differences",
+        "economic",
+        "employment",
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734980",
+      "doi": "10.2139/ssrn.7734980",
+      "title": "Global Inequalities in the Consumption of Labor Time",
+      "authors": [
+        "Yannick Oswald",
+        "Julia  K. Steinberger",
+        "Victor Cannilla",
+        "Suryadeepto Nag"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734980",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734980",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "banking",
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734943",
+      "doi": "10.2139/ssrn.7734943",
+      "title": "Climate Finance, Firm-Level Climate Exposure, Corporate Disclosure, and Economic Consequences: An Integrated Review and Future Research Agenda",
+      "authors": [
+        "Quynh Nga Le",
+        "Ngoc Mai"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734943",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734943",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics",
+        "Econometrics and causal inference"
+      ],
+      "matchedKeywords": [
+        "causal identification",
+        "economic",
+        "economics",
+        "finance",
+        "financial",
+        "investor"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734942",
+      "doi": "10.2139/ssrn.7734942",
+      "title": "Amortized Inference for Correlated Discrete Choice Models via Equivariant Neural Networks",
+      "authors": [
+        "Easton Huch",
+        "Michael P. Keane"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734942",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734942",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734919",
+      "doi": "10.2139/ssrn.7734919",
+      "title": "Privacy-preserving AI in Finance: Federated Learning, Secure Computation, and GDPR Compliance for Fraud Detection and Credit Scoring",
+      "authors": [
+        "Ashiqur Rahman",
+        "Farhana Afroz"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734919",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734919",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "banking",
+        "finance",
+        "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734220",
+      "doi": "10.2139/ssrn.7734220",
+      "title": "Sharpe Ratio Inference after Machine Learning",
+      "authors": [
+        "Sander Barendse",
+        "Ming Cheng"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734220",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734220",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "asset pricing",
+        "economic",
+        "portfolio"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734124",
+      "doi": "10.2139/ssrn.7734124",
+      "title": "The Labor Theory of Value as a Historical Category: The Contemporary Crisis of Value Didgeridoo",
+      "authors": [
+        "Didgeridoo ."
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734124",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734124",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "wage"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7734020",
+      "doi": "10.2139/ssrn.7734020",
+      "title": "Youth as Active Partners in Government: Involving Youth in Policy and Decision-Making",
+      "authors": [
+        "Amy Leman"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734020",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7734020",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "poverty"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7733662",
+      "doi": "10.2139/ssrn.7733662",
+      "title": "C-PACE Financing and Policy Structures in Wayne County",
+      "authors": [
+        "David Criss",
+        "Caroline Adamczyk"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7733662",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7733662",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7733602",
+      "doi": "10.2139/ssrn.7733602",
+      "title": "\"Are We Just Going to Sit Back and Wait for 'Regulatory Roller \"Are We Just Going to Sit Back and Wait for 'Regulatory Roller Coasters' to Derail? Balancing Public Policy vs. FET Violations in Coasters' to Derail? Balancing Public Policy vs. FET Violations in Investment-Arbitration\" Investment-Arbitration\"",
+      "authors": [
+        "Gilberto A. Guerrero-Rocca"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7733602",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7733602",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "investors",
+        "public policy"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7733463",
@@ -16800,7 +17372,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7733439",
@@ -16831,7 +17403,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7733258",
@@ -16860,7 +17432,39 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7733219",
+      "doi": "10.2139/ssrn.7733219",
+      "title": "Does Government Effectiveness Condition the Climate Finance - Resilience and Growth Nexus? Threshold And Smooth-transition Evidence from Sub-Saharan Africa",
+      "authors": [
+        "Etienne  Bienvenu Akono",
+        "Vatis Christian Kemezang",
+        "Boris Cédrick Onana",
+        "Faustin Lontio"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7733219",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7733219",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7732978",
@@ -16887,7 +17491,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7732803",
@@ -16914,7 +17518,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7732159",
@@ -16941,7 +17545,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7732141",
@@ -16971,7 +17575,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7731940",
@@ -16998,7 +17602,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7731939",
@@ -17029,7 +17633,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7731222",
@@ -17061,7 +17665,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7731158",
@@ -17092,7 +17696,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730960",
@@ -17119,7 +17723,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730879",
@@ -17151,7 +17755,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730460",
@@ -17181,7 +17785,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730439",
@@ -17210,7 +17814,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730362",
@@ -17238,7 +17842,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730318",
@@ -17268,7 +17872,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730208",
@@ -17298,7 +17902,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730202",
@@ -17330,7 +17934,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730159",
@@ -17362,7 +17966,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730138",
@@ -17395,7 +17999,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7730069",
@@ -17422,7 +18026,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729898",
@@ -17449,7 +18053,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729500",
@@ -17477,7 +18081,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729482",
@@ -17508,7 +18112,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729479",
@@ -17537,7 +18141,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729418",
@@ -17566,7 +18170,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729159",
@@ -17594,7 +18198,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729062",
@@ -17621,7 +18225,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7729004",
@@ -17649,7 +18253,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7728878",
@@ -17680,7 +18284,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7728861",
@@ -17712,7 +18316,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7722998",
@@ -17741,7 +18345,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7681381",
@@ -17770,7 +18374,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T16:30:25Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7085560",
@@ -17797,7 +18401,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.7075578",
@@ -17827,7 +18431,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.6999758",
@@ -17854,7 +18458,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.6542838",
@@ -17881,7 +18485,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.6398378",
@@ -17912,7 +18516,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.6289419",
@@ -17939,7 +18543,68 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.6137726",
+      "doi": "10.2139/ssrn.6137726",
+      "title": "When AI Teaches Economics: How Dataset Constraints and Prompts Shape Pedagogical Quality",
+      "authors": [
+        "Shubham Upreti",
+        "Lucas Barroso"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.6137726",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.6137726",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Microeconomics and market design"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "microeconomics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2980600",
+      "doi": "10.2139/ssrn.2980600",
+      "title": "Ambiguity, Risk, and Payout Policy",
+      "authors": [
+        "Richard Herron",
+        "Yud Izhakian"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2980600",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2980600",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "investors"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.6251138",
@@ -17993,67 +18658,6 @@
       "matchedKeywords": [
         "macroeconomic",
         "monetary"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.6137726",
-      "doi": "10.2139/ssrn.6137726",
-      "title": "When AI Teaches Economics: How Dataset Constraints and Prompts Shape Pedagogical Quality",
-      "authors": [
-        "Shubham Upreti",
-        "Lucas Barroso"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.6137726",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.6137726",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Microeconomics and market design"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "economics",
-        "microeconomics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.2980600",
-      "doi": "10.2139/ssrn.2980600",
-      "title": "Ambiguity, Risk, and Payout Policy",
-      "authors": [
-        "Richard Herron",
-        "Yud Izhakian"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2980600",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2980600",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "investors"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
@@ -53185,7 +53789,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.5744304",
@@ -53212,37 +53816,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5686848",
-      "doi": "10.2139/ssrn.5686848",
-      "title": "Geopolitics Meets Monetary Policy: Decoding Their Impact on Cross-Border Bank Lending",
-      "authors": [
-        "Swapan-Kumar Pradhan",
-        "Viktors Stebunovs",
-        "Előd Takáts",
-        "Judit Temesvary"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5686848",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5686848",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "monetary"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.5622130",
@@ -53272,6 +53846,362 @@
         "economic",
         "finance",
         "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5576244",
+      "doi": "10.2139/ssrn.5576244",
+      "title": "Fuzzy Clustering of EU Countries within the Doughnut Economics Framework: Social and Environmental Boundaries",
+      "authors": [
+        "Cihan Çalıkoğlu",
+        "Aleksandra Łuczak",
+        "Ivana Rašić Bakarić"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5576244",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5576244",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5506681",
+      "doi": "10.2139/ssrn.5506681",
+      "title": "Beyond Camps and Communities: The Economics of Refugee Relocation in Bangladesh",
+      "authors": [
+        "Sandra Rozo",
+        "Maria  Jose Urbina",
+        "Christina Wieser"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5506681",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5506681",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5433809",
+      "doi": "10.2139/ssrn.5433809",
+      "title": "Heterogeneous impacts of digital economy on tourism: a causal forest analysis from China",
+      "authors": [
+        "Dingyi Chang",
+        "Yanni Yu",
+        "Yantuan Yu",
+        "Xuhui Huang"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5433809",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5433809",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economy"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5383859",
+      "doi": "10.2139/ssrn.5383859",
+      "title": "Monetary policy in the Euro Area, when Phillips curves ... are curves",
+      "authors": [
+        "Guido Ascari",
+        "Alexandre Carrier",
+        "Emanuel Gasteiger",
+        "Alex Grimaud",
+        "Gauthier Vermandel"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5383859",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5383859",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5287147",
+      "doi": "10.2139/ssrn.5287147",
+      "title": "PUBLIC FINANCE AND POLICY EFFECTIVENESS A REVIEW OF PARTICIPATORY BUDGETING IN LOCAL GOVERNANCE SYSTEMS",
+      "authors": [
+        "Sazzad Islam"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5287147",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5287147",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance",
+        "fiscal"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5284759",
+      "doi": "10.2139/ssrn.5284759",
+      "title": "<p>Who Gains from Higher Education? District-Level Development and Labor Market Inactivity Among Indonesian Young Adults</p> <div> <br> </div>",
+      "authors": [
+        "Indera Ratna Irawati Pattinasarany"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5284759",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5284759",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "employment",
+        "labor market",
+        "poverty"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5232901",
+      "doi": "10.2139/ssrn.5232901",
+      "title": "Dynamics between Energy and Information: Infodynamics and the Economics of Life",
+      "authors": [
+        "Klaus Jaffe"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5232901",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5232901",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5189069",
+      "doi": "10.2139/ssrn.5189069",
+      "title": "Assessing Consistency and Reproducibility in the Outputs of Large Language Models: Evidence Across Diverse Finance and Accounting Tasks",
+      "authors": [
+        "Julian Wang",
+        "Victor Xiaoqi Wang"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5189069",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5189069",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5136551",
+      "doi": "10.2139/ssrn.5136551",
+      "title": "Economics of Virtual Fencing Technology in Arizona",
+      "authors": [
+        "Dari Duval",
+        "Flavie Audoin",
+        "Amber Dalke",
+        "Brandon Mayer",
+        "Andrew Antaya",
+        "Jose H Quintero",
+        "Brett Blum",
+        "Aaron Lien"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5136551",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5136551",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5121025",
+      "doi": "10.2139/ssrn.5121025",
+      "title": "Artificial Intelligence and the Labor Market",
+      "authors": [
+        "Menaka Hampole",
+        "Dimitris Papanikolaou",
+        "Lawrence Schmidt",
+        "Bryan Seegmiller"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5121025",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5121025",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "labor market"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5055677",
+      "doi": "10.2139/ssrn.5055677",
+      "title": "Autonomous AI Agents in Decentralized Finance: Market Dynamics, Application Areas, and Theoretical Implications",
+      "authors": [
+        "Lennart Ante"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5055677",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5055677",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.5686848",
+      "doi": "10.2139/ssrn.5686848",
+      "title": "Geopolitics Meets Monetary Policy: Decoding Their Impact on Cross-Border Bank Lending",
+      "authors": [
+        "Swapan-Kumar Pradhan",
+        "Viktors Stebunovs",
+        "Előd Takáts",
+        "Judit Temesvary"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5686848",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5686848",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "monetary"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
@@ -53314,125 +54244,6 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
-      "id": "doi:10.2139/ssrn.5287147",
-      "doi": "10.2139/ssrn.5287147",
-      "title": "PUBLIC FINANCE AND POLICY EFFECTIVENESS A REVIEW OF PARTICIPATORY BUDGETING IN LOCAL GOVERNANCE SYSTEMS",
-      "authors": [
-        "Sazzad Islam"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5287147",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5287147",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance",
-        "fiscal"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5232901",
-      "doi": "10.2139/ssrn.5232901",
-      "title": "Dynamics between Energy and Information: Infodynamics and the Economics of Life",
-      "authors": [
-        "Klaus Jaffe"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5232901",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5232901",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5189069",
-      "doi": "10.2139/ssrn.5189069",
-      "title": "Assessing Consistency and Reproducibility in the Outputs of Large Language Models: Evidence Across Diverse Finance and Accounting Tasks",
-      "authors": [
-        "Julian Wang",
-        "Victor Xiaoqi Wang"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5189069",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5189069",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5136551",
-      "doi": "10.2139/ssrn.5136551",
-      "title": "Economics of Virtual Fencing Technology in Arizona",
-      "authors": [
-        "Dari Duval",
-        "Flavie Audoin",
-        "Amber Dalke",
-        "Brandon Mayer",
-        "Andrew Antaya",
-        "Jose H Quintero",
-        "Brett Blum",
-        "Aaron Lien"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5136551",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5136551",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.5099775",
       "doi": "10.2139/ssrn.5099775",
       "title": "Can Monetary and Fiscal Policy Reduce CO2 Emissions? Analysis of Regional Country Groups",
@@ -53458,33 +54269,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5055677",
-      "doi": "10.2139/ssrn.5055677",
-      "title": "Autonomous AI Agents in Decentralized Finance: Market Dynamics, Application Areas, and Theoretical Implications",
-      "authors": [
-        "Lennart Ante"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5055677",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5055677",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
@@ -53515,35 +54299,146 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
-      "id": "doi:10.2139/ssrn.4834731",
-      "doi": "10.2139/ssrn.4834731",
-      "title": "Effect of State and Local Sexual Orientation Anti-Discrimination Laws on Labor Market Differentials",
+      "id": "doi:10.2139/ssrn.4991920",
+      "doi": "10.2139/ssrn.4991920",
+      "title": "Strike While the Iron is Hot: Optimal Monetary Policy with a Nonlinear Phillips Curve",
       "authors": [
-        "Scott Delhommer",
-        "Domonkos F. Vamossy"
+        "Peter Karadi",
+        "Anton A. Nakov",
+        "Galo Nuño",
+        "Ernesto Pastén",
+        "Dominik Thaler"
       ],
       "year": 2024,
       "publishedAt": "2024-01-01",
       "sourceId": "ssrn",
       "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.4834731",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4834731",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4991920",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4991920",
       "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "inflation",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4988904",
+      "doi": "10.2139/ssrn.4988904",
+      "title": "High Returns: The Effects of Legalizing Recreational Marijuana on Local Economic Activity and Household Finance",
+      "authors": [
+        "John Manuel Barrios",
+        "Jared N. Jennings",
+        "Jung Min Kim"
+      ],
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4988904",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4988904",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economies",
+        "finance",
+        "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4979579",
+      "doi": "10.2139/ssrn.4979579",
+      "title": "Does a Lack of Trust Boost Populist Political Parties in Europe? Causal Evidence from Three Methodologies",
+      "authors": [
+        "Jessica Di Cocco",
+        "Eugenio Levi",
+        "Rama Dasi Mariani",
+        "Steven Stillman"
+      ],
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4979579",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4979579",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Econometrics and causal inference"
+      ],
+      "matchedKeywords": [
+        "causal identification",
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4929508",
+      "doi": "10.2139/ssrn.4929508",
+      "title": "Productivity Gains and Work Conditions in Coercive Labor Markets: Experimental Evidence from the Bangladesh Brick Sector",
+      "authors": [
+        "Grant Miller",
+        "Debashish Biswas",
+        "Aprajit Mahajan",
+        "Kimberly Singer Babiarz",
+        "Nina Brooks",
+        "Jessica Brunner",
+        "Sania Ashraf",
+        "Jack Shane",
+        "Sameer Maithel",
+        "Shoeb Ahmed",
+        "Moogdho Mazhab",
+        "M. Rofi Uddin",
+        "Mahbubur Rahman",
+        "Stephen Luby"
+      ],
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4929508",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4929508",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
       "domains": [
         "Labor and development economics"
       ],
       "matchedKeywords": [
-        "labor market"
+        "employment",
+        "labor markets",
+        "wages"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4781328",
@@ -53572,7 +54467,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4780128",
@@ -53601,7 +54496,41 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4707807",
+      "doi": "10.2139/ssrn.4707807",
+      "title": "Technological Investment and Accounting: A Demand-Side Perspective on Labor Markets and Enrollments",
+      "authors": [
+        "Henry L. Friedman",
+        "Andrew Sutherland",
+        "Felix Vetter"
+      ],
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4707807",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4707807",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "employment",
+        "finance",
+        "labor markets",
+        "wage",
+        "wages"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4703933",
@@ -53640,6 +54569,34 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4834731",
+      "doi": "10.2139/ssrn.4834731",
+      "title": "Effect of State and Local Sexual Orientation Anti-Discrimination Laws on Labor Market Differentials",
+      "authors": [
+        "Scott Delhommer",
+        "Domonkos F. Vamossy"
+      ],
+      "year": 2024,
+      "publishedAt": "2024-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4834731",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4834731",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "labor market"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
@@ -53668,7 +54625,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4587400",
@@ -53700,7 +54657,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4573610",
@@ -53727,7 +54684,39 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4533252",
+      "doi": "10.2139/ssrn.4533252",
+      "title": "The New Economics of Industrial Policy",
+      "authors": [
+        "Réka Juhász",
+        "Nathaniel Lane",
+        "Dani Rodrik"
+      ],
+      "year": 2023,
+      "publishedAt": "2023-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4533252",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4533252",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Econometrics and causal inference"
+      ],
+      "matchedKeywords": [
+        "causal inference",
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4402329",
@@ -53754,7 +54743,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4368839",
@@ -53788,7 +54777,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4362546",
@@ -53821,7 +54810,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4352569",
@@ -53853,7 +54842,36 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4273989",
+      "doi": "10.2139/ssrn.4273989",
+      "title": "Decentralised Finance and Automated Market Making: Predictable Loss and Optimal Liquidity Provision",
+      "authors": [
+        "Álvaro Cartea",
+        "Fayçal Drissi",
+        "Marcello Monga"
+      ],
+      "year": 2022,
+      "publishedAt": "2022-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4273989",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4273989",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4198209",
@@ -53883,7 +54901,63 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4127658",
+      "doi": "10.2139/ssrn.4127658",
+      "title": "Embedded Supervision: How to Build Regulation into Decentralised Finance",
+      "authors": [
+        "Raphael Auer"
+      ],
+      "year": 2022,
+      "publishedAt": "2022-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4127658",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4127658",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4114442",
+      "doi": "10.2139/ssrn.4114442",
+      "title": "Family Social Norms and Child Labor",
+      "authors": [
+        "Shirit Herz",
+        "Gil S. Epstein"
+      ],
+      "year": 2022,
+      "publishedAt": "2022-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4114442",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4114442",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "labor market",
+        "poverty"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4064528",
@@ -53914,7 +54988,36 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4046264",
+      "doi": "10.2139/ssrn.4046264",
+      "title": "The i-Frame and the s-Frame: How Focusing on Individual-Level Solutions Has Led Behavioral Public Policy Astray",
+      "authors": [
+        "Nick Chater",
+        "George F. Loewenstein"
+      ],
+      "year": 2022,
+      "publishedAt": "2022-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4046264",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4046264",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "public policy",
+        "taxation"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.4021747",
@@ -53944,7 +55047,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.3901736",
@@ -53975,35 +55078,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3899499",
-      "doi": "10.2139/ssrn.3899499",
-      "title": "On the Economic Design of Stablecoins",
-      "authors": [
-        "Christian Catalini",
-        "Alonso de Gortari"
-      ],
-      "year": 2021,
-      "publishedAt": "2021-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3899499",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3899499",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.3879888",
@@ -54028,6 +55103,71 @@
         "economic",
         "economy",
         "public policy"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3771509",
+      "doi": "10.2139/ssrn.3771509",
+      "title": "The Global Alternative Finance Market Benchmarking Report",
+      "authors": [
+        "Tania Ziegler",
+        "Rotem Shneor",
+        "Karsten Wenzlaff",
+        "Britney Wang",
+        "Jaesik Kim",
+        "Felipe Ferri de Camargo Paes",
+        "Krishnamurthy Suresh",
+        "Bryan Zheng Zhang",
+        "Leyla Mammadova",
+        "Nicola Adams"
+      ],
+      "year": 2021,
+      "publishedAt": "2021-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3771509",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3771509",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance",
+        "investors"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3899499",
+      "doi": "10.2139/ssrn.3899499",
+      "title": "On the Economic Design of Stablecoins",
+      "authors": [
+        "Christian Catalini",
+        "Alonso de Gortari"
+      ],
+      "year": 2021,
+      "publishedAt": "2021-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3899499",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3899499",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
@@ -54093,7 +55233,208 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3674707",
+      "doi": "10.2139/ssrn.3674707",
+      "title": "Product Market Competition in Accounting, Finance, and Corporate Governance: A Review of the Literature",
+      "authors": [
+        "Md. Babar",
+        "Ahsan Habib"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3674707",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3674707",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3668963",
+      "doi": "10.2139/ssrn.3668963",
+      "title": "Behavioral Finance: The Second Generation",
+      "authors": [
+        "Meir Statman"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3668963",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3668963",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "asset pricing",
+        "finance",
+        "financial",
+        "portfolio"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3645468",
+      "doi": "10.2139/ssrn.3645468",
+      "title": "Wage Losses and Inequality in Developing Countries: Labor Market and Distributional Consequences of COVID-19 Lockdowns in Turkey",
+      "authors": [
+        "Anil Duman"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3645468",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3645468",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "labor market",
+        "wage"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3570291",
+      "doi": "10.2139/ssrn.3570291",
+      "title": "On the Exchange Rate and Economic Policy Uncertainty Nexus: A Panel VAR Approach for Emerging Markets",
+      "authors": [
+        "Abir Abid",
+        "Christophe Rault"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3570291",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3570291",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3563542",
+      "doi": "10.2139/ssrn.3563542",
+      "title": "Politics and Finance – Disagreement in National Parliaments and Firms’ Cost of Equity Capital",
+      "authors": [
+        "Robert Heigermoser",
+        "Marcel Maier"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3563542",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3563542",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3554512",
+      "doi": "10.2139/ssrn.3554512",
+      "title": "Mechanism Design with Blockchain Enforcement",
+      "authors": [
+        "Hitoshi Matsushima",
+        "Shunya Noda"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3554512",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3554512",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Microeconomics and market design"
+      ],
+      "matchedKeywords": [
+        "mechanism design"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3538696",
+      "doi": "10.2139/ssrn.3538696",
+      "title": "Green Finance: A Mini-Review",
+      "authors": [
+        "Klaithem Al-Sheryani",
+        "Haitham Nobanee"
+      ],
+      "year": 2020,
+      "publishedAt": "2020-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3538696",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3538696",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance",
+        "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.3711777",
@@ -54125,148 +55466,6 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
-      "id": "doi:10.2139/ssrn.3674707",
-      "doi": "10.2139/ssrn.3674707",
-      "title": "Product Market Competition in Accounting, Finance, and Corporate Governance: A Review of the Literature",
-      "authors": [
-        "Md. Babar",
-        "Ahsan Habib"
-      ],
-      "year": 2020,
-      "publishedAt": "2020-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3674707",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3674707",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3645468",
-      "doi": "10.2139/ssrn.3645468",
-      "title": "Wage Losses and Inequality in Developing Countries: Labor Market and Distributional Consequences of COVID-19 Lockdowns in Turkey",
-      "authors": [
-        "Anil Duman"
-      ],
-      "year": 2020,
-      "publishedAt": "2020-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3645468",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3645468",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Labor and development economics"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "labor market",
-        "wage"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3570291",
-      "doi": "10.2139/ssrn.3570291",
-      "title": "On the Exchange Rate and Economic Policy Uncertainty Nexus: A Panel VAR Approach for Emerging Markets",
-      "authors": [
-        "Abir Abid",
-        "Christophe Rault"
-      ],
-      "year": 2020,
-      "publishedAt": "2020-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3570291",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3570291",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3563542",
-      "doi": "10.2139/ssrn.3563542",
-      "title": "Politics and Finance – Disagreement in National Parliaments and Firms’ Cost of Equity Capital",
-      "authors": [
-        "Robert Heigermoser",
-        "Marcel Maier"
-      ],
-      "year": 2020,
-      "publishedAt": "2020-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3563542",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3563542",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3554512",
-      "doi": "10.2139/ssrn.3554512",
-      "title": "Mechanism Design with Blockchain Enforcement",
-      "authors": [
-        "Hitoshi Matsushima",
-        "Shunya Noda"
-      ],
-      "year": 2020,
-      "publishedAt": "2020-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3554512",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3554512",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Microeconomics and market design"
-      ],
-      "matchedKeywords": [
-        "mechanism design"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.3807729",
       "doi": "10.2139/ssrn.3807729",
       "title": "Analysis of Youth Labor Market Trends in Kyrgyzstan",
@@ -54295,7 +55494,119 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3482150",
+      "doi": "10.2139/ssrn.3482150",
+      "title": "The Impact of Artificial Intelligence on the Labor Market",
+      "authors": [
+        "Michael Webb"
+      ],
+      "year": 2019,
+      "publishedAt": "2019-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3482150",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3482150",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "labor market"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3421215",
+      "doi": "10.2139/ssrn.3421215",
+      "title": "Identity in Economics: A Review",
+      "authors": [
+        "Alastair Berg"
+      ],
+      "year": 2019,
+      "publishedAt": "2019-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3421215",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3421215",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3353510",
+      "doi": "10.2139/ssrn.3353510",
+      "title": "Lessons from the Monetary and Fiscal History of Latin America",
+      "authors": [
+        "Carlos Esquivel",
+        "Timothy J. Kehoe",
+        "Juan Pablo Nicolini"
+      ],
+      "year": 2019,
+      "publishedAt": "2019-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3353510",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3353510",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "fiscal",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3315031",
+      "doi": "10.2139/ssrn.3315031",
+      "title": "From a Quantity to an Interest Rate-Based Framework: Multiple Monetary Policy Instruments and Their Effects in China*",
+      "authors": [
+        "Soyoung Kim",
+        "Hongyi Chen"
+      ],
+      "year": 2019,
+      "publishedAt": "2019-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3315031",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3315031",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.3472218",
@@ -54353,63 +55664,6 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
-      "id": "doi:10.2139/ssrn.3421215",
-      "doi": "10.2139/ssrn.3421215",
-      "title": "Identity in Economics: A Review",
-      "authors": [
-        "Alastair Berg"
-      ],
-      "year": 2019,
-      "publishedAt": "2019-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3421215",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3421215",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3353510",
-      "doi": "10.2139/ssrn.3353510",
-      "title": "Lessons from the Monetary and Fiscal History of Latin America",
-      "authors": [
-        "Carlos Esquivel",
-        "Timothy J. Kehoe",
-        "Juan Pablo Nicolini"
-      ],
-      "year": 2019,
-      "publishedAt": "2019-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3353510",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3353510",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "fiscal",
-        "monetary"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.3344899",
       "doi": "10.2139/ssrn.3344899",
       "title": "The Unintended Consequences of Regulation: Evidence from China’s Interbank Market",
@@ -54433,34 +55687,6 @@
         "economics",
         "finance",
         "financial"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.3315031",
-      "doi": "10.2139/ssrn.3315031",
-      "title": "From a Quantity to an Interest Rate-Based Framework: Multiple Monetary Policy Instruments and Their Effects in China*",
-      "authors": [
-        "Soyoung Kim",
-        "Hongyi Chen"
-      ],
-      "year": 2019,
-      "publishedAt": "2019-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3315031",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3315031",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "monetary"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
@@ -54495,7 +55721,34 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.3152803",
+      "doi": "10.2139/ssrn.3152803",
+      "title": "Incentive Mechanism and Economic Model of Blockchain Based Cryptocurrencies",
+      "authors": [
+        "Engin Iyidogan"
+      ],
+      "year": 2018,
+      "publishedAt": "2018-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3152803",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3152803",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-11-30T18:04:36Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.3180720",
@@ -54566,33 +55819,6 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
-      "id": "doi:10.2139/ssrn.3152803",
-      "doi": "10.2139/ssrn.3152803",
-      "title": "Incentive Mechanism and Economic Model of Blockchain Based Cryptocurrencies",
-      "authors": [
-        "Engin Iyidogan"
-      ],
-      "year": 2018,
-      "publishedAt": "2018-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.3152803",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3152803",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.3125351",
       "doi": "10.2139/ssrn.3125351",
       "title": "A Framework for Sustainable Finance",
@@ -54650,6 +55876,37 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
+      "id": "doi:10.2139/ssrn.3068214",
+      "doi": "10.2139/ssrn.3068214",
+      "title": "Nature and Scope of Economics",
+      "authors": [
+        "Amaka Gertrude Metu"
+      ],
+      "year": 2017,
+      "publishedAt": "2017-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.3068214",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.3068214",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "economies",
+        "poverty"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.3018993",
       "doi": "10.2139/ssrn.3018993",
       "title": "Waiting for Certainty: The Effect of the Economic Policy Uncertainty on Corporate Social Responsibility",
@@ -54676,7 +55933,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2997253",
@@ -54705,7 +55962,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2989237",
@@ -54794,6 +56051,145 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
+      "id": "doi:10.2139/ssrn.2842160",
+      "doi": "10.2139/ssrn.2842160",
+      "title": "Islamic Finance for SMES",
+      "authors": [
+        "Hussein Elasrag"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2842160",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2842160",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2815066",
+      "doi": "10.2139/ssrn.2815066",
+      "title": "Equilibrium Corporate Finance",
+      "authors": [
+        "Alberto Bisin"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2815066",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2815066",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2793021",
+      "doi": "10.2139/ssrn.2793021",
+      "title": "The New Economics of Multi-Sided Platforms: A Guide to the Vocabulary",
+      "authors": [
+        "David S. Evans",
+        "Richard Schmalensee"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2793021",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2793021",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2785244",
+      "doi": "10.2139/ssrn.2785244",
+      "title": "Do Monetary Indicators (Still) Predict Euro Area Inflation?",
+      "authors": [
+        "Boris Hofmann"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2785244",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2785244",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "inflation",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2737842",
+      "doi": "10.2139/ssrn.2737842",
+      "title": "Female Labor Force Participation in Asia: Indonesia Country Study",
+      "authors": [
+        "Simone Schaner",
+        "Smita Das"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2737842",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2737842",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "employment",
+        "wage"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.2874598",
       "doi": "10.2139/ssrn.2874598",
       "title": "Some Simple Economics of the Blockchain",
@@ -54819,33 +56215,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.2842160",
-      "doi": "10.2139/ssrn.2842160",
-      "title": "Islamic Finance for SMES",
-      "authors": [
-        "Hussein Elasrag"
-      ],
-      "year": 2016,
-      "publishedAt": "2016-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2842160",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2842160",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
@@ -54882,90 +56251,6 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
-      "id": "doi:10.2139/ssrn.2815066",
-      "doi": "10.2139/ssrn.2815066",
-      "title": "Equilibrium Corporate Finance",
-      "authors": [
-        "Alberto Bisin"
-      ],
-      "year": 2016,
-      "publishedAt": "2016-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2815066",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2815066",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.2793021",
-      "doi": "10.2139/ssrn.2793021",
-      "title": "The New Economics of Multi-Sided Platforms: A Guide to the Vocabulary",
-      "authors": [
-        "David S. Evans",
-        "Richard Schmalensee"
-      ],
-      "year": 2016,
-      "publishedAt": "2016-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2793021",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2793021",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.2737842",
-      "doi": "10.2139/ssrn.2737842",
-      "title": "Female Labor Force Participation in Asia: Indonesia Country Study",
-      "authors": [
-        "Simone Schaner",
-        "Smita Das"
-      ],
-      "year": 2016,
-      "publishedAt": "2016-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2737842",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2737842",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Labor and development economics"
-      ],
-      "matchedKeywords": [
-        "employment",
-        "wage"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.2652587",
       "doi": "10.2139/ssrn.2652587",
       "title": "Historical Traumas and the Roots of Political Distrust: Political Inference from the Great Chinese Famine",
@@ -54991,7 +56276,7 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2646618",
@@ -55024,7 +56309,37 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2505989",
+      "doi": "10.2139/ssrn.2505989",
+      "title": "The Economics of Transboundary River Management",
+      "authors": [
+        "Erik Ansink",
+        "Harold E. D. Houba"
+      ],
+      "year": 2014,
+      "publishedAt": "2014-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2505989",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2505989",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Microeconomics and market design"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "game theory"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2420713",
@@ -55053,7 +56368,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2260671",
@@ -55082,7 +56397,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.2084718",
@@ -55112,7 +56427,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.1948208",
@@ -55146,6 +56461,35 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
+      "id": "doi:10.2139/ssrn.1488110",
+      "doi": "10.2139/ssrn.1488110",
+      "title": "Behavioral Finance: An Introduction",
+      "authors": [
+        "Guido Baltussen"
+      ],
+      "year": 2009,
+      "publishedAt": "2009-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1488110",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1488110",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "finance",
+        "financial",
+        "investors"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.1480301",
       "doi": "10.2139/ssrn.1480301",
       "title": "Arbitration, Bankruptcy, and Public Policy: A Contractarian Analysis",
@@ -55170,7 +56514,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.1431312",
@@ -55200,7 +56544,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.1282068",
@@ -55234,7 +56578,35 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.1102338",
+      "doi": "10.2139/ssrn.1102338",
+      "title": "What are the Effects of Fiscal Policy Shocks? A VAR-based Comparative Analysis",
+      "authors": [
+        "Dario Caldara",
+        "Christophe Kamps"
+      ],
+      "year": 2008,
+      "publishedAt": "2008-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1102338",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1102338",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "fiscal"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.1008227",
@@ -55265,7 +56637,62 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.895950",
+      "doi": "10.2139/ssrn.895950",
+      "title": "New Immigration Policy in Europe",
+      "authors": [
+        "Andrzej Bolesta"
+      ],
+      "year": 2006,
+      "publishedAt": "2006-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.895950",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.895950",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.871523",
+      "doi": "10.2139/ssrn.871523",
+      "title": "Information Aggregation, Strategic Voting, and Institutional Design",
+      "authors": [
+        "Arnaud Costinot",
+        "Navin Kartik"
+      ],
+      "year": 2005,
+      "publishedAt": "2005-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.871523",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.871523",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Microeconomics and market design"
+      ],
+      "matchedKeywords": [
+        "mechanism design"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.760728",
@@ -55293,7 +56720,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.338060",
@@ -55322,7 +56749,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.299431",
@@ -55349,7 +56776,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.285542",
@@ -55378,7 +56805,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "id": "doi:10.2139/ssrn.15108",
@@ -55405,7 +56832,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z"
+      "lastSeenAt": "2026-12-02T08:52:22Z"
     },
     {
       "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid",
@@ -55428,7 +56855,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:f416b775b3b45b0619ac"
     },
     {
@@ -55453,7 +56880,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:f407ef3c248522dd2c8c"
     },
     {
@@ -55477,7 +56904,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:efee31d1634301d0b524"
     },
     {
@@ -55502,7 +56929,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:e2503b71d30983310466"
     },
     {
@@ -55528,7 +56955,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:e1578621e16e9485e267"
     },
     {
@@ -55553,7 +56980,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:e07b94adc6eac9838748"
     },
     {
@@ -55581,7 +57008,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:d627debf3ea5d2a2b57e"
     },
     {
@@ -55606,7 +57033,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:d4fd13aa18cd1427ebba"
     },
     {
@@ -55640,7 +57067,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:c9c7af923bf072121460"
     },
     {
@@ -55667,7 +57094,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:a4d115089c3cff19758c"
     },
     {
@@ -55690,7 +57117,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:a3775fd8070ee70eca5a"
     },
     {
@@ -55717,7 +57144,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:9e62fe292b9599a26121"
     },
     {
@@ -55740,7 +57167,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:8af4903289e4f93ce8d4"
     },
     {
@@ -55769,7 +57196,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:8aaef5853a2aa98aaf18"
     },
     {
@@ -55796,7 +57223,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:89b8dfe8a14330e768cd"
     },
     {
@@ -55826,7 +57253,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:7abd60ace15fd0e49b0d"
     },
     {
@@ -55851,7 +57278,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:7a41823767c6f32541dd"
     },
     {
@@ -55875,7 +57302,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:5e701d12878dc5cb597c"
     },
     {
@@ -55904,7 +57331,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:5a8b22d4631c3c02c651"
     },
     {
@@ -55930,7 +57357,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:4aba270861b816b64e0b"
     },
     {
@@ -55957,7 +57384,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:469f38974df7164aa8f6"
     },
     {
@@ -55986,7 +57413,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:1ab761e5e356dfd8a31c"
     },
     {
@@ -56010,7 +57437,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:1a47d022d4d65f763990"
     },
     {
@@ -56039,7 +57466,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:12fb7a96adc5e217fe64"
     },
     {
@@ -56069,7 +57496,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "id": "url:01d9dd559884432aeb9a"
     },
     {
@@ -56912,7 +58339,7 @@
       ],
       "toolIds": [],
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "authorClaimOnly": true,
       "notGloballyVerified": true
     },
@@ -57088,6 +58515,31 @@
       "toolIds": [],
       "discoveredAt": "2026-11-30T16:45:16Z",
       "lastSeenAt": "2026-11-30T16:45:16Z",
+      "authorClaimOnly": true,
+      "notGloballyVerified": true
+    },
+    {
+      "id": "question:63d1bcab418bc6e8c3aa",
+      "paperId": "doi:10.2139/ssrn.7734919",
+      "sourceId": "ssrn",
+      "title": "Future direction identified by the authors",
+      "statement": "The public abstract identifies future work. Check its precise objects, assumptions, and goals and review subsequent literature.",
+      "status": "author_open_statement",
+      "classification": "explicit_author_question",
+      "origin": "automatic",
+      "reviewStatus": "needs_review",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7734919",
+      "sourceQuote": "Future work should focus on standardized protocols, hybrid privacy models, and auditing frameworks.",
+      "sourceLocation": "Crossref deposited abstract; not full-text review",
+      "evidenceAccess": "official_abstract",
+      "quotedWords": 13,
+      "detectionRule": "future_research",
+      "domains": [
+        "Financial economics"
+      ],
+      "toolIds": [],
+      "discoveredAt": "2026-12-02T08:52:22Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "authorClaimOnly": true,
       "notGloballyVerified": true
     },
@@ -57466,7 +58918,7 @@
       ],
       "toolIds": [],
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-02T08:52:22Z",
       "authorClaimOnly": true,
       "notGloballyVerified": true
     },
@@ -57503,8 +58955,8 @@
       "name": "NBER Working Papers",
       "status": "ok",
       "mode": "native_rss",
-      "checkedAt": "2026-12-01T11:55:37Z",
-      "lastSuccessfulAt": "2026-12-01T11:55:37Z",
+      "checkedAt": "2026-12-02T08:52:22Z",
+      "lastSuccessfulAt": "2026-12-02T08:52:22Z",
       "retrieved": 25,
       "papersSeen": 25,
       "economicsRelevant": 25,
@@ -57522,14 +58974,14 @@
       "name": "SSRN registrations via Crossref",
       "status": "ok",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-01T11:55:37Z",
-      "lastSuccessfulAt": "2026-12-01T11:55:37Z",
-      "retrieved": 208,
-      "papersSeen": 126,
-      "economicsRelevant": 126,
-      "questionsExtracted": 2,
+      "checkedAt": "2026-12-02T08:52:22Z",
+      "lastSuccessfulAt": "2026-12-02T08:52:22Z",
+      "retrieved": 254,
+      "papersSeen": 151,
+      "economicsRelevant": 151,
+      "questionsExtracted": 3,
       "abstractAvailable": true,
-      "abstractAvailableCount": 92,
+      "abstractAvailableCount": 120,
       "endpointsUsed": [
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics",
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=finance",
@@ -57538,15 +58990,15 @@
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=labor%20economics",
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=monetary%20policy"
       ],
-      "message": "Fetched 208 metadata records; retained 126 economics/method candidates; detected 2 author-stated directions requiring review.",
+      "message": "Fetched 254 metadata records; retained 151 economics/method candidates; detected 3 author-stated directions requiring review.",
       "errors": [],
       "queryResultCounts": {
-        "economics": 14,
-        "finance": 28,
-        "mechanism design": 30,
-        "causal inference": 9,
-        "labor economics": 37,
-        "monetary policy": 90
+        "economics": 18,
+        "finance": 33,
+        "mechanism design": 41,
+        "causal inference": 16,
+        "labor economics": 49,
+        "monetary policy": 97
       }
     }
   ],
@@ -57570,13 +59022,13 @@
       "message": "Official endpoint returned HTTP 503; no retry or access workaround attempted."
     }
   ],
-  "lastSuccessfulAt": "2026-12-01T11:55:37Z",
+  "lastSuccessfulAt": "2026-12-02T08:52:22Z",
   "counts": {
-    "papers": 1948,
-    "authorOpenStatements": 36,
-    "autoQuestions": 24,
+    "papers": 1995,
+    "authorOpenStatements": 37,
+    "autoQuestions": 25,
     "curatedQuestions": 12,
-    "metadataOnlyPapers": 634,
+    "metadataOnlyPapers": 642,
     "excludedQuestions": 6
   },
   "exclusions": [
