@@ -78,7 +78,7 @@ jobs:
         run: |
           git add -- data/problem-radar.json
           if ! git diff --cached --quiet -- data/problem-radar.json; then
-            git -c user.name='Economics Langlands Radar' -c user.email='radar@users.noreply.github.com' commit -m 'Refresh official problem radar metadata' -- data/problem-radar.json
+            git -c user.name='Economics Langlands Radar' -c user.email='ffxrqyzby954@gmail.com' commit -m 'Refresh official problem radar metadata' -- data/problem-radar.json
             git push origin HEAD:main
           fi
       - name: Read existing Pages configuration
