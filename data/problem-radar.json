@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-06T19:20:22Z",
+  "updatedAt": "2026-12-07T04:19:52Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -16609,7 +16609,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7782738",
@@ -16641,7 +16641,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7782661",
@@ -16670,7 +16670,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7780878",
@@ -16704,7 +16704,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7779942",
@@ -16733,7 +16733,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7779861",
@@ -16765,7 +16765,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7779762",
@@ -16797,7 +16797,7 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7779100",
@@ -16826,7 +16826,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7779019",
@@ -16855,7 +16855,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7778921",
@@ -16884,7 +16884,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7776402",
@@ -16919,7 +16919,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7776339",
@@ -16951,7 +16951,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7770201",
@@ -16978,7 +16978,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754782",
@@ -17005,7 +17005,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754518",
@@ -17035,7 +17035,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754406",
@@ -17067,7 +17067,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754298",
@@ -17096,7 +17096,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754285",
@@ -17126,7 +17126,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754281",
@@ -17153,7 +17153,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754178",
@@ -17181,7 +17181,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7754162",
@@ -17211,7 +17211,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7753678",
@@ -17241,7 +17241,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7753379",
@@ -17268,7 +17268,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7753324",
@@ -17299,7 +17299,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7753158",
@@ -17328,7 +17328,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7752778",
@@ -17355,7 +17355,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7752659",
@@ -17385,7 +17385,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7752178",
@@ -17414,7 +17414,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7752065",
@@ -17447,7 +17447,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7751338",
@@ -17475,7 +17475,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7751298",
@@ -17504,7 +17504,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7751142",
@@ -17534,7 +17534,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7750460",
@@ -17562,7 +17562,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7750399",
@@ -17591,7 +17591,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7750358",
@@ -17622,7 +17622,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7750141",
@@ -17656,7 +17656,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7750118",
@@ -17683,7 +17683,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7749878",
@@ -17713,7 +17713,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7749819",
@@ -17744,7 +17744,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7749658",
@@ -17774,7 +17774,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7749438",
@@ -17801,7 +17801,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7748738",
@@ -17828,7 +17828,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7748703",
@@ -17856,7 +17856,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7747278",
@@ -17885,7 +17885,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7747241",
@@ -17921,7 +17921,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7746579",
@@ -17950,7 +17950,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7746341",
@@ -17979,7 +17979,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7746241",
@@ -18008,7 +18008,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7745198",
@@ -18035,7 +18035,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7744704",
@@ -18063,7 +18063,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7743679",
@@ -18093,7 +18093,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7743599",
@@ -18121,7 +18121,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7742919",
@@ -18154,7 +18154,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7742918",
@@ -18183,7 +18183,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7742380",
@@ -18211,7 +18211,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741740",
@@ -18239,7 +18239,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741058",
@@ -18268,7 +18268,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741038",
@@ -18299,7 +18299,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741023",
@@ -18329,7 +18329,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741004",
@@ -18360,7 +18360,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7741003",
@@ -18390,7 +18390,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7740638",
@@ -18418,7 +18418,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7740298",
@@ -18452,7 +18452,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7740139",
@@ -18480,7 +18480,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7739618",
@@ -18510,7 +18510,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7739019",
@@ -18537,7 +18537,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7738183",
@@ -18570,7 +18570,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7488118",
@@ -18598,7 +18598,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.6182060",
@@ -18627,7 +18627,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.6163266",
@@ -18658,7 +18658,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.6135666",
@@ -18689,7 +18689,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.6100886",
@@ -18716,7 +18716,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5249827",
@@ -18748,7 +18748,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5163923",
@@ -18777,7 +18777,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3694922",
@@ -18806,7 +18806,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.7775618",
@@ -56482,7 +56482,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5803042",
@@ -56514,7 +56514,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5729790",
@@ -56547,7 +56547,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5627010",
@@ -56576,7 +56576,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5576244",
@@ -56605,7 +56605,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-02T08:52:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5553161",
@@ -56635,7 +56635,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5391497",
@@ -56668,7 +56668,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5350122",
@@ -56697,7 +56697,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5325686",
@@ -56725,7 +56725,7 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5289553",
@@ -56754,7 +56754,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5219933",
@@ -56782,7 +56782,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5148589",
@@ -56813,7 +56813,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5142069",
@@ -56844,7 +56844,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5137049",
@@ -56876,7 +56876,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-02T18:18:19Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5110191",
@@ -56905,7 +56905,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5065151",
@@ -56934,7 +56934,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5403490",
@@ -57472,7 +57472,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5054029",
@@ -57500,7 +57500,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4991920",
@@ -57532,7 +57532,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-02T08:52:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4981287",
@@ -57562,7 +57562,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4963618",
@@ -57590,7 +57590,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4878720",
@@ -57621,7 +57621,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4837372",
@@ -57654,7 +57654,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4751664",
@@ -57682,7 +57682,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4929508",
@@ -58044,7 +58044,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4637366",
@@ -58072,7 +58072,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4605627",
@@ -58100,7 +58100,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4596964",
@@ -58128,7 +58128,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4529739",
@@ -58160,7 +58160,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4452504",
@@ -58187,7 +58187,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4399793",
@@ -58214,7 +58214,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4391863",
@@ -58243,7 +58243,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4326171",
@@ -58270,7 +58270,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4306731",
@@ -58303,7 +58303,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4533252",
@@ -58662,7 +58662,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4211875",
@@ -58692,7 +58692,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4198209",
@@ -58722,7 +58722,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4198146",
@@ -58751,7 +58751,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4108029",
@@ -58784,7 +58784,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4004341",
@@ -58813,7 +58813,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.4114442",
@@ -59043,7 +59043,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3945635",
@@ -59072,7 +59072,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3941630",
@@ -59104,7 +59104,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3874771",
@@ -59131,7 +59131,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3797147",
@@ -59162,7 +59162,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3892588",
@@ -59405,7 +59405,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3714229",
@@ -59436,7 +59436,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3690595",
@@ -59464,7 +59464,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3684447",
@@ -59495,7 +59495,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3597891",
@@ -59525,7 +59525,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3585662",
@@ -59552,7 +59552,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3542654",
@@ -59580,7 +59580,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3538696",
@@ -59874,7 +59874,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3482150",
@@ -59901,7 +59901,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-02T08:52:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3465308",
@@ -59930,7 +59930,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3807729",
@@ -60188,7 +60188,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3168433",
@@ -60216,7 +60216,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3135313",
@@ -60250,7 +60250,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.5242195",
@@ -60630,7 +60630,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3083917",
@@ -60659,7 +60659,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.3043098",
@@ -60694,7 +60694,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2982921",
@@ -60961,7 +60961,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2793021",
@@ -60989,7 +60989,39 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2778581",
+      "doi": "10.2139/ssrn.2778581",
+      "title": "Bank Leverage and Monetary Policy's Risk-Taking Channel: Evidence from the United States",
+      "authors": [
+        "Giovanni Dell'Ariccia",
+        "Luc A. Laeven",
+        "Gustavo Suarez"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2778581",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2778581",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "banking",
+        "financial",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-07T04:19:52Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2763682",
@@ -61017,7 +61049,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-04T11:34:38Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2759464",
@@ -61283,7 +61315,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2669564",
@@ -61311,7 +61343,40 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.2667465",
+      "doi": "10.2139/ssrn.2667465",
+      "title": "Monetary Policy and Bank Risk-Taking: Evidence from Emerging Economies",
+      "authors": [
+        "Bang Nam Jeon",
+        "Ji Wu",
+        "Minghua Chen",
+        "Rui Wang"
+      ],
+      "year": 2015,
+      "publishedAt": "2015-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2667465",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2667465",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "banking",
+        "economies",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-07T04:19:52Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2652587",
@@ -61339,7 +61404,7 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2656646",
@@ -61429,7 +61494,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2504590",
@@ -61461,7 +61526,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2486757",
@@ -61490,7 +61555,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2471547",
@@ -61520,7 +61585,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2505989",
@@ -61612,7 +61677,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2283294",
@@ -61704,7 +61769,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2176855",
@@ -61731,7 +61796,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2160513",
@@ -61762,7 +61827,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.2084718",
@@ -61821,7 +61886,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1738683",
@@ -61849,7 +61914,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1948208",
@@ -61908,7 +61973,7 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-03T22:09:43Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1603367",
@@ -61935,7 +62000,37 @@
       "economicRelevance": "method_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.1574188",
+      "doi": "10.2139/ssrn.1574188",
+      "title": "Does Monetary Policy Affect Bank Risk-Taking?",
+      "authors": [
+        "Yener Altunbas",
+        "Leonardo Gambacorta",
+        "David Marques-Ibanez"
+      ],
+      "year": 2010,
+      "publishedAt": "2010-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1574188",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1574188",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "macroeconomic",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-07T04:19:52Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1561186",
@@ -61964,7 +62059,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1372814",
@@ -61995,7 +62090,40 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.1334132",
+      "doi": "10.2139/ssrn.1334132",
+      "title": "Capital Regulation, Risk-Taking and Monetary Policy: A Missing Link in the Transmission Mechanism?",
+      "authors": [
+        "Claudio E.V. Borio",
+        "Haibin Zhu"
+      ],
+      "year": 2009,
+      "publishedAt": "2009-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1334132",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1334132",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "financial",
+        "macroeconomic",
+        "monetary"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-07T04:19:52Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.1489217",
@@ -62464,7 +62592,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z"
+      "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
       "id": "doi:10.2139/ssrn.15108",
@@ -62514,7 +62642,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:f416b775b3b45b0619ac"
     },
     {
@@ -62539,7 +62667,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:f407ef3c248522dd2c8c"
     },
     {
@@ -62563,7 +62691,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:efee31d1634301d0b524"
     },
     {
@@ -62588,7 +62716,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:e2503b71d30983310466"
     },
     {
@@ -62614,7 +62742,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:e1578621e16e9485e267"
     },
     {
@@ -62639,7 +62767,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:e07b94adc6eac9838748"
     },
     {
@@ -62667,7 +62795,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:d627debf3ea5d2a2b57e"
     },
     {
@@ -62692,7 +62820,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:d4fd13aa18cd1427ebba"
     },
     {
@@ -62726,7 +62854,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:c9c7af923bf072121460"
     },
     {
@@ -62753,7 +62881,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:a4d115089c3cff19758c"
     },
     {
@@ -62776,7 +62904,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:a3775fd8070ee70eca5a"
     },
     {
@@ -62803,7 +62931,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:9e62fe292b9599a26121"
     },
     {
@@ -62826,7 +62954,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:8af4903289e4f93ce8d4"
     },
     {
@@ -62855,7 +62983,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:8aaef5853a2aa98aaf18"
     },
     {
@@ -62882,7 +63010,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:89b8dfe8a14330e768cd"
     },
     {
@@ -62912,7 +63040,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:7abd60ace15fd0e49b0d"
     },
     {
@@ -62937,7 +63065,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:7a41823767c6f32541dd"
     },
     {
@@ -62961,7 +63089,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:5e701d12878dc5cb597c"
     },
     {
@@ -62990,7 +63118,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:5a8b22d4631c3c02c651"
     },
     {
@@ -63016,7 +63144,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:4aba270861b816b64e0b"
     },
     {
@@ -63043,7 +63171,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:469f38974df7164aa8f6"
     },
     {
@@ -63072,7 +63200,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:1ab761e5e356dfd8a31c"
     },
     {
@@ -63096,7 +63224,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:1a47d022d4d65f763990"
     },
     {
@@ -63125,7 +63253,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:12fb7a96adc5e217fe64"
     },
     {
@@ -63155,7 +63283,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-11-30T18:04:36Z",
-      "lastSeenAt": "2026-12-06T19:20:22Z",
+      "lastSeenAt": "2026-12-07T04:19:52Z",
       "id": "url:01d9dd559884432aeb9a"
     },
     {
@@ -64614,8 +64742,8 @@
       "name": "NBER Working Papers",
       "status": "ok",
       "mode": "native_rss",
-      "checkedAt": "2026-12-06T19:20:22Z",
-      "lastSuccessfulAt": "2026-12-06T19:20:22Z",
+      "checkedAt": "2026-12-07T04:19:52Z",
+      "lastSuccessfulAt": "2026-12-07T04:19:52Z",
       "retrieved": 25,
       "papersSeen": 25,
       "economicsRelevant": 25,
@@ -64633,14 +64761,14 @@
       "name": "SSRN registrations via Crossref",
       "status": "ok",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-06T19:20:22Z",
-      "lastSuccessfulAt": "2026-12-06T19:20:22Z",
-      "retrieved": 288,
-      "papersSeen": 159,
-      "economicsRelevant": 159,
+      "checkedAt": "2026-12-07T04:19:52Z",
+      "lastSuccessfulAt": "2026-12-07T04:19:52Z",
+      "retrieved": 292,
+      "papersSeen": 161,
+      "economicsRelevant": 161,
       "questionsExtracted": 0,
       "abstractAvailable": true,
-      "abstractAvailableCount": 125,
+      "abstractAvailableCount": 127,
       "endpointsUsed": [
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics",
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=finance",
@@ -64649,15 +64777,15 @@
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=labor%20economics",
         "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=monetary%20policy"
       ],
-      "message": "Fetched 288 metadata records; retained 159 economics/method candidates; detected 0 author-stated directions requiring review.",
+      "message": "Fetched 292 metadata records; retained 161 economics/method candidates; detected 0 author-stated directions requiring review.",
       "errors": [],
       "queryResultCounts": {
         "economics": 22,
         "finance": 27,
-        "mechanism design": 61,
+        "mechanism design": 65,
         "causal inference": 24,
         "labor economics": 54,
-        "monetary policy": 103
+        "monetary policy": 108
       }
     }
   ],
@@ -64681,9 +64809,9 @@
       "message": "Official endpoint returned HTTP 503; no retry or access workaround attempted."
     }
   ],
-  "lastSuccessfulAt": "2026-12-06T19:20:22Z",
+  "lastSuccessfulAt": "2026-12-07T04:19:52Z",
   "counts": {
-    "papers": 2184,
+    "papers": 2188,
     "authorOpenStatements": 37,
     "autoQuestions": 25,
     "curatedQuestions": 12,
