@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-08T08:18:01Z",
+  "updatedAt": "2026-12-09T07:44:29Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -16956,6 +16956,264 @@
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
+      "id": "doi:10.2139/ssrn.7787962",
+      "doi": "10.2139/ssrn.7787962",
+      "title": "Demand Management or Total State? Keynesian Economics, Gentilean Italian Corporatism, and Their Echoes in Modern China",
+      "authors": [
+        "Grade Park-Whitmore"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7787962",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7787962",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "financial",
+        "fiscal"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7763478",
+      "doi": "10.2139/ssrn.7763478",
+      "title": "The Review of Austrian Economics",
+      "authors": [
+        "Christian Conrad"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7763478",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7763478",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7763179",
+      "doi": "10.2139/ssrn.7763179",
+      "title": "Israel M. Kirzner and Entrepreneurship in the Context of the Economics Theories of Mises and Hayek",
+      "authors": [
+        "Mert Kara"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7763179",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7763179",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7760721",
+      "doi": "10.2139/ssrn.7760721",
+      "title": "Behavioral Economics of Financial Self-Control: Saving and Spending Decisions",
+      "authors": [
+        "Xasan Fayazov"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7760721",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7760721",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7758879",
+      "doi": "10.2139/ssrn.7758879",
+      "title": "Health Economics with Communities: Adapting CBPR for Economic Analysis",
+      "authors": [
+        "Victoria Cholette",
+        "Martha Lara"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7758879",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7758879",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7758641",
+      "doi": "10.2139/ssrn.7758641",
+      "title": "The Simple Economics of Optimal Cheap Talk",
+      "authors": [
+        "Zibo Zhao"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7758641",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7758641",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Microeconomics and market design"
+      ],
+      "matchedKeywords": [
+        "bayesian persuasion",
+        "economics",
+        "economy"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-08T08:18:01Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7757618",
+      "doi": "10.2139/ssrn.7757618",
+      "title": "Lower Fees, Same Prices: The Economics of App Store Commissions",
+      "authors": [
+        "Yosuke Yasuda"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7757618",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7757618",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-08T08:18:01Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7754761",
+      "doi": "10.2139/ssrn.7754761",
+      "title": "Economics of the Future and the Future of Economics A World with Low-or No-labour Production",
+      "authors": [
+        "Abhay Gupta"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7754761",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7754761",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "economy",
+        "macroeconomic"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-08T08:18:01Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7748703",
+      "doi": "10.2139/ssrn.7748703",
+      "title": "International Journal of Energy Economics and Policy",
+      "authors": [
+        "Pavlos Stamatiou"
+      ],
+      "year": 2026,
+      "publishedAt": "2026-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.7748703",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7748703",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-06T04:00:53Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.3386/w34761",
       "doi": "10.3386/w34761",
       "title": "Clientelism: How It Works, Why It Persists and How to Break It",
@@ -17305,36 +17563,6 @@
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
-      "id": "doi:10.2139/ssrn.7758641",
-      "doi": "10.2139/ssrn.7758641",
-      "title": "The Simple Economics of Optimal Cheap Talk",
-      "authors": [
-        "Zibo Zhao"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.7758641",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7758641",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Microeconomics and market design"
-      ],
-      "matchedKeywords": [
-        "bayesian persuasion",
-        "economics",
-        "economy"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-08T08:18:01Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
       "id": "doi:10.2139/ssrn.7758461",
       "doi": "10.2139/ssrn.7758461",
       "title": "Simulation-Based Bayesian Inference of Nonlinear Heterogeneous-Agent Models with Sequential Neural Posterior Estimation",
@@ -17388,33 +17616,6 @@
         "difference-in-differences"
       ],
       "economicRelevance": "method_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-08T08:18:01Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.7757618",
-      "doi": "10.2139/ssrn.7757618",
-      "title": "Lower Fees, Same Prices: The Economics of App Store Commissions",
-      "authors": [
-        "Yosuke Yasuda"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.7757618",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7757618",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-08T08:18:01Z",
       "lastSeenAt": "2026-12-08T08:18:01Z"
@@ -17749,35 +17950,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.7754761",
-      "doi": "10.2139/ssrn.7754761",
-      "title": "Economics of the Future and the Future of Economics A World with Low-or No-labour Production",
-      "authors": [
-        "Abhay Gupta"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.7754761",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7754761",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics",
-        "economy",
-        "macroeconomic"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-08T08:18:01Z",
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
@@ -18684,34 +18856,6 @@
       ],
       "matchedKeywords": [
         "public policy"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.7748703",
-      "doi": "10.2139/ssrn.7748703",
-      "title": "International Journal of Energy Economics and Policy",
-      "authors": [
-        "Pavlos Stamatiou"
-      ],
-      "year": 2026,
-      "publishedAt": "2026-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.7748703",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.7748703",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "economics"
       ],
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
@@ -58417,6 +58561,35 @@
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
+      "id": "doi:10.2139/ssrn.5657431",
+      "doi": "10.2139/ssrn.5657431",
+      "title": "The Self-Organized Criticality Paradigm in Economics & Finance",
+      "authors": [
+        "Jean-Philippe Bouchaud"
+      ],
+      "year": 2025,
+      "publishedAt": "2025-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.5657431",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5657431",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "finance"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-08T08:18:01Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.3386/w33435",
       "doi": "10.3386/w33435",
       "title": "Capital Structure & Firm Outcomes: Evidence from Dividend Recapitalizations in Private Equity",
@@ -58564,35 +58737,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T19:20:22Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.5657431",
-      "doi": "10.2139/ssrn.5657431",
-      "title": "The Self-Organized Criticality Paradigm in Economics & Finance",
-      "authors": [
-        "Jean-Philippe Bouchaud"
-      ],
-      "year": 2025,
-      "publishedAt": "2025-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.5657431",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.5657431",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics",
-        "Financial economics"
-      ],
-      "matchedKeywords": [
-        "economics",
-        "finance"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-08T08:18:01Z",
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
@@ -61917,6 +62061,66 @@
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
+      "id": "doi:10.2139/ssrn.4391863",
+      "doi": "10.2139/ssrn.4391863",
+      "title": "How to Learn and Teach Economics with Large Language Models, Including GPT",
+      "authors": [
+        "Tyler Cowen",
+        "Alexander T. Tabarrok"
+      ],
+      "year": 2023,
+      "publishedAt": "2023-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4391863",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4391863",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-05T04:28:30Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.4335131",
+      "doi": "10.2139/ssrn.4335131",
+      "title": "Impact of Supply Chain Management Practices on Firm Performance in Developing Economics: An Empirical Study from Cote D’Ivoire Agrifood Companies",
+      "authors": [
+        "Alphonse Kadiane",
+        "Guitao Zhang",
+        "Yangyan Shi"
+      ],
+      "year": 2023,
+      "publishedAt": "2023-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.4335131",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4335131",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Financial economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "financial"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.3386/w30903",
       "doi": "10.3386/w30903",
       "title": "Peak-Hour Road Congestion Pricing: Experimental Evidence and Equilibrium Implications",
@@ -62199,35 +62403,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.4391863",
-      "doi": "10.2139/ssrn.4391863",
-      "title": "How to Learn and Teach Economics with Large Language Models, Including GPT",
-      "authors": [
-        "Tyler Cowen",
-        "Alexander T. Tabarrok"
-      ],
-      "year": 2023,
-      "publishedAt": "2023-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.4391863",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.4391863",
-      "classification": "discovered_paper",
-      "abstractAvailable": true,
-      "evidenceAccess": "abstract_examined",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economic",
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-05T04:28:30Z",
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
@@ -67435,6 +67610,34 @@
       "lastSeenAt": "2026-12-01T11:55:37Z"
     },
     {
+      "id": "doi:10.2139/ssrn.2793021",
+      "doi": "10.2139/ssrn.2793021",
+      "title": "The New Economics of Multi-Sided Platforms: A Guide to the Vocabulary",
+      "authors": [
+        "David S. Evans",
+        "Richard Schmalensee"
+      ],
+      "year": 2016,
+      "publishedAt": "2016-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.2793021",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2793021",
+      "classification": "discovered_paper",
+      "abstractAvailable": false,
+      "evidenceAccess": "metadata_only",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-01T11:55:37Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.2805804",
       "doi": "10.2139/ssrn.2805804",
       "title": "Spillover Effects of Pension Funds on Capital Markets: The Mechanism and Preconditions",
@@ -67521,34 +67724,6 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-08T08:18:01Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
-    },
-    {
-      "id": "doi:10.2139/ssrn.2793021",
-      "doi": "10.2139/ssrn.2793021",
-      "title": "The New Economics of Multi-Sided Platforms: A Guide to the Vocabulary",
-      "authors": [
-        "David S. Evans",
-        "Richard Schmalensee"
-      ],
-      "year": 2016,
-      "publishedAt": "2016-01-01",
-      "sourceId": "ssrn",
-      "sourceName": "SSRN (Crossref metadata)",
-      "sourceUrl": "https://doi.org/10.2139/ssrn.2793021",
-      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.2793021",
-      "classification": "discovered_paper",
-      "abstractAvailable": false,
-      "evidenceAccess": "metadata_only",
-      "domains": [
-        "Macroeconomics and public economics"
-      ],
-      "matchedKeywords": [
-        "economics"
-      ],
-      "economicRelevance": "economic_keyword_candidate",
-      "relevanceRuleVersion": "1.0.0",
-      "discoveredAt": "2026-12-01T11:55:37Z",
       "lastSeenAt": "2026-12-08T08:18:01Z"
     },
     {
@@ -67893,7 +68068,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-05T04:28:30Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
+      "lastSeenAt": "2026-12-09T07:44:29Z"
     },
     {
       "id": "doi:10.2139/ssrn.2667465",
@@ -68111,7 +68286,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-06T04:00:53Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
+      "lastSeenAt": "2026-12-09T07:44:29Z"
     },
     {
       "id": "doi:10.2139/ssrn.2516607",
@@ -68139,7 +68314,7 @@
       "economicRelevance": "economic_keyword_candidate",
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-08T08:18:01Z",
-      "lastSeenAt": "2026-12-08T08:18:01Z"
+      "lastSeenAt": "2026-12-09T07:44:29Z"
     },
     {
       "id": "doi:10.2139/ssrn.2486757",
@@ -68534,6 +68709,45 @@
       "lastSeenAt": "2026-12-04T11:34:38Z"
     },
     {
+      "id": "doi:10.2139/ssrn.1890668",
+      "doi": "10.2139/ssrn.1890668",
+      "title": "The Economics of Desertification, Land Degradation, and Drought Toward an Integrated Global Assessment",
+      "authors": [
+        "Ephraim Nkonya",
+        "Nicolas Gerber",
+        "Philipp Baumgartner",
+        "Joachim von Braun",
+        "Alex De Pinto",
+        "Valerie Graw",
+        "Edward Kato",
+        "Julia Kloos",
+        "Teresa Walter"
+      ],
+      "year": 2011,
+      "publishedAt": "2011-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1890668",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1890668",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics",
+        "Labor and development economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics",
+        "economy",
+        "poverty"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.1767414",
       "doi": "10.2139/ssrn.1767414",
       "title": "Floats, Pegs and the Transmission of Fiscal Policy",
@@ -68736,6 +68950,34 @@
       "lastSeenAt": "2026-12-07T04:19:52Z"
     },
     {
+      "id": "doi:10.2139/ssrn.1469367",
+      "doi": "10.2139/ssrn.1469367",
+      "title": "Economics and Management of Competitive Strategy",
+      "authors": [
+        "Daniel F. Spulber"
+      ],
+      "year": 2009,
+      "publishedAt": "2009-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1469367",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1469367",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economic",
+        "economics"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
+    },
+    {
       "id": "doi:10.2139/ssrn.1372814",
       "doi": "10.2139/ssrn.1372814",
       "title": "How Do the Effects of Local Growth on Employment Rates Vary with Initial Labor Market Conditions?",
@@ -68915,6 +69157,34 @@
       "relevanceRuleVersion": "1.0.0",
       "discoveredAt": "2026-12-01T11:55:37Z",
       "lastSeenAt": "2026-12-02T18:22:34Z"
+    },
+    {
+      "id": "doi:10.2139/ssrn.1155194",
+      "doi": "10.2139/ssrn.1155194",
+      "title": "The Theory of Taxation and Public Economics",
+      "authors": [
+        "Louis Kaplow"
+      ],
+      "year": 2008,
+      "publishedAt": "2008-01-01",
+      "sourceId": "ssrn",
+      "sourceName": "SSRN (Crossref metadata)",
+      "sourceUrl": "https://doi.org/10.2139/ssrn.1155194",
+      "metadataUrl": "https://api.crossref.org/works/10.2139%2Fssrn.1155194",
+      "classification": "discovered_paper",
+      "abstractAvailable": true,
+      "evidenceAccess": "abstract_examined",
+      "domains": [
+        "Macroeconomics and public economics"
+      ],
+      "matchedKeywords": [
+        "economics",
+        "taxation"
+      ],
+      "economicRelevance": "economic_keyword_candidate",
+      "relevanceRuleVersion": "1.0.0",
+      "discoveredAt": "2026-12-09T07:44:29Z",
+      "lastSeenAt": "2026-12-09T07:44:29Z"
     },
     {
       "id": "doi:10.2139/ssrn.1314799",
@@ -71388,60 +71658,48 @@
     {
       "id": "nber",
       "name": "NBER Working Papers",
-      "status": "partial",
-      "mode": "metadata_fallback",
-      "checkedAt": "2026-12-08T08:18:01Z",
+      "status": "error",
+      "mode": "native_rss",
+      "checkedAt": "2026-12-09T07:44:29Z",
       "lastSuccessfulAt": "2026-12-08T08:18:01Z",
-      "retrieved": 200,
-      "papersSeen": 200,
-      "economicsRelevant": 200,
+      "retrieved": 0,
+      "papersSeen": 0,
+      "economicsRelevant": 0,
       "questionsExtracted": 0,
       "abstractAvailable": false,
       "abstractAvailableCount": 0,
-      "endpointsUsed": [
-        "https://api.crossref.org/prefixes/10.3386/works"
-      ],
-      "message": "Fetched 200 metadata records; retained 200 economics/method candidates; detected 0 author-stated directions requiring review.",
+      "endpointsUsed": [],
+      "message": "The source could not be refreshed. Previously stored records were retained.",
       "errors": [
-        "Official endpoint returned HTTP 503; no retry or access workaround attempted.",
+        "The read operation timed out",
         "Crossref metadata fallback: The read operation timed out"
       ],
-      "fallbackProvider": "Crossref NBER registrations",
-      "fallbackReason": "Native feed unavailable",
-      "prefixRegistryTotal": 379,
-      "error": "Official endpoint returned HTTP 503; no retry or access workaround attempted.; Crossref metadata fallback: The read operation timed out"
+      "error": "The read operation timed out; Crossref metadata fallback: The read operation timed out"
     },
     {
       "id": "ssrn",
       "name": "SSRN registrations via Crossref",
-      "status": "ok",
+      "status": "partial",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-08T08:18:01Z",
-      "lastSuccessfulAt": "2026-12-08T08:18:01Z",
-      "retrieved": 281,
-      "papersSeen": 154,
-      "economicsRelevant": 154,
-      "questionsExtracted": 1,
+      "checkedAt": "2026-12-09T07:44:29Z",
+      "lastSuccessfulAt": "2026-12-09T07:44:29Z",
+      "retrieved": 19,
+      "papersSeen": 19,
+      "economicsRelevant": 19,
+      "questionsExtracted": 0,
       "abstractAvailable": true,
-      "abstractAvailableCount": 129,
+      "abstractAvailableCount": 15,
       "endpointsUsed": [
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=finance",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=mechanism%20design",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=causal%20inference",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=labor%20economics",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=monetary%20policy"
+        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics"
       ],
-      "message": "Fetched 281 metadata records; retained 154 economics/method candidates; detected 1 author-stated directions requiring review.",
-      "errors": [],
+      "message": "Fetched 19 metadata records; retained 19 economics/method candidates; detected 0 author-stated directions requiring review.",
+      "errors": [
+        "The read operation timed out"
+      ],
       "queryResultCounts": {
-        "economics": 19,
-        "finance": 27,
-        "mechanism design": 69,
-        "causal inference": 28,
-        "labor economics": 48,
-        "monetary policy": 99
-      }
+        "economics": 19
+      },
+      "error": "The read operation timed out"
     }
   ],
   "sourceFailures": [
@@ -71468,11 +71726,23 @@
       "at": "2026-12-08T08:18:01Z",
       "status": "partial",
       "message": "Official endpoint returned HTTP 503; no retry or access workaround attempted.; Crossref metadata fallback: The read operation timed out"
+    },
+    {
+      "sourceId": "nber",
+      "at": "2026-12-09T07:44:29Z",
+      "status": "error",
+      "message": "The read operation timed out; Crossref metadata fallback: The read operation timed out"
+    },
+    {
+      "sourceId": "ssrn",
+      "at": "2026-12-09T07:44:29Z",
+      "status": "partial",
+      "message": "The read operation timed out"
     }
   ],
-  "lastSuccessfulAt": "2026-12-08T08:18:01Z",
+  "lastSuccessfulAt": "2026-12-09T07:44:29Z",
   "counts": {
-    "papers": 2422,
+    "papers": 2431,
     "authorOpenStatements": 38,
     "autoQuestions": 26,
     "curatedQuestions": 12,
