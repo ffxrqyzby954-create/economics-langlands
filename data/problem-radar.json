@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-09T07:44:29Z",
+  "updatedAt": "2026-12-10T11:20:52Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -71660,7 +71660,7 @@
       "name": "NBER Working Papers",
       "status": "error",
       "mode": "native_rss",
-      "checkedAt": "2026-12-09T07:44:29Z",
+      "checkedAt": "2026-12-10T11:20:52Z",
       "lastSuccessfulAt": "2026-12-08T08:18:01Z",
       "retrieved": 0,
       "papersSeen": 0,
@@ -71671,35 +71671,30 @@
       "endpointsUsed": [],
       "message": "The source could not be refreshed. Previously stored records were retained.",
       "errors": [
-        "The read operation timed out",
-        "Crossref metadata fallback: The read operation timed out"
+        "The total network time budget was reached.",
+        "Crossref metadata fallback: The total network time budget was reached."
       ],
-      "error": "The read operation timed out; Crossref metadata fallback: The read operation timed out"
+      "error": "The total network time budget was reached.; Crossref metadata fallback: The total network time budget was reached."
     },
     {
       "id": "ssrn",
       "name": "SSRN registrations via Crossref",
-      "status": "partial",
+      "status": "error",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-09T07:44:29Z",
+      "checkedAt": "2026-12-10T11:20:52Z",
       "lastSuccessfulAt": "2026-12-09T07:44:29Z",
-      "retrieved": 19,
-      "papersSeen": 19,
-      "economicsRelevant": 19,
+      "retrieved": 0,
+      "papersSeen": 0,
+      "economicsRelevant": 0,
       "questionsExtracted": 0,
-      "abstractAvailable": true,
-      "abstractAvailableCount": 15,
-      "endpointsUsed": [
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics"
-      ],
-      "message": "Fetched 19 metadata records; retained 19 economics/method candidates; detected 0 author-stated directions requiring review.",
+      "abstractAvailable": false,
+      "abstractAvailableCount": 0,
+      "endpointsUsed": [],
+      "message": "The source could not be refreshed. Previously stored records were retained.",
       "errors": [
-        "The read operation timed out"
+        "The total network time budget was reached."
       ],
-      "queryResultCounts": {
-        "economics": 19
-      },
-      "error": "The read operation timed out"
+      "error": "The total network time budget was reached."
     }
   ],
   "sourceFailures": [
@@ -71738,6 +71733,18 @@
       "at": "2026-12-09T07:44:29Z",
       "status": "partial",
       "message": "The read operation timed out"
+    },
+    {
+      "sourceId": "nber",
+      "at": "2026-12-10T11:20:52Z",
+      "status": "error",
+      "message": "The total network time budget was reached.; Crossref metadata fallback: The total network time budget was reached."
+    },
+    {
+      "sourceId": "ssrn",
+      "at": "2026-12-10T11:20:52Z",
+      "status": "error",
+      "message": "The total network time budget was reached."
     }
   ],
   "lastSuccessfulAt": "2026-12-09T07:44:29Z",
