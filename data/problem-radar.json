@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-10T11:20:52Z",
+  "updatedAt": "2026-12-11T12:07:26Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -71660,7 +71660,7 @@
       "name": "NBER Working Papers",
       "status": "error",
       "mode": "native_rss",
-      "checkedAt": "2026-12-10T11:20:52Z",
+      "checkedAt": "2026-12-11T12:07:26Z",
       "lastSuccessfulAt": "2026-12-08T08:18:01Z",
       "retrieved": 0,
       "papersSeen": 0,
@@ -71681,7 +71681,7 @@
       "name": "SSRN registrations via Crossref",
       "status": "error",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-10T11:20:52Z",
+      "checkedAt": "2026-12-11T12:07:26Z",
       "lastSuccessfulAt": "2026-12-09T07:44:29Z",
       "retrieved": 0,
       "papersSeen": 0,
@@ -71743,6 +71743,18 @@
     {
       "sourceId": "ssrn",
       "at": "2026-12-10T11:20:52Z",
+      "status": "error",
+      "message": "The total network time budget was reached."
+    },
+    {
+      "sourceId": "nber",
+      "at": "2026-12-11T12:07:26Z",
+      "status": "error",
+      "message": "The total network time budget was reached.; Crossref metadata fallback: The total network time budget was reached."
+    },
+    {
+      "sourceId": "ssrn",
+      "at": "2026-12-11T12:07:26Z",
       "status": "error",
       "message": "The total network time budget was reached."
     }
