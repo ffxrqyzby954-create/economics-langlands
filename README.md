@@ -12,6 +12,25 @@ the completion of a general Economics Langlands correspondence, and no claim of
 an original Blackwell theorem is made. The research records distinguish established
 results, derived observations, implementation work, and open obligations.
 
+## Big Questions in Economics
+
+[Open the five maps](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions) in **Math Conjecture Solutions for Economics**.
+Start with [the equity premium](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions?map=risk),
+[output per worker](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions?map=development),
+[business cycles](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions?map=cycles),
+[wage dispersion](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions?map=wages) or
+[equilibrium selection](https://ffxrqyzby954-create.github.io/economics-langlands/#big-questions?map=coordination).
+Each map identifies the scope of an unresolved economic question and groups selected papers by theme. Switch to **Timeline** for dated summaries. Author names open the source.
+
+Select any node to add a reference, write an idea or consider a mathematical connection.
+The site sends a query to [Left to Solve](https://lefttosolve.com/) only when you run a search.
+No conjecture or assessment is selected for you. A citation, a correction or a note can stand alone.
+Drafts are local to the tab. Download Markdown to keep a copy. **Continue to GitHub** opens an issue draft for review in your account.
+Keep the node identifier in the title so other readers can find your contribution under **Public notes on this node**.
+Public notes are reader contributions. Changes to the curated maps go through repository review.
+
+The dated entries live in [question-maps.mjs](src/question-maps.mjs). Preserve map and node IDs when editing so published links and discussion threads keep working.
+
 ## Research gaps and new tools · v0.6.0
 
 The site is in English. [Research Gaps & New Tools](https://ffxrqyzby954-create.github.io/economics-langlands/#research-gaps) starts with three examples pairing an economic limitation with a mathematical approach and a proposed test. Visitors can draft an idea in the browser, then review and post it as a public GitHub issue.

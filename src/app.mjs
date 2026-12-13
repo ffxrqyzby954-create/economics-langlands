@@ -7,6 +7,7 @@ import {renderTransferLab} from './transfer-lab.mjs';
 import {renderResearchExchange} from './research-exchange.mjs';
 import {renderReserveInformation} from './reserve-information.mjs';
 import {renderResearchGaps} from './research-gaps.mjs';
+import {renderBigQuestions} from './big-questions.mjs';
 import {renderConjectureSubmission} from './conjecture-submissions.mjs';
 import {renderMathConjectures, renderEconomicRelevance} from './conjecture-catalog.mjs';
 import {renderMWGExercises} from './mwg-exercises.mjs';
@@ -75,11 +76,11 @@ function renderMain(){
  const main=document.querySelector('#main-content');updateNavigation();
  if(globalQuery){main.innerHTML=heading('Knowledge search',`Results for “${globalQuery}”`,'Search titles, IDs, types, economic explanations and research status across the versioned knowledge graph.')+`<section class="panel">${table(records.filter(r=>JSON.stringify([r.id,r.title,r.summary,r.type,r.status,r.tags,r.views]).toLowerCase().includes(globalQuery.toLowerCase())))}</section>`+footer();return;}
  const workspaceRenderers={discover:renderDiscover,...Object.fromEntries(SPACES.map(space=>[space.id,(host,ctx)=>renderSpace(host,space.id,ctx)])),about:async(host,ctx)=>{const catalogue=await loadCatalogue();if(host.isConnected)renderAbout(host,{...ctx,catalogue});},radar:renderProblemRadar,literature:renderLiterature,gaps:renderGaps,'research-gaps':renderResearchGaps,theorems:renderTheorems,brainstorm:renderBrainstorm,discovery:renderTransferLab,exchange:renderResearchExchange,'reserve-info':renderReserveInformation,
-  'conjecture-submissions':renderConjectureSubmission,'math-conjectures':renderMathConjectures,'economic-relevance':renderEconomicRelevance,
+  'big-questions':renderBigQuestions,'conjecture-submissions':renderConjectureSubmission,'math-conjectures':renderMathConjectures,'economic-relevance':renderEconomicRelevance,
   'mwg-exercises':renderMWGExercises};
  if(workspaceRenderers[route]||route==='formalize'){
   main.replaceChildren();const host=document.createElement('div');host.className='rw-page';main.append(host);
-  const context={esc:e,notify,download,repo:getRepo(),formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};
+  const context={esc:e,notify,download,repo:getRepo(),pagesUrl:db.project.pagesUrl,formal,icon,release:db.project.release,params:routeParams,navigate:(id,params={})=>switchRoute(id,{params}),math};
   const task=route==='formalize'?loadCatalogue().then(catalogue=>host.isConnected&&renderFormalHub(host,{...context,catalogue})):workspaceRenderers[route](host,context);
   Promise.resolve(task).catch(err=>{if(host.isConnected)host.innerHTML=`<section class="panel"><h2>This page could not load</h2><p>${e(err.message)}</p><button class="button" data-route="discover">Return to home</button></section>`;console.error(err);});
   return;

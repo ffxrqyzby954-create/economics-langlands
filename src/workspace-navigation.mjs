@@ -5,6 +5,7 @@ const MWG_TITLE = 'MWG Exercise Solutions';
 const conjectureRoutes = [
   ['math-conjectures', 'Conjectures'],
   ['economic-relevance', 'Economic Relevance'],
+  ['big-questions', 'Big Questions'],
   ['conjecture-submissions', 'Submit a proof']
 ];
 
@@ -54,6 +55,7 @@ export const SPACES = [
       ['community', 'Contributions & Governance', 'Read the contribution process, credit policy, and review rules.']
     ],
     secondary: [
+      ['big-questions', 'Big Questions', 'Trace five foundational problems through the literature and contribute at any node.'],
       ['math-conjectures', 'Conjectures', 'Search the Left to Solve problem catalog.'],
       ['economic-relevance', 'Economic Relevance', 'See which economic questions selected conjectures could answer.']
     ]
@@ -106,6 +108,7 @@ export function renderDiscover(main, ctx) {
         <nav class="home-topic-links" aria-label="Conjecture catalog">
           ${routeLink('math-conjectures', 'Conjectures')}
           ${routeLink('economic-relevance', 'Economic Relevance')}
+          ${routeLink('big-questions', 'Big Questions')}
         </nav>
       </div>
       <a class="home-topic home-topic-row" href="#mwg-exercises" data-route="mwg-exercises">

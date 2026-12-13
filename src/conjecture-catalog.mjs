@@ -56,7 +56,7 @@ const kindLabels = new Map([
   ['exercise', 'Exercise']
 ]);
 
-function problemURL(id) {
+export function problemURL(id) {
   return upstream + '/p/' + encodeURIComponent(id);
 }
 
