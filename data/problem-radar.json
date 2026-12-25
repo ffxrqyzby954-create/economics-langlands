@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24T03:26:38Z",
+  "updatedAt": "2026-12-25T03:12:31Z",
   "schedule": {
     "cron": "17 23 * * *",
     "timezone": "UTC",
@@ -112520,7 +112520,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:fcbdc8c45a646544d429"
     },
     {
@@ -112544,7 +112544,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:f05c1e84d20357379ec4"
     },
     {
@@ -112572,7 +112572,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:ec155896ee1c7c7a9e27"
     },
     {
@@ -112598,7 +112598,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:e1a4eb55653e93f9e5af"
     },
     {
@@ -112627,7 +112627,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:ca0dc84863b1efaa29ef"
     },
     {
@@ -112652,7 +112652,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:b984825a4b02d61ad1ed"
     },
     {
@@ -112680,7 +112680,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:ab1b9596b2f731611862"
     },
     {
@@ -112707,7 +112707,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:a57288a0841990102920"
     },
     {
@@ -112732,7 +112732,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:a3a13bc144ece516a04b"
     },
     {
@@ -112764,7 +112764,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:7f895891dfb685d21106"
     },
     {
@@ -112794,7 +112794,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:7bc8d1eb010627f00d6b"
     },
     {
@@ -112824,7 +112824,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:47d3403ac70a33b2e218"
     },
     {
@@ -112850,7 +112850,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:430ea2446e741791777f"
     },
     {
@@ -112877,7 +112877,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:3fb42d93261d362278d2"
     },
     {
@@ -112902,7 +112902,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:3e14fa3458a64831c3e1"
     },
     {
@@ -112928,7 +112928,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:3dbef38936aaf14d41d1"
     },
     {
@@ -112952,7 +112952,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:3704b8038b57c513a408"
     },
     {
@@ -112977,7 +112977,7 @@
       "matchedKeywords": [],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:0e91a7abaf89df11d26b"
     },
     {
@@ -113004,7 +113004,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:065500cab67fb90fde55"
     },
     {
@@ -113032,7 +113032,7 @@
       ],
       "economicRelevance": "institutional_economics",
       "discoveredAt": "2026-12-22T03:58:00Z",
-      "lastSeenAt": "2026-12-24T03:26:38Z",
+      "lastSeenAt": "2026-12-25T03:12:31Z",
       "id": "url:012d2580363fffa37575"
     },
     {
@@ -116275,8 +116275,8 @@
       "name": "NBER Working Papers",
       "status": "ok",
       "mode": "native_rss",
-      "checkedAt": "2026-12-24T03:26:38Z",
-      "lastSuccessfulAt": "2026-12-24T03:26:38Z",
+      "checkedAt": "2026-12-25T03:12:31Z",
+      "lastSuccessfulAt": "2026-12-25T03:12:31Z",
       "retrieved": 20,
       "papersSeen": 20,
       "economicsRelevant": 20,
@@ -116292,34 +116292,22 @@
     {
       "id": "ssrn",
       "name": "SSRN registrations via Crossref",
-      "status": "ok",
+      "status": "error",
       "mode": "metadata_fallback",
-      "checkedAt": "2026-12-24T03:26:38Z",
+      "checkedAt": "2026-12-25T03:12:31Z",
       "lastSuccessfulAt": "2026-12-24T03:26:38Z",
-      "retrieved": 266,
-      "papersSeen": 160,
-      "economicsRelevant": 160,
-      "questionsExtracted": 1,
-      "abstractAvailable": true,
-      "abstractAvailableCount": 128,
-      "endpointsUsed": [
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=economics",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=finance",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=mechanism%20design",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=causal%20inference",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=labor%20economics",
-        "https://api.crossref.org/prefixes/10.2139/works?query.bibliographic=monetary%20policy"
+      "retrieved": 0,
+      "papersSeen": 0,
+      "economicsRelevant": 0,
+      "questionsExtracted": 0,
+      "abstractAvailable": false,
+      "abstractAvailableCount": 0,
+      "endpointsUsed": [],
+      "message": "The source could not be refreshed. Previously stored records were retained.",
+      "errors": [
+        "The read operation timed out"
       ],
-      "message": "Fetched 266 metadata records; retained 160 economics/method candidates; detected 1 author-stated directions requiring review.",
-      "errors": [],
-      "queryResultCounts": {
-        "economics": 21,
-        "finance": 30,
-        "mechanism design": 54,
-        "causal inference": 22,
-        "labor economics": 42,
-        "monetary policy": 97
-      }
+      "error": "The read operation timed out"
     }
   ],
   "sourceFailures": [
@@ -116412,9 +116400,15 @@
       "at": "2026-12-16T10:13:45Z",
       "status": "partial",
       "message": "<urlopen error timed out>"
+    },
+    {
+      "sourceId": "ssrn",
+      "at": "2026-12-25T03:12:31Z",
+      "status": "error",
+      "message": "The read operation timed out"
     }
   ],
-  "lastSuccessfulAt": "2026-12-24T03:26:38Z",
+  "lastSuccessfulAt": "2026-12-25T03:12:31Z",
   "counts": {
     "papers": 4002,
     "authorOpenStatements": 47,
