@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "Prologue Cormorant";
+  src: url(cormorant-regular.woff) format("woff");
+  font-display: swap;
+}
+.prologue-cover {
+  display: grid;
+  align-content: center;
+  min-height: 230px;
+  margin-bottom: 22px;
+  padding: 32px 4.3%;
+  border-radius: 11px;
+  color: #f2ece1;
+  text-decoration: none;
+  background:
+    linear-gradient(90deg, #0b1015 3%, #0b1015e8 25%, #0b101500 67%),
+    url(scene-01.webp) 55% 28% / cover no-repeat #0b1015;
+}
+.prologue-subject {
+  color: #f58a77;
+  letter-spacing: .22em;
+  font-size: .69rem;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.prologue-cover h2 {
+  color: inherit;
+  margin: 10px 0 25px;
+  font: 400 clamp(2.4rem, 5.2vw, 3.9rem)/1.08 "Prologue Cormorant", Georgia, serif;
+  letter-spacing: -.03em;
+}
+.prologue-link {display: flex; align-items: center; gap: 14px; font-size: .91rem; font-weight: 500}
+.prologue-link svg {width: 36px; stroke: #fa8d79; stroke-width: 1.5; fill: none}
+.prologue-cover:hover .prologue-link {text-decoration: underline; text-underline-offset: 4px}
+.prologue-cover:hover svg {transform: translateX(6px)}
+@media (prefers-reduced-motion: no-preference) {
+  .prologue-link svg {transition: transform .25s ease}
+}
+@media (max-width: 700px) {
+  .prologue-cover {min-height: 200px; padding: 20px; margin-bottom: 15px}
+  .prologue-subject {font-size: .6rem; letter-spacing: .17em}
+  .prologue-cover h2 {font-size: clamp(2rem, 7vw, 2.4rem); margin: 9px 0 20px}
+  .prologue-link {font-size: .82rem}
+}
+@media (max-width: 500px) {
+  .prologue-cover {
+    background-image: linear-gradient(20deg, #0b1015 3%, #0b1015e6 28%, #0b101500 72%), url(scene-01.webp);
+    min-height: 245px;
+    align-content: end;
+  }
+  .prologue-cover h2 {margin: 4px 0 14px}
+}

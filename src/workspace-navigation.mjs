@@ -87,6 +87,13 @@ export function renderDiscover(main, ctx) {
       <h1 id="home-title">Open research in economics</h1>
       <p class="home-description">Find results across fields, explore open questions, and contribute to research.</p>
     </section>
+    <a class="prologue-cover" href="modern-financial-mathematics/">
+      <span class="prologue-subject">Financial mathematics</span>
+      <h2>After the Answers</h2>
+      <span class="prologue-link">Read the prologue
+        <svg aria-hidden="true" viewBox="0 0 38 16"><path d="M1 8h35m-7-7 7 7-7 7"/></svg>
+      </span>
+    </a>
     <nav class="home-spaces" aria-label="Research spaces">
       ${SPACES.map(space => `
         <a class="home-space" href="#${space.id}" data-route="${space.id}">
