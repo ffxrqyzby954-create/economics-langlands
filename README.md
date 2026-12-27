@@ -35,7 +35,7 @@ The dated entries live in [question-maps.mjs](src/question-maps.mjs). Preserve m
 
 The site is in English. [Research Gaps & New Tools](https://ffxrqyzby954-create.github.io/economics-langlands/#research-gaps) starts with three examples pairing an economic limitation with a mathematical approach and a proposed test. Visitors can draft an idea in the browser, then review and post it as a public GitHub issue.
 
-[MWG Exercise Solutions](https://ffxrqyzby954-create.github.io/economics-langlands/#mwg-exercises) indexes 714 numbered exercises across the 23 chapters of Mas-Colell, Whinston, and Green's *Microeconomic Theory* (Oxford University Press, 1995, ISBN 9780195073409). The count follows the chapter-end exercise lists in the [1995 edition](https://moodle.umontpellier.fr/pluginfile.php/904638/mod_resource/content/1/Mas-colell%2C%20Whinston%2C%20Green%20-%201995%20-%20Oxford%20University%20Press.pdf). Lettered subparts count under their parent number, and exercises listed as occurring in the chapter are counted once. Published entries pair an AI-written derivation with a proof map and economic interpretation. Each entry gives the exercise number and its listing page.
+[MWG Exercise Solutions](https://ffxrqyzby954-create.github.io/economics-langlands/#mwg-exercises) indexes 714 numbered exercises across the 23 chapters of Mas-Colell, Whinston, and Green's *Microeconomic Theory* (Oxford University Press, 1995, ISBN 9780195073409). The count follows the chapter-end exercise lists in the [1995 edition](https://moodle.umontpellier.fr/pluginfile.php/904638/mod_resource/content/1/Mas-colell%2C%20Whinston%2C%20Green%20-%201995%20-%20Oxford%20University%20Press.pdf). Lettered subparts count under their parent number, and exercises listed as occurring in the chapter are counted once. Each published solution includes a derivation, a proof map and an economic interpretation. Each entry gives the exercise number and its listing page.
 
 ## A complete reproducible case · v0.5.0
 
@@ -65,8 +65,7 @@ npm run reproduce:reserve-info
 npm run reproduce:reserve-info -- --check
 ```
 
-The model, proof and software tasks have published, AI-produced artifacts awaiting
-external review. Lean verification, empirical identification and institutional validation
+The model, proof and software are available for external review. Lean verification, empirical identification and institutional validation
 remain separate open contributions. The case develops a scoped application of classical
 information comparison, with no claim of a new general Blackwell theorem or a calibrated
 regulatory capital model. The existing macroeconomic exercise is not empirical validation
@@ -226,10 +225,11 @@ independent mathematical review.
 
 ## Attribution and research status
 
-Zhouding Liu supplied the project objective and research constraints. An OpenAI
-assistant drafted this implementation, proof exposition, literature synthesis,
-and computational checks. Specific roles belong to the individual research
-records. No independent human peer review or external user study is claimed.
+Zhouding Liu set the project objective and research constraints. See the
+[contribution record](PROJECT_ROLES.md) for the division of work on the exercises,
+implementation, proofs, literature review and computational checks. Individual
+research records give further details. No independent human peer review or
+external user study is claimed.
 
 Use [CITATION.cff](CITATION.cff) for this software release and cite the original
 papers for their theorems. An infrastructure citation does not replace credit to
