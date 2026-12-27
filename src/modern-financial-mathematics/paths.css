@@ -1,0 +1,378 @@
+@font-face {
+  font-family: Cormorant;
+  src: url(cormorant-regular.woff) format("woff");
+  font-display: swap;
+}
+@font-face {
+  font-family: Cormorant;
+  src: url(cormorant-italic.woff) format("woff");
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --paper: #f2ece1;
+  --ink: #0c1013;
+  --red: #ef7862;
+  --hairline: #aab8bb45;
+  --serif: Cormorant, 'Iowan Old Style', Georgia, serif;
+  background: var(--ink);
+  color: var(--paper);
+  font: 100%/1.4 system-ui, sans-serif;
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+body, figure, h1, h2, p {margin: 0}
+a {color: inherit; text-decoration: none; touch-action: manipulation}
+a:focus-visible {outline: 2px solid var(--red); outline-offset: 4px}
+svg {fill: none; stroke: currentColor; stroke-width: 1.35}
+
+/* Each link opens the part of the scroll it illustrates. */
+.theory {--position: 0%}
+.question {--position: 50%}
+.tool {--position: 100%}
+.painting {display: block; overflow: hidden}
+.painting::before {
+  content: '';
+  display: block;
+  height: 100%;
+  background: url(three-paths.webp) var(--position) 18% / 300% auto no-repeat;
+}
+.paths-top, .notebook-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #c4c9c9;
+  font-size: .83rem;
+  min-height: clamp(68px, 9svh, 92px);
+}
+.paths-top a, .notebook-top a {
+  display: inline-flex;
+  min-height: 44px;
+  gap: 12px;
+  align-items: center;
+}
+.paths-top a:hover, .notebook-top a:hover {color: var(--red)}
+.return svg {width: 24px}
+.return:hover svg {transform: translateX(-4px)}
+#title {
+  padding: 0 4vw clamp(34px, 6svh, 84px);
+  min-height: 100vh;
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 50% 47%, #21292e 0%, var(--ink) 76%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.paths-top, .triptych {width: min(100%, 1370px, max(970px, 152svh))}
+.paths-top img {position: absolute; left: 50%; transform: translateX(-50%)}
+#title h1 {
+  display: block;
+  color: var(--paper);
+  font: 400 clamp(2.6rem, min(5.15vw, 8.7svh), 5.3rem)/1.02 var(--serif);
+  letter-spacing: -.038em;
+  text-align: center;
+  text-wrap: balance;
+  margin: auto 0;
+  padding: 1.7svh 0 4.7svh;
+  outline: none;
+}
+#title h1 em {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  font-size: .76em;
+  margin-top: .06em;
+  letter-spacing: -.02em;
+}
+#title h1 em::before, #title h1 em::after {
+  content: '';
+  width: 1.15em;
+  height: 1px;
+  background: #c25d4b;
+}
+.triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(6px, .7vw, 12px);
+  margin-bottom: auto;
+}
+.triptych a {display: block}
+.triptych .painting {
+  aspect-ratio: 1.08;
+  background: #171d21;
+}
+.path-copy {
+  display: block;
+  padding: clamp(14px, 2.35svh, 28px) clamp(4px, .7vw, 12px) 10px;
+}
+.path-title {
+  display: block;
+  position: relative;
+  padding-right: 1.5em;
+  font: 400 clamp(1.65rem, min(2.75vw, 4.8svh), 2.72rem)/1.12 var(--serif);
+  letter-spacing: -.032em;
+}
+.path-title::after {
+  content: '';
+  position: absolute;
+  top: 38%;
+  right: 0;
+  width: .95em;
+  height: .41em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 38 16'%3E%3Cpath d='M1 8h35m-7-7 7 7-7 7' stroke='%23ef7862' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.path-line {
+  display: block;
+  margin-top: .62em;
+  color: #b6bec1;
+  font-size: clamp(.84rem, 1.05vw, .97rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.triptych a:is(:hover, :focus-visible) .path-title {color: #ff9982}
+.triptych a:is(:hover, :focus-visible) .path-title::after {transform: translateX(.13em)}
+
+@media (max-width: 760px) {
+  #title {padding: 0 5vw 26px}
+  .paths-top {font-size: clamp(.69rem, 3vw, .82rem); min-height: 62px}
+  .paths-top img {width: 30px}
+  .paths-top a {gap: 6px}
+  .return svg {width: 18px}
+  #title h1 {font-size: clamp(2.15rem, 9.8vw, 3.1rem); padding: 1.2svh 0 3.4svh}
+  #title h1 em {font-size: .82em; margin-top: .11em}
+  .triptych {max-width: 520px; grid-template-columns: 1fr; gap: 0}
+  .triptych a {
+    display: grid;
+    grid-template-columns: 37% 1fr;
+    align-items: center;
+    gap: 4.5%;
+    padding: 14px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .triptych .painting {aspect-ratio: 1}
+  .path-copy {padding: 0}
+  .path-title {font-size: clamp(1.33rem, 6.2vw, 2.1rem); padding: 0; letter-spacing: -.04em}
+  .path-title::after {display: none}
+  .path-line {font-size: clamp(.76rem, 3.2vw, .93rem); line-height: 1.45}
+  .path-copy::after {
+    content: '⟶';
+    display: block;
+    width: fit-content;
+    color: var(--red);
+    line-height: 1;
+    font-size: 1.36rem;
+    margin-top: .35em;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .return svg, .path-title, .path-title::after {transition: transform .3s ease, color .3s ease}
+  #title h1, .triptych {animation: opening .7s ease-out both}
+  .triptych {animation-delay: .15s}
+  .triptych .painting::before {transition: transform .85s ease}
+  .triptych a:is(:hover, :focus-visible) .painting::before {transform: scale(1.045)}
+  @keyframes opening {from {opacity: 0; transform: translateY(6px)}}
+}
+
+/* The same painting opens each notebook at its own point on the water. */
+.notebook {
+  width: min(89vw, 1120px);
+  margin: auto;
+  padding-bottom: 48px;
+  -webkit-font-smoothing: antialiased;
+}
+.notebook-top {border-bottom: 1px solid var(--hairline)}
+.notebook-top nav {display: flex; gap: clamp(20px, 3vw, 44px)}
+.notebook-top [aria-current] {position: relative; color: var(--paper)}
+.notebook-top [aria-current]::after {
+  content: '';
+  position: absolute;
+  bottom: 1px;
+  width: 100%;
+  height: 1px;
+  background: var(--red);
+}
+.chapter {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  position: relative;
+  align-items: center;
+  isolation: isolate;
+  min-height: clamp(302px, 29vw, 382px);
+  border-bottom: 1px solid var(--hairline);
+}
+.chapter .painting {
+  position: absolute;
+  z-index: -1;
+  width: 43%;
+  aspect-ratio: 1.22;
+  max-height: 100%;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  mask-image: linear-gradient(to right, transparent, #000 27%, #000 88%, transparent),
+              linear-gradient(to bottom, transparent, #000 10%, #000 76%, transparent);
+  mask-composite: intersect;
+}
+.chapter .painting::before {background-position-y: 12%}
+.theory .chapter .painting::before {background-position-y: 49%}
+.chapter-text {padding: clamp(32px, 4vw, 60px) 0}
+.chapter-mark {
+  font-size: .69rem;
+  font-weight: 550;
+  letter-spacing: .21em;
+  text-transform: uppercase;
+  color: var(--red);
+  display: flex;
+  align-items: center;
+}
+.chapter-mark span {display: inline-flex; align-items: center}
+.chapter-mark span::after {
+  content: '';
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+  margin: 0 14px;
+}
+.chapter h1 {
+  font: 400 clamp(3.25rem, 6.2vw, 5.6rem)/1.03 var(--serif);
+  letter-spacing: -.045em;
+  margin: 16px 0 20px;
+}
+.chapter p {
+  max-width: 46ch;
+  font: 400 clamp(1.32rem, 1.88vw, 1.66rem)/1.34 var(--serif);
+  color: #dedbd4;
+  text-wrap: pretty;
+}
+.notebook form {padding-top: clamp(28px, 3.2vw, 46px)}
+.spread, .source-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(26px, 4vw, 60px);
+}
+.field {display: flex; flex-direction: column; min-width: 0}
+.field label, .history h2 {
+  display: block;
+  font: 400 clamp(1.85rem, 2.64vw, 2.38rem)/1.13 var(--serif);
+  letter-spacing: -.025em;
+}
+.notebook form p {
+  margin: 9px 0 0;
+  color: #b9c1c5;
+  font-size: .94rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.spread .field p {flex: 1}
+.notebook textarea, .notebook input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border-radius: 2px;
+  font: 1rem/1.75 system-ui, sans-serif;
+  color: var(--paper);
+  border: 1px solid var(--hairline);
+  padding: 9px 13px;
+  background: #131a1e;
+  caret-color: var(--red);
+}
+.notebook textarea {resize: vertical; min-height: 6em; padding: 16px 19px; margin-top: 18px}
+.notebook ::placeholder {opacity: 1; color: #929fa5}
+.notebook :is(input, textarea):focus {outline: 1px solid var(--red); outline-offset: 1px}
+.source-fields {margin-top: 28px}
+.source-fields label {display: block; margin-bottom: 10px; color: #d5d9d9; font-size: .94rem}
+.history {margin: clamp(32px, 4vw, 52px) 0}
+.history ol {list-style: none; padding: 0; margin: 22px 0 0; counter-reset: milestone}
+.history li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.22fr .83fr 1fr;
+  gap: clamp(16px, 2vw, 32px);
+  padding: 10px 0 10px 3.2rem;
+  align-items: center;
+  font-size: .97rem;
+  line-height: 1.5;
+  counter-increment: milestone;
+}
+.history li::before {
+  position: absolute;
+  content: counter(milestone, decimal-leading-zero);
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .1em;
+  color: var(--red);
+}
+.history li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  width: 1px;
+  left: .55rem;
+  top: calc(50% + 16px);
+  height: calc(100% - 32px);
+  background: #85483d;
+}
+.draft-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+  font-size: .84rem;
+  color: #afb9be;
+}
+.draft-actions button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 20px;
+  font: 500 .88rem system-ui, sans-serif;
+  background: transparent;
+  border: 1px solid #bf695a;
+  border-radius: 2px;
+  color: var(--paper);
+  cursor: pointer;
+}
+.draft-actions svg {width: 17px; color: var(--red)}
+.draft-actions button:hover {background: #34211e; border-color: var(--red)}
+.draft-actions button:focus-visible {outline: 2px solid var(--paper); outline-offset: 4px}
+
+@media (max-width: 900px) {
+  .notebook {width: 91vw}
+  .chapter .painting {aspect-ratio: 1}
+  .chapter p {font-size: 1.29rem}
+  .history li {padding-left: 2.6rem; grid-template-columns: 1.25fr 1fr 1.12fr}
+}
+@media (max-width: 720px) {
+  .notebook {width: 89vw; padding-bottom: 30px}
+  .notebook-top {font-size: clamp(.7rem, 3.1vw, .85rem); min-height: 62px}
+  .notebook-top .return {gap: 6px}
+  .notebook-top nav {gap: clamp(12px, 3.5vw, 24px)}
+  .chapter {display: flex; flex-direction: column-reverse; align-items: stretch; padding-top: 12px}
+  .chapter .painting {
+    position: static;
+    transform: none;
+    width: min(72%, 320px);
+    aspect-ratio: 1.32;
+    margin: 0 auto;
+    mask-image: linear-gradient(to right, transparent, #000 16%, #000 84%, transparent),
+                linear-gradient(to bottom, transparent, #000 8%, #000 67%, transparent);
+  }
+  .chapter-text {padding: 7px 0 28px}
+  .chapter-mark {justify-content: center; font-size: .62rem}
+  .chapter h1 {font-size: clamp(2.5rem, 11.4vw, 3.75rem); text-align: center; margin: 11px 0 14px}
+  .chapter p {max-width: none; font-size: 1.27rem}
+  .spread, .source-fields {grid-template-columns: 1fr}
+  .notebook textarea {padding: 12px 14px; margin-top: 13px}
+  .notebook form p, .history li {font-size: .9rem}
+  .history ol {margin-top: 10px}
+  .history li {grid-template-columns: 1fr; padding: 12px 0 12px 2.2rem; gap: 10px}
+  .history li::before {top: 13px}
+  .history li:not(:last-child)::after {top: 38px; height: calc(100% - 32px)}
+  .draft-actions {flex-direction: column-reverse; text-align: center}
+  .draft-actions button {width: 100%}
+}

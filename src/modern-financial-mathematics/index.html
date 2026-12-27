@@ -9,7 +9,8 @@
   <link rel="icon" href="crane.svg" type="image/svg+xml">
   <link rel="preload" href="cormorant-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="cormorant-italic.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="prologue.css">
+  <link rel="stylesheet" href="paths.css">
+  <link rel="stylesheet" href="prologue.css?v=2">
 </head>
 <body>
   <main>
@@ -84,8 +85,41 @@
         </nav>
       </div>
     </div>
-    <div id="title"><h1 tabindex="-1">Modern Financial Mathematics <em>in new eras</em></h1></div>
+    <section id="title" aria-labelledby="paths-heading">
+      <div class="paths-top">
+        <a class="return" href="#scene-5">
+          <svg aria-hidden="true" viewBox="0 0 26 16"><path d="M25 8H2m7 7L2 8l7-7"/></svg>
+          Back to the story
+        </a>
+        <img src="crane.svg" alt="" width="44" height="33">
+        <a href="../#discover">Economics Langlands</a>
+      </div>
+      <h1 id="paths-heading" tabindex="-1">Modern Financial Mathematics <em>in new eras</em></h1>
+      <nav class="triptych" aria-label="Explore financial mathematics">
+        <a href="test-your-theory.html" class="theory">
+          <span class="painting" aria-hidden="true"></span>
+          <span class="path-copy">
+            <span class="path-title">Test your <em>theory</em></span>
+            <span class="path-line">Does the market move as your theory predicts?</span>
+          </span>
+        </a>
+        <a href="ask-your-question.html" class="question">
+          <span class="painting" aria-hidden="true"></span>
+          <span class="path-copy">
+            <span class="path-title">Ask your <em>question</em></span>
+            <span class="path-line">What did the last proof leave unanswered?</span>
+          </span>
+        </a>
+        <a href="develop-your-tool.html" class="tool">
+          <span class="painting" aria-hidden="true"></span>
+          <span class="path-copy">
+            <span class="path-title">Develop your <em>tool</em></span>
+            <span class="path-line">Could someone use your work to invest their savings?</span>
+          </span>
+        </a>
+      </nav>
+    </section>
   </main>
-  <script src="prologue.js"></script>
+  <script src="prologue.js?v=2"></script>
 </body>
 </html>

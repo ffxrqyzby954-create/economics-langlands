@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1013">
+  <meta name="description" content="As long-standing conjectures in financial mathematics find their proofs, what should we ask next? Start with something you’ve seen in a market that you still can’t explain.">
+  <title>Ask your question · Economics Langlands</title>
+  <link rel="icon" href="crane.svg" type="image/svg+xml">
+  <link rel="preload" href="cormorant-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="paths.css">
+  <script defer src="notebook.js"></script>
+</head>
+<body class="notebook question">
+  <header class="notebook-top">
+    <a href="./#title" class="return">
+      <svg aria-hidden="true" viewBox="0 0 26 16"><path d="M25 8H2m7 7L2 8l7-7"/></svg>
+      <span>All three paths</span>
+    </a>
+    <nav aria-label="Financial mathematics">
+      <a href="test-your-theory.html">Theory</a>
+      <a href="ask-your-question.html" aria-current="page">Question</a>
+      <a href="develop-your-tool.html">Tool</a>
+    </nav>
+  </header>
+  <main>
+    <div class="chapter">
+      <div class="chapter-text">
+        <div class="chapter-mark"><span>02</span> Open problems</div>
+        <h1>Ask your <em>question</em></h1>
+        <p>As long-standing conjectures in financial mathematics find their proofs, what should we ask next? Start with something you’ve seen in a market that you still can’t explain.</p>
+      </div>
+      <div class="painting" role="img" aria-label="A traveler in a red scarf watches a crane cross an open stretch of water."></div>
+    </div>
+    <form id="ask-your-question" autocomplete="off" aria-label="Ask your question">
+      <div class="field">
+        <label for="question">Your question</label>
+        <textarea id="question" name="question" rows="3" placeholder="What have you observed, and what would you like to understand?"></textarea>
+      </div>
+      <section class="history" aria-labelledby="history-heading">
+        <h2 id="history-heading">Who was first?</h2>
+        <p>Credit the earliest work you can document at each step. Leave a line open if you don’t know yet.</p>
+        <ol>
+          <li>
+            <span>Asked the original question</span>
+            <input name="asked-by" aria-label="Question — name or team" placeholder="Name or team">
+            <input name="asked-source" aria-label="Question — dated source or link" placeholder="Dated source or link">
+          </li>
+          <li>
+            <span>Turned the intuition into a mathematical statement</span>
+            <input name="stated-by" aria-label="Mathematical statement — name or team" placeholder="Name or team">
+            <input name="stated-source" aria-label="Mathematical statement — dated source or link" placeholder="Dated source or link">
+          </li>
+          <li>
+            <span>Proved the statement</span>
+            <input name="proved-by" aria-label="Proof — name or team" placeholder="Name or team">
+            <input name="proved-source" aria-label="Proof — dated source or link" placeholder="Dated source or link">
+          </li>
+          <li>
+            <span>Formalized the proof in a proof assistant</span>
+            <input name="formalized-by" aria-label="Formal verification — name or team" placeholder="Name or team">
+            <input name="formalized-source" aria-label="Formal verification — dated source or link" placeholder="Dated source or link">
+          </li>
+          <li>
+            <span>Validated the theory with real market data</span>
+            <input name="validated-by" aria-label="Empirical validation — name or team" placeholder="Name or team">
+            <input name="validated-source" aria-label="Empirical validation — dated source or link" placeholder="Dated source or link">
+          </li>
+        </ol>
+      </section>
+      <div class="field">
+        <label for="connection">The real-world connection</label>
+        <textarea id="connection" name="connection" rows="3" placeholder="What did the evidence help explain about an actual market or someone’s financial choices?"></textarea>
+      </div>
+      <div class="draft-actions" hidden>
+        <span role="status"></span>
+        <button type="button">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>
+          Download draft
+        </button>
+      </div>
+      <noscript>Copy your notes before leaving this page. Saving drafts requires JavaScript.</noscript>
+    </form>
+  </main>
+</body>
+</html>

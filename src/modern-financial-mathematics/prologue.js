@@ -1,5 +1,6 @@
 const book = document.querySelector('.book');
 const title = document.getElementById('title');
+const heading = title.querySelector('h1');
 const pages = [...book.querySelectorAll('figure')];
 const counter = book.querySelector('.counter');
 const nav = book.querySelector('nav');
@@ -12,13 +13,13 @@ function showPage() {
   const end = hash === title.id;
   current = end ? pages.length : Math.max(0, pages.findIndex(page => page.id === hash));
   const focus = document.activeElement;
-  const reading = focus === title.firstElementChild || focus?.classList.contains('art');
+  const reading = title.contains(focus) || focus?.classList.contains('art');
   book.hidden = end;
   title.hidden = !end;
   pages.forEach((page, index) => { page.hidden = index !== current; });
-  document.title = (end ? title.textContent : 'After the Answers') + ' · Economics Langlands';
+  document.title = (end ? heading.textContent : 'After the Answers') + ' · Economics Langlands';
   if (end) {
-    title.firstElementChild.focus({preventScroll: true});
+    heading.focus({preventScroll: true});
     return;
   }
   const page = pages[current];
@@ -43,7 +44,7 @@ function turnTo(hash) {
   window.scrollTo(0, 0);
 }
 
-book.addEventListener('click', event => {
+document.querySelector('main').addEventListener('click', event => {
   const link = event.target.closest('a[href^="#"]');
   if (!link || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   event.preventDefault();

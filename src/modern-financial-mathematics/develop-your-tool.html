@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1013">
+  <meta name="description" content="Could someone investing their own savings use your research? Turn your method into an open-source algorithm anyone can inspect and run. Show what it can forecast, where it can fail and which decision it can inform.">
+  <title>Develop your tool · Economics Langlands</title>
+  <link rel="icon" href="crane.svg" type="image/svg+xml">
+  <link rel="preload" href="cormorant-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="paths.css">
+  <script defer src="notebook.js"></script>
+</head>
+<body class="notebook tool">
+  <header class="notebook-top">
+    <a href="./#title" class="return">
+      <svg aria-hidden="true" viewBox="0 0 26 16"><path d="M25 8H2m7 7L2 8l7-7"/></svg>
+      <span>All three paths</span>
+    </a>
+    <nav aria-label="Financial mathematics">
+      <a href="test-your-theory.html">Theory</a>
+      <a href="ask-your-question.html">Question</a>
+      <a href="develop-your-tool.html" aria-current="page">Tool</a>
+    </nav>
+  </header>
+  <main>
+    <div class="chapter">
+      <div class="chapter-text">
+        <div class="chapter-mark"><span>03</span> Open source</div>
+        <h1>Develop your <em>tool</em></h1>
+        <p>Could someone investing their own savings use your research? Turn your method into an open-source algorithm anyone can inspect and run. Show what it can forecast, where it can fail and which decision it can inform.</p>
+      </div>
+      <div class="painting" role="img" aria-label="A lighthouse shines across the water toward a small boat with a red sail."></div>
+    </div>
+    <form id="develop-your-tool" autocomplete="off" aria-label="Develop your tool">
+      <div class="spread">
+        <div class="field">
+          <label for="algorithm">Your algorithm</label>
+          <p id="algorithm-hint">What data can anyone obtain, and how does your method turn it into a forecast?</p>
+          <textarea id="algorithm" name="algorithm" aria-describedby="algorithm-hint" rows="5" placeholder="Describe the inputs, steps and forecast horizon."></textarea>
+        </div>
+        <div class="field">
+          <label for="decision">The investor’s decision</label>
+          <p id="decision-hint">Which choice might change with this forecast? When would the signal be too uncertain to use?</p>
+          <textarea id="decision" name="decision" aria-describedby="decision-hint" rows="5" placeholder="Walk through one example in plain language."></textarea>
+        </div>
+      </div>
+      <div class="source-fields">
+        <div>
+          <label for="repository">Source code</label>
+          <input id="repository" name="repository" type="url" placeholder="Public repository URL" spellcheck="false">
+        </div>
+        <div>
+          <label for="license">Open-source license</label>
+          <input id="license" name="license" placeholder="License name or link" spellcheck="false">
+        </div>
+      </div>
+      <div class="draft-actions" hidden>
+        <span role="status"></span>
+        <button type="button">
+          <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>
+          Download draft
+        </button>
+      </div>
+      <noscript>Copy your notes before leaving this page. Saving drafts requires JavaScript.</noscript>
+    </form>
+  </main>
+</body>
+</html>

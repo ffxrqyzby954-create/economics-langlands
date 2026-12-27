@@ -21,7 +21,7 @@ test('the featured prologue opens under the Pages subpath without replacing the 
   }
 });
 
-test('five paintings each lead to the next page with a separate caption, then a title alone', async () => {
+test('five paintings each lead to the next page with a separate caption, then the original title', async () => {
   const pages = [...html.matchAll(/<figure id="([^"]+)">([\s\S]*?)<\/figure>/g)];
   assert.equal(pages.length, 5);
   const seen = new Set();
@@ -36,6 +36,34 @@ test('five paintings each lead to the next page with a separate caption, then a 
     assert.match(body, /<\/a>\s*<figcaption>[\s\S]*?<p>[^<]+/);
   }
   assert.equal(seen.size, pages.length);
-  const title = html.match(/<div id="title">([\s\S]*?)<\/div>/)[1];
-  assert.equal(title.replace(/<\/?(?:h1|em)\b[^>]*>/g, '').trim(), 'Modern Financial Mathematics in new eras');
+  const title = html.match(/<section id="title"[^>]*>[\s\S]*?<h1[^>]*>(.*?)<\/h1>/)[1];
+  assert.equal(title.replace(/<\/?em>/g, ''), 'Modern Financial Mathematics in new eras');
+});
+
+test('the title opens three self-contained notebooks with relative links back to the story', async () => {
+  const paths = ['test-your-theory', 'ask-your-question', 'develop-your-tool'];
+  const afterword = html.split('<section id="title"')[1];
+  assert.match(afterword, /href="#scene-5"/);
+  assert.deepEqual([...afterword.matchAll(/href="([^"]+)\.html"/g)].map(match => match[1]), paths);
+  const art = await readFile(new URL('three-paths.webp', assets));
+  assert.equal(art.toString('ascii', 8, 12), 'WEBP');
+  assert.equal(art.readUInt32LE(4) + 8, art.length);
+  for (const path of paths) {
+    const page = await readFile(new URL(path + '.html', assets), 'utf8');
+    assert.match(page, /href="\.\/#title"/);
+    assert.ok(page.includes('href="' + path + '.html" aria-current="page"'));
+    assert.ok(page.includes('<form id="' + path + '"'));
+    assert.match(page, /<button type="button">/);
+    for (const name of ['paths.css', 'notebook.js']) {
+      assert.ok(page.includes('="' + name + '"'));
+      assert.ok((await readFile(new URL(name, assets))).length);
+    }
+    const fields = [...page.matchAll(/<(?:textarea|input)\b[^>]* name="([^"]+)"/g)].map(m => m[1]);
+    if (path === 'test-your-theory') assert.deepEqual(fields, ['theory', 'results']);
+    if (path === 'ask-your-question') {
+      const steps = ['asked', 'stated', 'proved', 'formalized', 'validated'];
+      assert.deepEqual(fields, ['question', ...steps.flatMap(s => [s + '-by', s + '-source']), 'connection']);
+    }
+    if (path === 'develop-your-tool') assert.deepEqual(fields, ['algorithm', 'decision', 'repository', 'license']);
+  }
 });
