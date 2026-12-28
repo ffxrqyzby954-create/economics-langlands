@@ -1,0 +1,23 @@
+{
+  "run": "52285509866",
+  "kind": "question",
+  "issue": 7,
+  "comment": null,
+  "event": "issues",
+  "action": "opened",
+  "source": "https://github.com/ffxrqyzby954-create/economics-langlands/issues/7",
+  "author": {
+    "id": 325878942,
+    "login": "ffxrqyzby954-create"
+  },
+  "actor": {
+    "id": 325878942,
+    "login": "ffxrqyzby954-create"
+  },
+  "created_at": "2026-12-28T11:28:29Z",
+  "updated_at": "2026-12-28T11:28:29Z",
+  "body_sha256": "970e64b19aa85ad45fc98044566ca773eb273feb6d317521c6b2f2db05ad3d5a",
+  "title_sha256": "1183f93d5dd7f8e184b38479968b21bd2856f325e553ba74b7c68e16293ea8e6",
+  "previous_body_sha256": null,
+  "previous_title_sha256": null
+}
