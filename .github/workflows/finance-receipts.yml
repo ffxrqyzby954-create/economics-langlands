@@ -1,0 +1,35 @@
+name: Record finance contributions
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/finance-receipts.yml', 'scripts/finance-receipts.mjs']
+  issues:
+    types: [opened, edited, closed, reopened, deleted]
+  issue_comment:
+    types: [created, edited, deleted]
+
+permissions: {}
+
+jobs:
+  record:
+    if: >-
+      github.repository == 'ffxrqyzby954-create/economics-langlands' &&
+      (github.event_name == 'push' ||
+      (!github.event.issue.pull_request &&
+      (startsWith(github.event.issue.title, '[EL:finance-') ||
+       startsWith(github.event.issue.body, '<!-- EL:finance-') ||
+       startsWith(github.event.changes.title.from, '[EL:finance-') ||
+       startsWith(github.event.changes.body.from, '<!-- EL:finance-'))))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Append version fingerprints to the separate receipt branch
+        run: node scripts/finance-receipts.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
