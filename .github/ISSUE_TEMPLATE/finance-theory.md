@@ -6,6 +6,7 @@ title: "[EL:finance-theory] "
 
 <!-- EL:finance-theory -->
 <!-- Keep the title tag. Public issues and replies appear on Economics Langlands with your GitHub name and time. Remove private information. -->
+<!-- The public finance-receipts branch records your GitHub account, posting time and version fingerprints. -->
 
 ## Theory
 

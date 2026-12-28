@@ -1,6 +1,7 @@
 /** Public finance posts use the submitter's own GitHub identity. */
 export const repository = 'ffxrqyzby954-create/economics-langlands';
 export const issues = 'https://github.com/' + repository + '/issues';
+export const versions = 'https://github.com/' + repository + '/tree/finance-receipts';
 const api = 'https://api.github.com/repos/' + repository + '/issues';
 export const paths = {
   'test-your-theory': {kind: 'theory', primary: 'theory', name: 'Theories'},
@@ -84,7 +85,12 @@ export function publicPost(issue) {
   return {
     ...attribution(issue), number: issue.number, kind,
     title: string(issue.title).replace(prefix, '').trim() || 'Untitled ' + kind,
-    text: string(issue.body).replace(marker, '').trim(),
+    text: string(issue.body).replace(marker, '').split(/\r?\n/)
+      .filter(line => !/^<!-- .* -->$/.test(line) &&
+        !(line.startsWith('[Economics Langlands](https://economicslanglands.com/modern-financial-mathematics/') &&
+          line.trimEnd().endsWith('#community) · Community submission, open for discussion.')))
+      .join('\n').trim(),
+    githubTitle: string(issue.title), githubBody: string(issue.body),
     url: issues + '/' + issue.number, closed: issue.state === 'closed',
     replies: positive(issue.comments) ? issue.comments : 0
   };
@@ -95,6 +101,25 @@ export function publicReply(comment, number) {
   return {
     ...attribution(comment), id: comment.id, text: string(comment.body),
     url: issues + '/' + number + '#issuecomment-' + comment.id
+  };
+}
+
+// Preserve the exact API strings. Removing the category tag, changing newlines or
+// trimming a final space would make the saved text disagree with the public receipt.
+async function digest(text) {
+  if (!globalThis.crypto?.subtle) return null;
+  const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(bytes), b => b.toString(16).padStart(2, '0')).join('');
+}
+
+export async function threadRecord(post, replies) {
+  const {githubTitle, githubBody, title, text, ...metadata} = post;
+  return {
+    versionIndex: versions, recordFolder: 'records/' + post.number + '/',
+    post: {...metadata, title: githubTitle, body: githubBody,
+      title_sha256: await digest(githubTitle), body_sha256: await digest(githubBody)},
+    replies: await Promise.all(Array.from(replies, async ({text, ...meta}) =>
+      ({...meta, body: text, body_sha256: await digest(text)})))
   };
 }
 

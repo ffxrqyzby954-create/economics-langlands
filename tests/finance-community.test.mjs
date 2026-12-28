@@ -28,6 +28,10 @@ test('all paths prefill only GitHub title and body and survive a title edit', as
     const template = await readFile(new URL('../.github/ISSUE_TEMPLATE/finance-'+kind+'.md',import.meta.url),'utf8');
     assert.ok(template.includes('[EL:finance-'+kind+']'));
     assert.ok(template.includes(id+'.html#community'));
+    assert.ok(template.includes('finance-receipts'));
+    const page=await readFile(new URL('../src/modern-financial-mathematics/'+id+'.html',import.meta.url),'utf8');
+    assert.ok(page.includes('https://github.com/ffxrqyzby954-create/economics-langlands/tree/finance-receipts'));
+    assert.ok(page.includes('a fingerprint of the text'));
   }
 });
 

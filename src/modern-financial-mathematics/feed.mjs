@@ -1,4 +1,4 @@
-import {loadPage, paths, utc} from './community.mjs';
+import {loadPage, paths, threadRecord, utc} from './community.mjs';
 
 // Contributor content is text. All external links are built from validated GitHub IDs.
 function element(tag, text, className) {
@@ -78,14 +78,22 @@ function discussion(post, parent, refreshAfterVisit) {
     }
   }
   more.addEventListener('click', read);
-  download.addEventListener('click', () => {
-    const record = {post, replies: [...replies.values()]};
-    const file = new Blob([JSON.stringify(record, null, 2) + '\n'], {type: 'application/json'});
-    const a = element('a');
-    a.href = URL.createObjectURL(file);
-    a.download = 'finance-issue-' + post.number + '.json';
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  download.addEventListener('click', async () => {
+    download.disabled = true;
+    try {
+      const record = await threadRecord(post, replies.values());
+      const file = new Blob([JSON.stringify(record, null, 2) + '\n'], {type: 'application/json'});
+      const a = element('a');
+      a.href = URL.createObjectURL(file);
+      a.download = 'finance-issue-' + post.number + '.json';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      status.textContent = 'Find the fingerprints for this thread in Version records → records/' + post.number + '/';
+    } catch {
+      status.textContent = 'Could not save this discussion. Open the original on GitHub to keep a copy.';
+    } finally {
+      download.disabled = false;
+    }
   });
   if (post.replies) read();
 }
@@ -99,7 +107,12 @@ function renderPost(post, returningFromGitHub) {
   const details = element('details');
   const count = post.replies === 1 ? '1 reply' : post.replies + ' replies';
   details.append(element('summary', 'Read contribution · ' + count));
-  const body = element('div', post.text, 'post-text');
+  const body = element('div', '', 'post-text');
+  for (const section of post.text.split(/(?:^|\n)(?=## )/)) {
+    const heading = section.match(/^## ([^\n]{1,100})(?:\n|$)/);
+    if (heading) body.append(element('h4', heading[1]));
+    body.append(document.createTextNode(section.slice(heading?.[0].length || 0).trim()));
+  }
   details.append(body);
   details.addEventListener('toggle', () => {
     if (details.open && !details.dataset.loaded) {

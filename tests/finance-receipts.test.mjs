@@ -2,12 +2,46 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {receipt, writeReceipt} from '../scripts/finance-receipts.mjs';
-import {repository} from '../src/modern-financial-mathematics/community.mjs';
+import {makePost, paths, loadPage, threadRecord, repository, versions} from '../src/modern-financial-mathematics/community.mjs';
 const when='2026-01-03T04:05:06Z';
 const issue={number:37, title:'[EL:finance-theory] Example', user:{id:123,login:'alice'},
   body:'First draft',created_at:when,updated_at:when};
 const payload={repository:{full_name:repository},action:'opened',issue,sender:issue.user};
 const digest=text=>createHash('sha256').update(text).digest('hex');
+
+test('downloaded records match event fingerprints through the whole publishing and reading path',async()=>{
+  for(const [page,{primary}] of Object.entries(paths)) {
+    const draft=makePost(page,{[primary]:'新的想法？\n\nA & B. 🐦',credit:'Author and source'});
+    const form=new URL(draft.href).searchParams;
+    const original={...issue,title:form.get('title'),body:form.get('body').replaceAll('\n','\r\n')+'  \r\n',comments:2};
+    const comments=['A proof.\n','数据和反例  '].map((body,i)=>({
+      id:101+i, user:{id:4+i,login:'writer-'+i}, body,created_at:when,updated_at:when
+    }));
+    const read=async url=>Response.json(url.includes('/comments?') ? comments : [original]);
+    const {items:[post]}=await loadPage({},read);
+    const {items:replies}=await loadPage({number:post.number},read);
+    assert.ok(!post.text.includes('<!-- EL:'));
+    assert.ok(post.text.includes('新的想法？'));
+    const saved=JSON.parse(JSON.stringify(await threadRecord(post,replies.values())));
+    const logged=receipt('issues',{...payload,issue:original},'99');
+    assert.equal(saved.versionIndex,versions);
+    assert.equal(saved.recordFolder,'records/37/');
+    assert.equal(saved.post.body,original.body);
+    assert.equal(saved.post.title,original.title);
+    assert.equal(saved.post.title_sha256,logged.title_sha256);
+    assert.equal(saved.post.body_sha256,logged.body_sha256);
+    assert.equal(saved.post.created,logged.created_at);
+    assert.equal(saved.post.userId,logged.author.id);
+    for (const [i,comment] of comments.entries()) {
+      const receiptForReply=receipt('issue_comment',{...payload,issue:original,action:'created',comment,sender:comment.user},String(100+i));
+      const reply=saved.replies[i];
+      assert.equal(reply.login,receiptForReply.author.login);
+      assert.equal(reply.url,receiptForReply.source);
+      assert.equal(reply.body,comment.body);
+      assert.equal(reply.body_sha256,receiptForReply.body_sha256);
+    }
+  }
+});
 
 test('receipts separate authors and editors and retain version hashes without copying untrusted text',()=>{
   const opened=receipt('issues',payload,'57');

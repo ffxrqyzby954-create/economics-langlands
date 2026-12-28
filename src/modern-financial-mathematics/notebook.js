@@ -1,5 +1,5 @@
-import {paths, makePost} from "./community.mjs";
-import {startFeed} from "./feed.mjs";
+import {paths, makePost} from "./community.mjs?v=3";
+import {startFeed} from "./feed.mjs?v=3";
 
 const form = document.querySelector('form');
 const fields = [...form.querySelectorAll('textarea, input')];

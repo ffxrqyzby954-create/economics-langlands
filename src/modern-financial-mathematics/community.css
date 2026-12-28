@@ -52,6 +52,7 @@
   flex-wrap: wrap;
 }
 .review-head {flex-wrap: nowrap}
+.community-links {display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2vw, 28px)}
 .review-head h2, .community-head h2 {
   font: 400 clamp(2rem, 4vw, 3rem)/1.06 var(--serif);
   letter-spacing: -.03em;
@@ -94,6 +95,8 @@
 .byline a {color: var(--paper); font-weight: 550}
 .post summary {font-size: .9rem; margin-top: 6px}
 .post-text {max-width: 84ch; white-space: pre-wrap; line-height: 1.68; color: #d7dcdd; padding: 12px 0; unicode-bidi: plaintext}
+.post-text h4 {margin: 1em 0 .25em; font-size: .94rem; font-weight: 550; color: var(--paper)}
+.post-text h4:first-child {margin-top: 0}
 .replies article {border-left: 1px solid #874937; padding: 0 0 0 clamp(14px, 2vw, 28px); margin: 26px 0}
 .thread-actions, .replies article > a, .post button, .earlier {color: #ffa38f; font-size: .88rem}
 .post button {border: 0; padding: 0; background: none; cursor: pointer; min-height: 44px}
