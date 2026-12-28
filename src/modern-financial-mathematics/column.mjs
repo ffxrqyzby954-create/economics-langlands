@@ -52,7 +52,7 @@ function renderProblem(problem, force = false) {
   if (!postError) list.replaceChildren(...cards);
   const messages = [];
   if (postError) messages.push('Could not refresh submissions. Use GitHub threads for the current discussion.');
-  else messages.push(matching.length ? 'Latest activity first · Public contributions awaiting or under review' :
+  else messages.push(matching.length ? 'Latest activity first · Editorial credit is reviewed separately' :
     'No public submissions for this question yet.');
   if (creditError) messages.push('Could not refresh credits. See the editorial record for decisions.');
   status.textContent = messages.join(' ');

@@ -40,11 +40,16 @@ test('five paintings each lead to the next page with a separate caption, then th
   assert.equal(title.replace(/<\/?em>/g, ''), 'Modern Financial Mathematics in new eras');
 });
 
-test('the title opens three community notebooks with relative links back to the story', async () => {
+test('the title opens three community notebooks and a separate column with a way back to the story', async () => {
   const paths = ['test-your-theory', 'ask-your-question', 'develop-your-tool'];
   const afterword = html.split('<section id="title"')[1];
   assert.match(afterword, /href="#scene-5"/);
-  assert.deepEqual([...afterword.matchAll(/href="([^"]+)\.html"/g)].map(match => match[1]), paths);
+  const triptych = afterword.match(/<nav class="triptych"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.deepEqual([...triptych.matchAll(/href="([^"]+)\.html"/g)].map(match => match[1]), paths);
+  assert.deepEqual([...afterword.matchAll(/href="([^"]+)\.html"/g)].map(match => match[1]), [...paths, 'column']);
+  const column = await readFile(new URL('column.html', assets), 'utf8');
+  assert.ok(column.includes('href="./#title"'));
+  assert.ok(column.includes('href="column.html" aria-current="page"'));
   const art = await readFile(new URL('three-paths.webp', assets));
   assert.equal(art.toString('ascii', 8, 12), 'WEBP');
   assert.equal(art.readUInt32LE(4) + 8, art.length);
