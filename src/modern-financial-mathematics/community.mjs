@@ -39,7 +39,7 @@ export function makePost(page, values, headline = '') {
   const first = read(primary).split(/\r?\n/)[0];
   const subject = Array.from((headline.trim() || first).replace(/\s+/g, ' ')).slice(0, 110).join('');
   const title = '[EL:finance-' + kind + '] ' + subject;
-  const body = ['<!-- EL:finance-' + kind + ' -->'];
+  const body = ['<!-- EL:finance-' + kind + ' -->', 'For editorial review by @' + repository.split('/')[0]];
   for (const [key, label] of sections[kind]) {
     if (read(key)) body.push('## ' + label + '\n\n' + read(key));
   }

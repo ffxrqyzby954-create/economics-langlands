@@ -98,7 +98,7 @@ function discussion(post, parent, refreshAfterVisit) {
   if (post.replies) read();
 }
 
-function renderPost(post, returningFromGitHub) {
+export function renderPost(post, returningFromGitHub) {
   const card = element('article', '', 'post');
   const top = element('div', '', 'post-top');
   top.append(element('span', post.kind + (post.closed ? ' · Closed' : '')), link('#' + post.number + ' ↗', post.url));

@@ -1,0 +1,130 @@
+/* Use the prologue's paper, ink, type and final painting. */
+.column {width: min(89vw, 1200px); --quiet: #b5c1c5; --accent: #ffa18c; --rule: 1px solid var(--hairline)}
+.column main {overflow-wrap: anywhere}
+.front {position: relative; isolation: isolate; display: grid; align-items: center; min-height: min(35vw, 474px); border-bottom: var(--rule)}
+.front img {position: absolute; width: 70%; height: 100%; right: 0; top: 0; object-fit: cover; object-position: 50% 53%; z-index: -1; mask-image: linear-gradient(90deg, transparent, #000 43%)}
+.front-copy {width: 55%; padding: clamp(42px, 5vw, 85px) 0}
+.front h1 {font: 400 clamp(3.8rem, 6.45vw, 5.65rem)/.96 var(--serif); letter-spacing: -.047em; margin: 1.35rem 0 1rem}
+.front h1 em {display: block}
+.front p {font: 400 clamp(1.4rem, 2.15vw, 1.91rem)/1.2 var(--serif); max-width: 28ch; text-wrap: balance}
+.signature {color: var(--quiet); font-size: .82rem; margin-top: 1.75rem}
+.signature span {display: inline-block; margin-left: .9rem; padding-left: .9rem; border-left: var(--rule)}
+.column strong {font-weight: 550; color: var(--paper)}
+.reader-grid {display: grid; grid-template-columns: minmax(190px, 23%) minmax(0,1fr); gap: 5%; padding: 52px 0 25px}
+.index {align-self: start; position: sticky; top: 30px; max-height: calc(100svh - 45px); overflow-y: auto}
+.index h2, .part, .field-name, .prior {font: 550 .69rem/1.6 system-ui,sans-serif; color: var(--accent); letter-spacing: .17em; text-transform: uppercase}
+.index h2 {margin: 5px 0 16px}
+.index a {display: flex; font-size: .9rem; align-items: center; color: #c8d1d4; min-height: 40px; padding: 5px 0}
+.index a:focus-visible {outline-offset: -1px}
+.index span {width: 34px; color: var(--accent); font: 1.05rem var(--serif)}
+.index .guidelink {border-top: var(--rule); margin-top: 12px; padding-top: 18px}
+.manuscript {min-width: 0}
+.manuscript p {max-width: 74ch; font-size: 1.01rem; line-height: 1.72; color: #d0d8da; text-wrap: pretty}
+.manuscript p+p {margin-top: .98em}
+.manuscript .preface p:first-child {font: 400 clamp(1.6rem, 2.4vw, 2.05rem)/1.26 var(--serif); color: var(--paper); max-width: 47ch; letter-spacing: -.012em}
+.guide-link, #credit a, .actions a:not(.primary), .refresh {color: var(--accent); font-size: .9rem}
+.guide-link {display: inline-block; margin-top: 18px}
+.index a:hover, .manuscript a:not(.primary):hover, footer a:hover, .thread-head button:hover {color: var(--accent); text-decoration: underline; text-underline-offset: .24em}
+.series, #credit, #mathfinlib {margin-top: clamp(48px, 5.4vw, 72px); scroll-margin-top: 30px}
+.manuscript h2 {font: 400 clamp(2.23rem, 3.6vw, 3.15rem)/1.1 var(--serif); letter-spacing: -.03em; margin: 9px 0 24px}
+.problem {border-top: var(--rule); scroll-margin-top: 18px}
+.problem:last-child {border-bottom: var(--rule)}
+.problem > summary {list-style: none; display: grid; grid-template-columns: 52px 1fr 24px; gap: 10px; padding: 20px 0; cursor: pointer; align-items: baseline}
+.problem > summary::-webkit-details-marker {display: none}
+.number {color: var(--accent); font-size: .85rem; font-variant-numeric: tabular-nums; letter-spacing: .04em}
+.prompt {font: 400 clamp(1.53rem, 2.18vw, 1.92rem)/1.16 var(--serif); letter-spacing: -.017em; text-wrap: pretty}
+.problem > summary::after {content: '+'; align-self: center; text-align: right; font: 300 1.55rem/1 system-ui; color: var(--accent)}
+.problem[open] > summary::after {content: '−'}
+.problem[open] > summary, .problem > summary:hover {color: #ffad97}
+.problem[open] > summary {padding-bottom: 13px}
+.entry {padding: 0 1% 30px 62px}
+.field-name {margin: 0 0 17px; color: #b3c3ca; font-size: .67rem; letter-spacing: .12em}
+.roles {margin: 28px 0 0; line-height: 1.62; font-size: .94rem}
+.roles > div {display: grid; grid-template-columns: 26% minmax(0,1fr); column-gap: 3%; padding: 19px 0; border-top: var(--rule)}
+.roles dd {margin: 0; color: #cbd3d6}
+.roles dt {font: 400 1.43rem/1.2 var(--serif); letter-spacing: -.02em}
+.roles a {display: block; width: fit-content; color: #e3ded4; padding: 3px 0; font-size: .87rem}
+.roles a span {color: #a8b9c2}
+.prior {font-size: .63rem; letter-spacing: .12em; color: var(--quiet); margin-top: 12px}
+.slots {font-size: .81rem; color: var(--quiet); margin-top: 10px}
+.slots > div {display: flex; justify-content: space-between; gap: 8px 16px; padding: 4px 0; border-top: 1px solid #b2bdbf22; flex-wrap: wrap}
+.slots [data-credit]:empty::after {content: 'Open'; color: #f4d1bf}
+.unavailable .slots [data-credit]:empty::after {content: 'See editorial record'}
+.checking .slots [data-credit]:empty::after {content: 'Checking…'}
+.roles [data-credit] a {color: var(--accent); padding: 0}
+.roles .test {border-top: 1px solid #aa695f; border-bottom: 1px solid #aa695f; background: linear-gradient(90deg, #8f514822, #8f514807); padding-inline: 14px; margin-inline: -14px}
+.test dt {color: var(--accent)}
+.actions, .page-links, .thread-head {display: flex; gap: 10px 24px; flex-wrap: wrap; align-items: center; margin-top: 22px}
+.actions a {min-height: 42px; display: inline-flex; align-items: center}
+.thread-head {justify-content: space-between; border-top: var(--rule); padding: 18px 0 0}
+.thread-head h4 {font: 1.55rem var(--serif); margin: 0}
+.refresh {cursor: pointer; border: 0; background: none; min-height: 42px}
+.thread .feed-info {margin: 6px 0}
+#mathfinlib a {display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 12px; border-top: var(--rule); padding: 22px 0; font: clamp(1.5rem, 2.5vw, 2rem)/1.14 var(--serif)}
+#mathfinlib a:last-child {border-bottom: var(--rule)}
+#mathfinlib span, #mathfinlib small {font: .88rem system-ui; color: var(--accent)}
+#credit a {text-decoration: underline; text-underline-offset: 3px}
+#credit .page-links {margin-top: 30px}
+.column footer {margin-top: 50px; border-top: var(--rule); padding-top: 26px; display: flex; align-items: center; justify-content: space-between; color: var(--quiet); font-size: .88rem}
+.column dialog form {padding: 0}
+.column dialog select {width: 100%; padding: 12px; font: inherit; background: #131a1e; border: var(--rule); color: var(--paper)}
+.column dialog :is(input,select,textarea) {margin-top: 6px; border-radius: 2px; font: .96rem/1.45 system-ui}
+.column dialog textarea {padding: 12px; height: auto; min-height: 4em}
+.column dialog #markdown {min-height: 35svh; font: .87rem/1.6 monospace}
+.column dialog label {margin-top: 14px}
+.column dialog .explain {font-size: .84rem}
+.draft-question, #subject {color: var(--accent); margin: 13px 0}
+.column dialog :focus-visible {outline: 2px solid var(--accent); outline-offset: 2px}
+@media (max-width: 920px) {
+  .column {width: 91vw}
+  .front img {width: 67%; object-position: 54% 50%}
+  .front-copy {width: 58%}
+  .front h1 {font-size: 7.15vw}
+  .front p {max-width: 21ch}
+  .signature span {display: block; margin: 4px 0 0; padding-left: 0; border: none}
+  .reader-grid {grid-template-columns: minmax(0, 1fr); padding-top: 0; gap: 30px}
+  .index {display: flex; position: static; flex-wrap: wrap; max-height: none; gap: 0 22px; border-bottom: var(--rule); padding: 12px 0}
+  .index h2, .index .guidelink {display: none}
+  .index span {width: auto; margin-right: 6px}
+  .index span:empty {display: none}
+  .index a {font-size: .85rem}
+}
+@media (max-width: 640px) {
+  .front {display: block}
+  .front img {position: static; width: 100%; height: auto; display: block; mask-image: linear-gradient(0deg, transparent, #000 28%)}
+  .front-copy {width: 100%; padding: 0 0 25px; margin-top: -8px; text-align: center}
+  .chapter-mark {font-size: .6rem}
+  .front h1 {font-size: clamp(2.55rem, 10.8vw, 4rem); margin: 13px 0}
+  .front h1 em {display: inline}
+  .front p {max-width: 27ch; margin: auto}
+  .signature {font-size: .76rem; margin-top: 15px}
+  .signature span {display: inline; margin-left: 7px; padding-left: 9px; border-left: var(--rule)}
+  .index {gap: 0 16px}
+  .index a {font-size: .81rem; min-height: 38px}
+  .manuscript p {font-size: .98rem}
+  .problem > summary {grid-template-columns: 42px 1fr 16px; gap: 6px; padding-block: 18px}
+  .number {font-size: .76rem}
+  .entry {padding: 4px 0 20px}
+  .roles > div {display: block}
+  .roles dt {margin-bottom: 9px; font-size: 1.55rem}
+  .roles .test {margin: 0; padding: 15px 12px}
+  .actions .primary {width: 100%}
+  .actions {justify-content: space-between; gap: 8px}
+  .actions a:not(.primary) {font-size: .83rem}
+  #mathfinlib a {grid-template-columns: 32px auto; gap: 8px}
+  #mathfinlib small {grid-column: 2}
+  .column dialog .primary {width: 100%}
+  .column dialog :is(input,select,textarea) {font-size: 1rem}
+}
+@media print {
+  .index,.notebook-top,.actions,.thread,.column footer,.front img,.guide-link,dialog {display: none !important}
+  .reader-grid {display: block}
+  .column {width: auto}
+  .front-copy {width: auto}
+  .front h1 {font-size: 40pt}
+  .front h1 em {display: inline}
+  .problem > summary::after {content: ''}
+  .column * {color: black !important; background: white !important}
+  .roles > div, .problem > summary {break-inside: avoid}
+  .entry {padding: 0}
+}

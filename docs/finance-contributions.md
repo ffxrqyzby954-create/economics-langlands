@@ -42,3 +42,37 @@ To check a saved version, compare the SHA-256 digest of the exact unmodified str
 API, including whitespace and any hidden marker, with the matching record. For missing events check
 [workflow runs](https://github.com/ffxrqyzby954-create/economics-langlands/actions/workflows/finance-receipts.yml).
 The branch is an audit aid under repository control. It provides no independent certification of authorship.
+
+## The Unfinished Circle
+
+Read the [25 questions](https://economicslanglands.com/modern-financial-mathematics/column.html).
+Choose a role under the question, describe the work, credit its authors and cite a dated source.
+Review the draft before publishing it on GitHub. The form mentions the editor for notification.
+GitHub assigns the issue number. Keep it as your receipt and add revisions to the same thread.
+Use the [public inbox](https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20EL25%20sort%3Aupdated-desc)
+to follow activity even when email is disabled. If the form is unavailable, include the code
+in your title, for example `[EL:finance-question] EL25-II-17 · Replication`.
+Anyone can request a correction in the [editorial record](https://github.com/ffxrqyzby954-create/economics-langlands/issues/7).
+
+### Recording a reviewed credit
+
+Respond to contributors on their issues. To publish a reviewed attribution, the repository owner
+adds a separate comment on issue #7. Use one credit per comment, with the following first line
+and a dated reference, a link to the original contribution and a short reason on subsequent lines.
+
+```text
+EL25 II.17 test | Name or team (year)
+
+Give the source, the relevant version of the question, and what the evidence establishes.
+```
+
+Use the question ID as printed, including the dot. The six keys are `precedent` (earlier work),
+`first` (earliest documented mathematical formulation), `elegance`, `realism`, `proof` and `test`.
+Each decision links back to the full comment. Separate comments may credit several people or
+competing formulations. Edit the same decision to correct its name or scope. To withdraw a decision,
+replace its first line with a dated explanation. Preserve the reasons for revisions in the thread.
+
+The column checks the owner’s GitHub account ID on editorial replies. A reader posting a claim,
+a comment on a submission, a label or an issue closure cannot grant a credit. Use Refresh under
+a question to reload its discussion and reviewed names. If GitHub is unavailable, use the direct
+links to view submissions, decisions and version records. Posting is public and requires GitHub.

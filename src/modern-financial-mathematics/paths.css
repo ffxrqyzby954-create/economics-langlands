@@ -376,3 +376,28 @@ svg {fill: none; stroke: currentColor; stroke-width: 1.35}
   .draft-actions {flex-direction: column-reverse; text-align: center}
   .draft-actions button {width: 100%}
 }
+
+/* The column follows the three paths in the illustrated prologue. */
+.column-link {
+  width: min(100%, 1370px, max(970px, 152svh));
+  display: flex; align-items: center; gap: clamp(16px, 2.1vw, 36px);
+  border-top: 1px solid var(--hairline); margin-top: clamp(14px, 2.6svh, 32px);
+  padding: 18px 6px 4px;
+}
+.column-link span:first-child {font: 550 .69rem system-ui; letter-spacing: .2em; text-transform: uppercase; color: var(--red)}
+.column-link strong {font: 400 clamp(1.5rem, 2.4vw, 2rem)/1.1 var(--serif); letter-spacing: -.025em}
+.column-link small {font-size: .88rem; color: #c3cbcf}
+.column-link span:last-child {color: var(--red); margin-left: auto; font: 1.8rem var(--serif)}
+.column-link:hover strong {color: #ffa38f}
+.notebook .jump.reading {margin-right: 1.5em}
+@media (max-width: 760px) {
+  .column-link {max-width: 520px; display: grid; grid-template-columns: 1fr auto; gap: 5px 18px; padding: 19px 0 6px}
+  .column-link strong {font-size: 1.85rem}
+  .column-link small {font-size: .82rem}
+  .column-link span:last-child {grid-area: 1/2/4/3}
+}
+@media (max-width: 530px) {
+  .notebook-top {flex-direction: column; align-items: stretch; padding-top: 4px}
+  .notebook-top nav {justify-content: space-between; font-size: .87rem}
+  .notebook-top .return {color: #aeb9bd; font-size: .8rem; min-height: 38px}
+}

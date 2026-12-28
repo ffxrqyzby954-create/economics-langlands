@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1013">
+  <meta name="description" content="The Unfinished Circle. Twenty-five questions for mathematical finance proposed by Zhouding Liu. Contribute a formulation, proof, counterexample or empirical test.">
+  <title>The Unfinished Circle · Column · Economics Langlands</title>
+  <link rel="icon" href="crane.svg" type="image/svg+xml">
+  <link rel="preload" href="cormorant-regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="cormorant-italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="paths.css?v=4">
+  <link rel="stylesheet" href="community.css?v=3">
+  <link rel="stylesheet" href="column.css?v=1">
+  <script type="module" src="column.mjs?v=1"></script>
+</head>
+<body id="top" class="notebook column">
+  <header class="notebook-top">
+    <a href="./#title" class="return">
+      <svg aria-hidden="true" viewBox="0 0 26 16"><path d="M25 8H2m7 7L2 8l7-7"/></svg>
+      <span>All three paths</span>
+    </a>
+    <nav aria-label="Financial mathematics">
+      <a href="test-your-theory.html">Theory</a>
+      <a href="ask-your-question.html">Question</a>
+      <a href="develop-your-tool.html">Tool</a>
+      <a href="column.html" aria-current="page">Column</a>
+    </nav>
+  </header>
+  <main>
+    <div class="front">
+      <img src="scene-05.webp" width="1672" height="941" fetchpriority="high" alt="A traveler steps through an open circle of ink, following a crane across the water.">
+      <div class="front-copy">
+        <div class="chapter-mark"><span>Column</span> Economics Langlands</div>
+        <h1>The Unfinished <em>Circle</em></h1>
+        <p>Twenty-Five Questions for Mathematical Finance</p>
+        <div class="signature">Proposed by <strong>Zhouding Liu</strong> <span>28 December 2026</span></div>
+      </div>
+    </div>
+    <div class="reader-grid">
+      <nav class="index" aria-label="Column contents">
+        <h2>Contents</h2>
+        <a href="#foundations"><span>I</span>Foundations</a>
+        <a href="#power"><span>II</span>Risk &amp; power</a>
+        <a href="#money"><span></span>Money &amp; credit</a>
+        <a href="#lives"><span></span>Households</a>
+        <a href="#value"><span></span>Society</a>
+        <a href="#mathfinlib"><span>III</span>Conjectures ↗</a>
+        <a href="#mathfinlib"><span>IV</span>Technical problems ↗</a>
+        <a class="guidelink" href="#credit">How credit works</a>
+        <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/7" target="_blank" rel="noopener noreferrer">Editorial record ↗</a>
+      </nav>
+      <div class="manuscript">
+        <div class="preface">
+          <p>Can one bank meet its obligations by selling bonds this afternoon? Can every bank do so? The distance between “one” and “every” is where this collection begins.</p>
+          <p>These questions invite more than one formulation. A definition can earn credit, as can a counterexample or a test that changes our minds. <strong>Evidence has its own place beside proof.</strong> Each question suggests a way to begin looking for it.</p>
+          <a href="#credit" class="guide-link">How to contribute and receive credit ↓</a>
+        </div>
+      <section class="series" id="foundations" aria-labelledby="s0">
+        <div class="part">Part I</div>
+        <h2 id="s0">Mathematical foundations</h2>
+        <details class="problem" id="I.1">
+          <summary><span class="number">I.1</span><span class="prompt">When are two markets the same?</span></summary>
+          <div class="entry">
+            <div class="field-name">Language, geometry and classification</div>
+            <p>A family can finance a home with a mortgage in one market and a sequence of shorter loans in another. The payments may agree in every scenario on a bank’s spreadsheet. In the second market, someone must still agree to renew the loan.</p>
+            <p>What language can describe a market while preserving who may act, what each person knows, and which promises each can enforce? Which changes of units, contracts or institutions preserve those possibilities? Can we find an intrinsic geometry that tells us when a result in one market carries over to another?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://arxiv.org/abs/1810.03546" target="_blank" rel="noopener noreferrer">John Armstrong <span>· Market isomorphism ↗</span></a>
+                <a href="https://doi.org/10.1016/0304-4149(81)90026-0" target="_blank" rel="noopener noreferrer">J. Michael Harrison &amp; Stanley R. Pliska <span>· Continuous trading ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify whose opportunities an equivalence preserves and what counts as distance between markets.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find invariants that classify a family of markets, or two markets they fail to distinguish.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Match instruments with similar payments on different venues. Test whether the same investors can still hedge, refinance and exit during stress.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-I-1%20%C2%B7%20Language%2C%20geometry%20and%20classification&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-I-1%20--%3E%0A%0A%5BI.1%20%C2%B7%20When%20are%20two%20markets%20the%20same%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23I.1)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to I.1 →</a>
+              <a class="permalink" href="#I.1">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-I-1%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to I.1" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="I.2">
+          <summary><span class="number">I.2</span><span class="prompt">How many independent things can a market do?</span></summary>
+          <div class="entry">
+            <div class="field-name">The intrinsic dimension of finance</div>
+            <p>A new security may pay exactly what a portfolio of old securities pays. Yet it may also give a household access to a hedge that previously required more collateral than it could post.</p>
+            <p>What are the elementary operations from which a financial system can be built? Can we measure how many independent risks, decisions and transfers a market supports? How should that measure change when trading is costly, information is uneven or a contract becomes available to a new class of investors?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.gsb.stanford.edu/faculty-research/working-papers/implementing-arrow-debreu-equilibria-continuous-trading-few-long" target="_blank" rel="noopener noreferrer">Darrell Duffie &amp; Chi-fu Huang <span>· Spanning with few securities ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Separate payoff replication from the resources and permissions needed to carry it out.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Identify a minimal set of instruments for a given function, or show why the minimum depends on the user.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Examine a product launch. Compare attainable hedges before and after it for investors facing different margin requirements, fees and minimum trade sizes.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-I-2%20%C2%B7%20The%20intrinsic%20dimension%20of%20finance&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-I-2%20--%3E%0A%0A%5BI.2%20%C2%B7%20How%20many%20independent%20things%20can%20a%20market%20do%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23I.2)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to I.2 →</a>
+              <a class="permalink" href="#I.2">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-I-2%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to I.2" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="I.3">
+          <summary><span class="number">I.3</span><span class="prompt">Can every part be sound while the whole is fragile?</span></summary>
+          <div class="entry">
+            <div class="field-name">From local markets to a financial system</div>
+            <p>Each bank may have a credible plan to raise cash by selling the same bond. Each plan may even have passed a stress test. Who buys the bond when all the banks use their plans at once?</p>
+            <p>Which properties of a market survive its connection to other markets through credit, collateral, prices and information? What must we know about the links to recover the behavior of the whole? Can two institutions that are interchangeable in isolation have radically different effects on the same network?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1287/mnsc.47.2.236.9835" target="_blank" rel="noopener noreferrer">Larry Eisenberg &amp; Thomas H. Noe <span>· Clearing in financial networks ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Describe which resources several institutions may rely on simultaneously and how their actions interact.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Establish when local feasibility extends to the system, or construct the smallest obstruction.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Combine common holdings with funding and transaction data. Compare losses predicted by separate balance sheets with losses under joint liquidation.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-I-3%20%C2%B7%20From%20local%20markets%20to%20a%20financial%20system&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-I-3%20--%3E%0A%0A%5BI.3%20%C2%B7%20Can%20every%20part%20be%20sound%20while%20the%20whole%20is%20fragile%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23I.3)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to I.3 →</a>
+              <a class="permalink" href="#I.3">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-I-3%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to I.3" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="I.4">
+          <summary><span class="number">I.4</span><span class="prompt">Which economic facts survive a mathematical limit?</span></summary>
+          <div class="entry">
+            <div class="field-name">Continuity, limits and universality</div>
+            <p>A hedge may approach perfect replication as trading becomes more frequent. Along the same sequence, its turnover, financing needs or dependence on instant execution may grow beyond the reach of any trader.</p>
+            <p>Which features of a finite economy survive the passage to continuous time, infinitely many assets or a large population? When do different approximations yield the same possibilities for trade and risk sharing? Can two sequences of nearly identical prices lead to different conclusions about arbitrage, solvency or welfare?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://arxiv.org/abs/1412.7562" target="_blank" rel="noopener noreferrer">Christa Cuchiero, Irene Klein &amp; Josef Teichmann <span>· Large financial markets ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Choose a notion of convergence that tracks what a strategy costs to implement as well as what it pays.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Determine which conclusions survive a change in the order of limits or a finite resource constraint.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Replay the same hedge at successively finer intervals. Record tracking error alongside turnover, spreads, peak collateral and failed executions.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-I-4%20%C2%B7%20Continuity%2C%20limits%20and%20universality&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-I-4%20--%3E%0A%0A%5BI.4%20%C2%B7%20Which%20economic%20facts%20survive%20a%20mathematical%20limit%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23I.4)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to I.4 →</a>
+              <a class="permalink" href="#I.4">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-I-4%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to I.4" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="I.5">
+          <summary><span class="number">I.5</span><span class="prompt">Which laws survive their own discovery?</span></summary>
+          <div class="entry">
+            <div class="field-name">Knowledge and market feedback</div>
+            <p>Suppose a reliable forecast becomes available to everyone. Traders can act before the event it predicts. A lender can change the terms that made a borrower vulnerable. A regulator can intervene.</p>
+            <p>Which regularities survive once people learn them, act on them and anticipate one another’s responses? Can a theory describe both a market and the changes that follow from the spread of the theory itself? What remains predictable when people and machines continuously search for patterns and trade on what they find?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1016/S0167-2231(76)80003-6" target="_blank" rel="noopener noreferrer">Robert E. Lucas, Jr. <span>· Policy evaluation ↗</span></a>
+                <a href="https://proceedings.mlr.press/v119/perdomo20a.html" target="_blank" rel="noopener noreferrer">Juan Perdomo, Tijana Zrnic, Celestine Mendler-Dünner &amp; Moritz Hardt <span>· Performative prediction ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Give knowledge a date, a distribution across participants and a channel through which it changes behavior.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Characterize a prediction that remains valid after adoption, or show why widespread use defeats it.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Track the discovery, publication and uptake of a signal separately. Compare later performance and trading patterns in markets with different adoption rates.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-I-5%20%C2%B7%20Knowledge%20and%20market%20feedback&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-I-5%20--%3E%0A%0A%5BI.5%20%C2%B7%20Which%20laws%20survive%20their%20own%20discovery%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23I.5)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to I.5 →</a>
+              <a class="permalink" href="#I.5">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-I-5%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to I.5" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+      </section>
+
+      <section class="series" id="power" aria-labelledby="s1">
+        <div class="part">Part II · Finance and society</div>
+        <h2 id="s1">Risk, information &amp; market power</h2>
+        <details class="problem" id="II.1">
+          <summary><span class="number">II.1</span><span class="prompt">What does an excess return pay for?</span></summary>
+          <div class="entry">
+            <div class="field-name">The equity premium and investment skill</div>
+            <p>Why have equities earned more than comparatively safe debt over long periods in many markets? How much of the expected premium compensates for losses in states where money matters most? How much reflects liquidity, financing constraints, private information or persistent errors in valuation?</p>
+            <p>Which components can an investor identify before committing capital? When can that knowledge support a strategy that beats an investable benchmark after costs and comparable risks? How much capital can follow the strategy before the advantage disappears?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1016/0304-3932(85)90061-3" target="_blank" rel="noopener noreferrer">Rajnish Mehra &amp; Edward C. Prescott <span>· The equity premium ↗</span></a>
+                <a href="https://web.stanford.edu/~wfsharpe/art/active/active.htm" target="_blank" rel="noopener noreferrer">William F. Sharpe <span>· Active management ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Distinguish the expected equity premium, its realized sample value and performance relative to a specified benchmark.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Determine when return sources can be disentangled and which can support scalable net gains.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Freeze the information available at each decision date. Evaluate forecasts and actual portfolio rules separately, including failed funds, costs and capacity.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-1%20%C2%B7%20The%20equity%20premium%20and%20investment%20skill&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-1%20--%3E%0A%0A%5BII.1%20%C2%B7%20What%20does%20an%20excess%20return%20pay%20for%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.1)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.1 →</a>
+              <a class="permalink" href="#II.1">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-1%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.1" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.2">
+          <summary><span class="number">II.2</span><span class="prompt">What can a trade reveal about intent?</span></summary>
+          <div class="entry">
+            <div class="field-name">Private information and market manipulation</div>
+            <p>The same order may reflect a need for cash, a private signal about a company or an attempt to move the price. A price change alone rarely tells the full story.</p>
+            <p>How much of an informational advantage, a trading opportunity or a manipulative act can an observer recover from public quotes, orders and trades? How many informed participants could remain undetected, and what would they have to sacrifice to do so? Which distinctions require evidence about relationships, communications or duties outside the market record?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.2307/1913210" target="_blank" rel="noopener noreferrer">Albert S. Kyle <span>· Informed trading ↗</span></a>
+                <a href="https://doi.org/10.1093/rfs/5.3.503" target="_blank" rel="noopener noreferrer">Franklin Allen &amp; Douglas Gale <span>· Price manipulation ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify what the observer sees and distinguish information, intent and the legal status of conduct.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Bound what can be inferred, or exhibit different motives that produce indistinguishable public records.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Blind the analysis to enforcement outcomes. Compare alerts with independently documented cases and report false alarms, selection bias and the limits of unlabelled trades.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-2%20%C2%B7%20Private%20information%20and%20market%20manipulation&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-2%20--%3E%0A%0A%5BII.2%20%C2%B7%20What%20can%20a%20trade%20reveal%20about%20intent%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.2)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.2 →</a>
+              <a class="permalink" href="#II.2">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-2%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.2" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.3">
+          <summary><span class="number">II.3</span><span class="prompt">How much must a regulator know to keep a market fair?</span></summary>
+          <div class="entry">
+            <div class="field-name">Surveillance, fairness and privacy</div>
+            <p>Equal access to a quote, equal priority in a queue and equal opportunity to contest an execution are different promises. Which should a market make to its participants?</p>
+            <p>Can markets be classified by the standards of fairness they can support and by the information needed to enforce them? What is the least intrusive record a regulator needs to detect material violations, offer redress and justify decisions? Where do privacy, effective supervision and the value of trading privately come into conflict?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1093/aler/ahn009" target="_blank" rel="noopener noreferrer">Douglas Cumming &amp; Sofia Johan <span>· Market surveillance ↗</span></a>
+                <a href="https://academic.oup.com/qje/article/130/4/1547/1916146" target="_blank" rel="noopener noreferrer">Eric Budish, Peter Cramton &amp; John Shim <span>· Frequent batch auctions ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>State the rights at stake, who can exercise them and the evidence a regulator can lawfully observe.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find minimal information for a specified guarantee, or prove that two guarantees cannot coexist.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Compare surveillance decisions as identifiers, timestamps or order histories are withheld. Measure missed cases, overturned decisions and exposure of personal data.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-3%20%C2%B7%20Surveillance%2C%20fairness%20and%20privacy&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-3%20--%3E%0A%0A%5BII.3%20%C2%B7%20How%20much%20must%20a%20regulator%20know%20to%20keep%20a%20market%20fair%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.3)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.3 →</a>
+              <a class="permalink" href="#II.3">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-3%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.3" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.4">
+          <summary><span class="number">II.4</span><span class="prompt">How much can speed alone earn?</span></summary>
+          <div class="entry">
+            <div class="field-name">High-frequency trading and the limits of computational advantage</div>
+            <p>Consider a trading firm whose computing power grows without bound as the number of available instruments becomes arbitrarily large. Keep its capital, access to information and physical latency explicit. What share of the gains from trade could it capture, especially in markets with weak oversight?</p>
+            <p>How can we separate compensation for supplying liquidity and bearing risk from rents due to an advantage in speed? Once we specify whose surplus is at stake, is there a sharp bound that holds across markets? Could any constant survive changes in competition, execution rules and market size?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w29011" target="_blank" rel="noopener noreferrer">Matteo Aquilina, Eric Budish &amp; Peter O’Neill <span>· The speed race ↗</span></a>
+                <a href="https://academic.oup.com/qje/article/130/4/1547/1916146" target="_blank" rel="noopener noreferrer">Eric Budish, Peter Cramton &amp; John Shim <span>· Frequent batch auctions ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Define the counterfactual market, the surplus at stake and the resources that remain scarce.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Derive a sharp bound with an attainable case, or give a family of markets that rules out a universal constant.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Use timestamped messages, including failed trades and cancellations. Compare execution costs, liquidity and the distribution of gains around a change in matching rules.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-4%20%C2%B7%20High-frequency%20trading%20and%20the%20limits%20of%20computational%20advantage&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-4%20--%3E%0A%0A%5BII.4%20%C2%B7%20How%20much%20can%20speed%20alone%20earn%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.4)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.4 →</a>
+              <a class="permalink" href="#II.4">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-4%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.4" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.5">
+          <summary><span class="number">II.5</span><span class="prompt">Can a bank protect itself without making its borrowers less safe?</span></summary>
+          <div class="entry">
+            <div class="field-name">Bank capital, contagion and the real economy</div>
+            <p>A bank can raise capital, keep more cash, reduce lending or sell assets when losses threaten. The same actions can move prices, disrupt a supplier’s payroll or weaken another bank.</p>
+            <p>How should a bank’s management identify exposures and adjust capital, provisions and liquidity as risks evolve? How far can losses travel through funding relationships, common holdings and expectations? When can a banking system contain them without reducing productive credit, investment or employment? Where that goal is out of reach, how small can the unavoidable cost be?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w18537" target="_blank" rel="noopener noreferrer">Robin Greenwood, Augustin Landier &amp; David Thesmar <span>· Bank deleveraging ↗</span></a>
+                <a href="https://doi.org/10.1287/mnsc.47.2.236.9835" target="_blank" rel="noopener noreferrer">Larry Eisenberg &amp; Thomas H. Noe <span>· Clearing in financial networks ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Connect a manager’s information and available decisions to households, firms and other banks.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Identify when a stabilizing policy for the bank also stabilizes the network and bound the cost of conflicts.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Link lender exposures to borrower outcomes around a capital shock. Compare firms using different banks and track replacement credit, payroll and investment.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-5%20%C2%B7%20Bank%20capital%2C%20contagion%20and%20the%20real%20economy&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-5%20--%3E%0A%0A%5BII.5%20%C2%B7%20Can%20a%20bank%20protect%20itself%20without%20making%20its%20borrowers%20less%20safe%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.5)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.5 →</a>
+              <a class="permalink" href="#II.5">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-5%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.5" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.6">
+          <summary><span class="number">II.6</span><span class="prompt">What happens when employers and lenders rely on the same models?</span></summary>
+          <div class="entry">
+            <div class="field-name">Artificial intelligence, work and common risk</div>
+            <p>A model that automates a skilled occupation may also inform the decisions of the banks that financed those workers’ homes. Their wages, access to credit and ability to refinance could then deteriorate together.</p>
+            <p>How can an economy sustain employment, household income and demand as intelligent systems take on more tasks? When does shared reliance on a few models turn dispersed errors into correlated decisions and a financial crisis? Which ways of sharing productivity gains, creating work and preserving independent judgment reduce that danger?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w25684" target="_blank" rel="noopener noreferrer">Daron Acemoglu &amp; Pascual Restrepo <span>· Automation and new tasks ↗</span></a>
+                <a href="https://arxiv.org/abs/2101.05853" target="_blank" rel="noopener noreferrer">Jon Kleinberg &amp; Manish Raghavan <span>· Algorithmic monoculture ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Link task displacement and new work to household obligations and to the dependence among institutional decisions.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find when common model errors amplify an employment shock and when alternative decision rules contain it.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Compare employers and lenders with different adoption dates and model suppliers. Track hiring, wages, loan decisions and arrears while accounting for common shocks.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-6%20%C2%B7%20Artificial%20intelligence%2C%20work%20and%20common%20risk&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-6%20--%3E%0A%0A%5BII.6%20%C2%B7%20What%20happens%20when%20employers%20and%20lenders%20rely%20on%20the%20same%20models%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.6)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.6 →</a>
+              <a class="permalink" href="#II.6">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-6%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.6" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.7">
+          <summary><span class="number">II.7</span><span class="prompt">When can a correct forecast give the wrong advice?</span></summary>
+          <div class="entry">
+            <div class="field-name">Identification and interpretable machine learning</div>
+            <p>Two models can explain the same repayment history and recommend opposite changes to lending rules. The records contain few clues about applicants whom lenders always turned away.</p>
+            <p>Which causal claims can financial data support when policies select the observations, institutions change and history cannot be repeated? What must an explanation of a machine learning prediction reveal before it can guide an intervention? Which additional observation or experiment could distinguish competing accounts, and when must a decision remain conditional on unresolved assumptions?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w23180" target="_blank" rel="noopener noreferrer">Jon Kleinberg, Himabindu Lakkaraju, Jure Leskovec, Jens Ludwig &amp; Sendhil Mullainathan <span>· Decisions and selective outcomes ↗</span></a>
+                <a href="https://www.nature.com/articles/s42256-019-0048-x" target="_blank" rel="noopener noreferrer">Cynthia Rudin <span>· Interpretable models ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify the decision, missing outcomes and competing mechanisms that the observations must distinguish.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Identify a sufficient source of variation or give observationally equivalent models with opposing policy implications.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Test competing predictions around a policy change or randomized pilot. Report where explanations fail across cohorts and how those failures affect decisions.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-7%20%C2%B7%20Identification%20and%20interpretable%20machine%20learning&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-7%20--%3E%0A%0A%5BII.7%20%C2%B7%20When%20can%20a%20correct%20forecast%20give%20the%20wrong%20advice%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.7)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.7 →</a>
+              <a class="permalink" href="#II.7">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-7%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.7" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.8">
+          <summary><span class="number">II.8</span><span class="prompt">Which advantages of a large fund can a household share?</span></summary>
+          <div class="entry">
+            <div class="field-name">Investment expertise and access</div>
+            <p>Can a household with little time, modest savings and limited computing power obtain diversification, downside protection and net returns comparable to those of professional investors at similar risk?</p>
+            <p>Which institutional advantages can be shared through pooled execution, public data or inexpensive tools? Which depend on scarce capacity, bargaining power or the very fact that few people have them? As more households gain access, what happens to the absolute income they can draw, the reliability of that income and the value of the original strategy?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w12030" target="_blank" rel="noopener noreferrer">Laurent E. Calvet, John Y. Campbell &amp; Paolo Sodini <span>· Household portfolios ↗</span></a>
+                <a href="https://www.nber.org/papers/w9275" target="_blank" rel="noopener noreferrer">Jonathan B. Berk &amp; Richard C. Green <span>· Fund size and performance ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Separate the effects of starting wealth, access, expertise and capacity under realistic household constraints.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Characterize which benefits can reach many investors simultaneously and where scale erodes them.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Reconstruct portfolios available at retail prices and minimums. Compare net withdrawals, drawdowns and diversification with institutions after fees, taxes and cash needs.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-8%20%C2%B7%20Investment%20expertise%20and%20access&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-8%20--%3E%0A%0A%5BII.8%20%C2%B7%20Which%20advantages%20of%20a%20large%20fund%20can%20a%20household%20share%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.8)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.8 →</a>
+              <a class="permalink" href="#II.8">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-8%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.8" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+      </section>
+
+      <section class="series" id="money" aria-labelledby="s2">
+        <div class="part">Part II · Finance and society</div>
+        <h2 id="s2">Money, credit &amp; promises</h2>
+        <details class="problem" id="II.9">
+          <summary><span class="number">II.9</span><span class="prompt">What makes a dollar a dollar across institutions?</span></summary>
+          <div class="entry">
+            <div class="field-name">Money, settlement and trust</div>
+            <p>A shopkeeper accepts payments drawn on many banks without first estimating the solvency of each one. What sustains the expectation that the same face value will buy the same goods wherever the payment originated?</p>
+            <p>How much collateral, settlement capacity, public backing and mutual trust does monetary unity require? Could competing private or digital payment systems sustain it without a common guarantor? When confidence weakens, where do differences first appear, and what could restore acceptance at par?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.bis.org/publications/bulletin-73-stablecoins-versus-tokenised-deposits-implications-singleness-money" target="_blank" rel="noopener noreferrer">Rodney Garratt &amp; Hyun Song Shin <span>· The singleness of money ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Describe the route from payment instruction to final settlement, including fees, delays and redemption rights.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Determine which arrangements maintain par acceptance when one issuer comes under pressure.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Compare effective conversion rates, redemption queues and merchant acceptance across instruments during both ordinary trading and runs.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-9%20%C2%B7%20Money%2C%20settlement%20and%20trust&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-9%20--%3E%0A%0A%5BII.9%20%C2%B7%20What%20makes%20a%20dollar%20a%20dollar%20across%20institutions%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.9)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.9 →</a>
+              <a class="permalink" href="#II.9">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-9%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.9" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.10">
+          <summary><span class="number">II.10</span><span class="prompt">How much safety can a society promise at once?</span></summary>
+          <div class="entry">
+            <div class="field-name">Safe assets and the ultimate bearers of risk</div>
+            <p>A government guarantee can make a deposit safer for its owner. What does the promise mean for the taxpayer who loses a job in the same downturn that triggers the guarantee?</p>
+            <p>How much safety can a risky economy produce by pooling losses, improving resilience or moving resources across time? How much apparent safety relies on someone else accepting losses in the worst states? Which limits follow from productive capacity, fiscal resources and the exposure of future earnings? Who ultimately bears the risk when several guarantees come due together?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w22044" target="_blank" rel="noopener noreferrer">Ricardo J. Caballero, Emmanuel Farhi &amp; Pierre-Olivier Gourinchas <span>· Scarcity of safe assets ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify safety in units of purchasing power, the states covered and the people backing each promise.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find the feasible supply of joint guarantees under explicit resource and fiscal constraints.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Trace losses across depositors, insurers, taxpayers and households after a guarantee is called. Include future taxes, inflation exposure and recoveries.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-10%20%C2%B7%20Safe%20assets%20and%20the%20ultimate%20bearers%20of%20risk&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-10%20--%3E%0A%0A%5BII.10%20%C2%B7%20How%20much%20safety%20can%20a%20society%20promise%20at%20once%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.10)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.10 →</a>
+              <a class="permalink" href="#II.10">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-10%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.10" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.11">
+          <summary><span class="number">II.11</span><span class="prompt">How much wealth can everyone realize at once?</span></summary>
+          <div class="entry">
+            <div class="field-name">Collective liquidity and purchasing power</div>
+            <p>The last sale of one house changes the estimated value of thousands of neighboring homes. At what scale, over what horizon and to whom could the owners sell at anything close to that price?</p>
+            <p>What quantity of consumption and other real resources can people command together from their financial wealth? How does the answer depend on the order of sale, buyers’ balance sheets, market depth and productive capacity? When does a rise in quoted wealth expand society’s consumption possibilities, and when does it mainly change the order in which people can claim them?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1093/rfs/hhn098" target="_blank" rel="noopener noreferrer">Markus K. Brunnermeier &amp; Lasse Heje Pedersen <span>· Market and funding liquidity ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Define joint realization over a stated horizon, accounting for buyers, financing and the supply of goods.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Bound the gap between marginal valuations and feasible proceeds when many owners exercise the same right to sell.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Compare pre-sale marks with realized proceeds during large redemptions. Follow both sides of the trade and the timing of subsequent spending.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-11%20%C2%B7%20Collective%20liquidity%20and%20purchasing%20power&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-11%20--%3E%0A%0A%5BII.11%20%C2%B7%20How%20much%20wealth%20can%20everyone%20realize%20at%20once%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.11)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.11 →</a>
+              <a class="permalink" href="#II.11">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-11%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.11" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.12">
+          <summary><span class="number">II.12</span><span class="prompt">When does releasing a debtor create more value than collecting?</span></summary>
+          <div class="entry">
+            <div class="field-name">Default, renegotiation and economic renewal</div>
+            <p>Enforcing a debt can sustain trust in future lending. It can also leave a borrower unable to take a job, keep a business open or make the investment that would finance repayment.</p>
+            <p>When should households, firms, banks or sovereigns retain, defer, restructure or discharge their obligations? Could coordinated relief improve recoveries even for creditors? Can we identify principles for distributing unavoidable losses while preserving access to future credit, productive effort and a genuine opportunity to start again?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w25810" target="_blank" rel="noopener noreferrer">Marco Di Maggio, Ankit Kalda &amp; Vincent Yao <span>· Debt relief ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify repayment rights, outside options and how present enforcement changes future income and credit.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Describe when relief can improve outcomes for both sides and when distributional conflict is unavoidable.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Use differences in relief eligibility to follow recoveries, earnings, business survival and new loan terms, including costs borne by later borrowers.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-12%20%C2%B7%20Default%2C%20renegotiation%20and%20economic%20renewal&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-12%20--%3E%0A%0A%5BII.12%20%C2%B7%20When%20does%20releasing%20a%20debtor%20create%20more%20value%20than%20collecting%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.12)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.12 →</a>
+              <a class="permalink" href="#II.12">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-12%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.12" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+      </section>
+
+      <section class="series" id="lives" aria-labelledby="s3">
+        <div class="part">Part II · Finance and society</div>
+        <h2 id="s3">Households &amp; generations</h2>
+        <details class="problem" id="II.13">
+          <summary><span class="number">II.13</span><span class="prompt">Who will insure the person whose misfortune is predictable?</span></summary>
+          <div class="entry">
+            <div class="field-name">Risk classification and the future of insurance</div>
+            <p>A child may receive a high risk score long before having any opportunity to buy cover. Years later an insurer might price the policy accurately and still put it beyond the family’s reach.</p>
+            <p>As prediction improves, how much scope remains to pool losses across people and over a lifetime? Can a person insure against the risk of being reclassified? Which uses of medical, genetic or behavioral information improve prevention, and which undermine access to protection against circumstances people cannot choose?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w11039" target="_blank" rel="noopener noreferrer">Amy Finkelstein, Kathleen McGarry &amp; Amir Sufi <span>· Reclassification risk ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Distinguish uncertainty about a loss from uncertainty about the price of future coverage.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Characterize arrangements that preserve access under learning, renewal, competition and voluntary exit.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Study changes in the information insurers may use. Track premiums, coverage gaps, prevention and claims by initial risk group while protecting individual privacy.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-13%20%C2%B7%20Risk%20classification%20and%20the%20future%20of%20insurance&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-13%20--%3E%0A%0A%5BII.13%20%C2%B7%20Who%20will%20insure%20the%20person%20whose%20misfortune%20is%20predictable%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.13)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.13 →</a>
+              <a class="permalink" href="#II.13">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-13%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.13" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.14">
+          <summary><span class="number">II.14</span><span class="prompt">How can a person diversify a working life?</span></summary>
+          <div class="entry">
+            <div class="field-name">Human capital and lifetime risk</div>
+            <p>A worker may own a diversified pension fund while relying on one occupation, living in a town tied to one employer and owning a home whose value falls when that employer closes.</p>
+            <p>How much of the risk of education, career choice, technological change and loss of earning capacity could people share across industries, regions and generations? Which contracts would preserve the freedom to change jobs, move or take time to care for someone? Where private contracts fail, what protection can other institutions provide?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w17714" target="_blank" rel="noopener noreferrer">Tom Krebs, Moritz Kuhn &amp; Mark L. J. Wright <span>· Human capital risk ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Represent joint exposure to earnings, housing and skills while preserving choices about work and mobility.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Identify which lifetime risks can be pooled without making a worker surrender control of future decisions.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Link earnings, house prices and retraining outcomes around plant closures. Compare consumption protection and subsequent mobility under different benefit rules.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-14%20%C2%B7%20Human%20capital%20and%20lifetime%20risk&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-14%20--%3E%0A%0A%5BII.14%20%C2%B7%20How%20can%20a%20person%20diversify%20a%20working%20life%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.14)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.14 →</a>
+              <a class="permalink" href="#II.14">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-14%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.14" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.15">
+          <summary><span class="number">II.15</span><span class="prompt">Can equal investment opportunities produce lasting inequality?</span></summary>
+          <div class="entry">
+            <div class="field-name">Compounding and social mobility</div>
+            <p>Give every household access to the same information and the same funds. One household can wait out a downturn. Another must sell to cover rent, illness or the loss of a job.</p>
+            <p>How much long-run concentration can arise from differences in starting wealth, the timing of returns, urgent spending and unequal horizons? Can we distinguish the contribution of finance from earnings, inheritance, education and political power? Which institutions allow capital to accumulate while keeping economic mobility possible across generations?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w21721" target="_blank" rel="noopener noreferrer">Jess Benhabib, Alberto Bisin &amp; Mi Luo <span>· Wealth and mobility ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Specify what equal access means when families differ in liquidity needs and exposure to bad states.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Isolate conditions under which identical investment menus narrow, preserve or widen differences over generations.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Track household cash flows across cohorts. Compare actual outcomes with shared return histories while varying withdrawals, inheritances and emergency borrowing.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-15%20%C2%B7%20Compounding%20and%20social%20mobility&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-15%20--%3E%0A%0A%5BII.15%20%C2%B7%20Can%20equal%20investment%20opportunities%20produce%20lasting%20inequality%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.15)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.15 →</a>
+              <a class="permalink" href="#II.15">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-15%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.15" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.16">
+          <summary><span class="number">II.16</span><span class="prompt">Who speaks for people who cannot trade yet?</span></summary>
+          <div class="entry">
+            <div class="field-name">Future generations and financial obligations</div>
+            <p>A pension promise, a public debt issue or a decision to exhaust a natural resource may bind people who have no place at today’s negotiating table. Some of those commitments also finance assets that future generations will inherit.</p>
+            <p>How should financial institutions represent the interests of people yet to be born? Can we distinguish mutual insurance across generations from the unilateral transfer of losses? Which limits on today’s commitments remain defensible when we disagree about future preferences, growth and the appropriate rate of discount?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w6949" target="_blank" rel="noopener noreferrer">Antonio Rangel &amp; Richard Zeckhauser <span>· Intergenerational risk sharing ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Track inherited assets, contingent liabilities and decision rights by birth cohort.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find comparisons that survive more than one ethical weighting of generations, and identify where agreement ends.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Reconstruct the benefits and obligations of successive cohorts under past reforms. Publish sensitivity to growth, discounting, migration and longevity.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-16%20%C2%B7%20Future%20generations%20and%20financial%20obligations&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-16%20--%3E%0A%0A%5BII.16%20%C2%B7%20Who%20speaks%20for%20people%20who%20cannot%20trade%20yet%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.16)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.16 →</a>
+              <a class="permalink" href="#II.16">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-16%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.16" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+      </section>
+
+      <section class="series" id="value" aria-labelledby="s4">
+        <div class="part">Part II · Finance and society</div>
+        <h2 id="s4">Innovation, crises &amp; social value</h2>
+        <details class="problem" id="II.17">
+          <summary><span class="number">II.17</span><span class="prompt">Which futures did finance leave unfunded?</span></summary>
+          <div class="entry">
+            <div class="field-name">Innovation and the cost of missed opportunities</div>
+            <p>An investment committee can measure the return on every project it chose. Where should it look for the value of a discovery that no one financed, a business that never opened or a student who could not afford to train?</p>
+            <p>Can a market price its existing assets accurately while systematically excluding valuable possibilities? How much of that loss could be estimated, or at least bounded, when funding itself creates the evidence on which later judgments depend? How should the possibility of learning change what society chooses to finance?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w21278" target="_blank" rel="noopener noreferrer">Ramana Nanda &amp; Matthew Rhodes-Kropf <span>· Financing experimentation ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Define the alternatives available at the time of selection and what successive investments would reveal.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Bound the value of rejected paths under explicit assumptions about missing outcomes and spillovers.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Follow proposals on both sides of a funding cutoff or lottery, including later funding elsewhere. Trace discoveries and spillovers, and state what remains unobserved.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-17%20%C2%B7%20Innovation%20and%20the%20cost%20of%20missed%20opportunities&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-17%20--%3E%0A%0A%5BII.17%20%C2%B7%20Which%20futures%20did%20finance%20leave%20unfunded%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.17)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.17 →</a>
+              <a class="permalink" href="#II.17">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-17%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.17" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.18">
+          <summary><span class="number">II.18</span><span class="prompt">How do we test a warning that prevented a crisis?</span></summary>
+          <div class="entry">
+            <div class="field-name">Forecasting, intervention and the missing outcome</div>
+            <p>A credible warning can avert a run by prompting emergency lending. The same announcement can persuade depositors to withdraw. In either case the forecast helps determine the event by which it will be judged.</p>
+            <p>How early can a crisis be detected, and how much of it can still be prevented at that point? Can we separate the quality of the original warning from the effect of making it public and the effect of acting on it? What evidence could distinguish a successful intervention from a false alarm?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://doi.org/10.1257/000282802762024610" target="_blank" rel="noopener noreferrer">Stephen Morris &amp; Hyun Song Shin <span>· The social value of public information ↗</span></a>
+                <a href="https://proceedings.mlr.press/v119/perdomo20a.html" target="_blank" rel="noopener noreferrer">Juan Perdomo, Tijana Zrnic, Celestine Mendler-Dünner &amp; Moritz Hardt <span>· Performative prediction ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Separate the forecast made before action from the outcomes under alternative disclosure and policy decisions.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Determine when preventive success can be identified and when the evidence supports only bounds.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Use dated forecasts, policy logs and differences in disclosure or intervention thresholds. Count false alarms and test explanations against comparable untreated episodes.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-18%20%C2%B7%20Forecasting%2C%20intervention%20and%20the%20missing%20outcome&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-18%20--%3E%0A%0A%5BII.18%20%C2%B7%20How%20do%20we%20test%20a%20warning%20that%20prevented%20a%20crisis%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.18)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.18 →</a>
+              <a class="permalink" href="#II.18">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-18%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.18" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.19">
+          <summary><span class="number">II.19</span><span class="prompt">When can one country borrow another’s cure for a crisis?</span></summary>
+          <div class="entry">
+            <div class="field-name">Crisis classification and institutional transfer</div>
+            <p>Runs on banks, forced sales of securities and sudden stops in sovereign lending can all involve a rush to exit. Do they share a mechanism that determines how far losses spread, how quickly they travel and how recovery begins?</p>
+            <p>Which features of a crisis matter for transferring a remedy across countries or eras? Can we classify episodes early enough to make a decision, before their outcomes are known? When do legal powers, currency arrangements or the structure of credit make an intervention that succeeded elsewhere dangerous here?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w15512" target="_blank" rel="noopener noreferrer">Moritz Schularick &amp; Alan M. Taylor <span>· Credit booms and crises ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Define a crisis class using only information available at the moment of intervention.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Specify what a transfer must preserve and construct failures when a key institutional difference is ignored.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Develop the classification on earlier episodes. Hold out entire countries and periods, and test both the predicted mechanism and the effect of the proposed remedy.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-19%20%C2%B7%20Crisis%20classification%20and%20institutional%20transfer&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-19%20--%3E%0A%0A%5BII.19%20%C2%B7%20When%20can%20one%20country%20borrow%20another%E2%80%99s%20cure%20for%20a%20crisis%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.19)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.19 →</a>
+              <a class="permalink" href="#II.19">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-19%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.19" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+        <details class="problem" id="II.20">
+          <summary><span class="number">II.20</span><span class="prompt">How much finance do we need?</span></summary>
+          <div class="entry">
+            <div class="field-name">The social value of finance</div>
+            <p>A financial innovation may earn large profits, narrow spreads and attract heavy trading. Which people can now do something valuable that was previously beyond their reach? Who bears the cost if it fails?</p>
+            <p>How can we distinguish the creation of resources and valuable risk sharing from redistribution, hidden liabilities and claims on future production? How far can people who disagree about welfare still rank financial institutions by their consequences for freedom, innovation, stability and ordinary living standards? What kind of financial system would those comparisons lead us to build?</p>
+            <dl class="roles">
+              <div><dt>Proposer</dt><dd><strong>Zhouding Liu</strong> · this column
+                <div class="prior">Earlier work</div>
+                <a href="https://www.nber.org/papers/w22047" target="_blank" rel="noopener noreferrer">Pablo Kurlat <span>· The social value of financial expertise ↗</span></a>
+                <a href="https://www.nber.org/papers/w17719" target="_blank" rel="noopener noreferrer">Philip Bond, Alex Edmans &amp; Itay Goldstein <span>· Real effects of financial markets ↗</span></a>
+                <div data-credit="precedent"></div>
+              </dd></div>
+              <div><dt>Formalizer</dt><dd>Describe a feasible alternative and identify whose opportunities, security and resources would change.
+                <div class="slots">
+                  <div><span>Earliest documented formulation</span><span data-credit="first"></span></div>
+                  <div><span>Mathematical elegance</span><span data-credit="elegance"></span></div>
+                  <div><span>Fidelity to real markets</span><span data-credit="realism"></span></div>
+                </div>
+              </dd></div>
+              <div><dt>Proof giver</dt><dd>Find rankings robust to different welfare judgments and explain precisely where value judgments become decisive.
+                <div class="slots"><div><span>Proof or counterexample</span><span data-credit="proof"></span></div></div>
+              </dd></div>
+              <div class="test"><dt>Empirical tester</dt><dd>Compare a reform with a credible alternative. Report effects on real investment, household consumption, access and tail losses separately for the groups that gain and lose.
+                <div class="slots"><div><span>Evidence or replication</span><span data-credit="test"></span></div></div>
+              </dd></div>
+            </dl>
+            <div class="actions">
+              <a class="primary contribute" href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/new?title=%5BEL%3Afinance-question%5D%20EL25-II-20%20%C2%B7%20The%20social%20value%20of%20finance&amp;body=%3C!--%20EL%3Afinance-question%20--%3E%0A%0A%3C!--%20EL25-II-20%20--%3E%0A%0A%5BII.20%20%C2%B7%20How%20much%20finance%20do%20we%20need%3F%5D(https%3A%2F%2Feconomicslanglands.com%2Fmodern-financial-mathematics%2Fcolumn.html%23II.20)%0A%0AFor%20editorial%20review%20by%20%40ffxrqyzby954-create%0A%0A%23%23%20Role%20and%20contribution%0A%0A%0A%23%23%20Names%2C%20dated%20sources%20and%20evidence%0A%0A" target="_blank" rel="noopener noreferrer">Contribute to II.20 →</a>
+              <a class="permalink" href="#II.20">Link to question</a>
+              <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20%22EL25-II-20%22" target="_blank" rel="noopener noreferrer">GitHub threads ↗</a>
+            </div>
+            <section class="thread" aria-label="Contributions to II.20" hidden>
+              <div class="thread-head"><h4>Public submissions</h4><button type="button" class="refresh">Refresh ↻</button></div>
+              <div class="feed-info" role="status"></div>
+              <div class="posts"></div>
+            </section>
+          </div>
+        </details>
+      </section>
+
+      <section id="mathfinlib" aria-label="Further problems in MathFinLib">
+        <a href="https://github.com/formal-applied-math/mathfinlib/blob/main/docs/research-problems/README.md#catalogue"><span>III</span> Mathematical conjectures <small>MathFinLib ↗</small></a>
+        <a href="https://github.com/formal-applied-math/mathfinlib/blob/main/docs/research-problems/audit-2026-12-25.md"><span>IV</span> Technical questions from papers <small>MathFinLib ↗</small></a>
+      </section>
+      <section id="credit">
+        <div class="part">Correspondence</div>
+        <h2>How credit works</h2>
+        <p><strong>Proposer.</strong> Zhouding Liu proposes the questions as framed in this column. The linked scholars developed earlier ideas in the field. The selection is partial. We welcome dated evidence of earlier questions and corrections to any attribution.</p>
+        <p><strong>Formalizer.</strong> Who first gave a precise mathematical formulation? Which version explains the most with the fewest assumptions? Which captures the institutions and constraints people face? We record these distinctions separately. Please compare alternatives and explain what each leaves out. Mathematical formulation here can be written in ordinary mathematical prose.</p>
+        <p><strong>Proof giver.</strong> Identify the exact formulation, version, assumptions and conclusion. Proofs, counterexamples and partial results receive credit within their stated scope.</p>
+        <p><strong>Empirical tester.</strong> A field test can overturn the premise that made a theorem interesting. Give a dated sample, an alternative explanation, a comparison, uncertainty and a reproducible method. Replications, null results and failed predictions carry independent credit. <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/7#issuecomment-8148748369">Read the note on empirical work ↗</a></p>
+        <p><strong>Submitting and revising.</strong> Open a question, choose Contribute, then sign in and select Create on GitHub. A public issue number confirms publication. Keep the question code and reply in the same thread with revisions. Public submissions appear under the question. Reviewed names link to the editor’s decision. A timestamp establishes a posting date only. Earlier sources can change the record.</p>
+        <p class="page-links"><a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues/7">Editorial record &amp; corrections ↗</a>
+          <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues?q=is%3Aissue%20EL25%20sort%3Aupdated-desc">All submissions ↗</a>
+          <a href="https://github.com/ffxrqyzby954-create/economics-langlands/tree/finance-receipts">Version records ↗</a>
+        </p>
+      </section>
+      </div>
+    </div>
+    <footer><a href="./#scene-5">← After the Answers</a><img src="crane.svg" alt="" width="40" height="30"><a href="#top">Back to top ↑</a></footer>
+    <dialog aria-labelledby="draft-title">
+      <form id="proposal" autocomplete="off">
+        <div class="review-head">
+          <h2 id="draft-title">Contribute to <em></em></h2>
+          <button type="button" class="close" aria-label="Close">×</button>
+        </div>
+        <p class="draft-question"></p>
+        <label for="role">Contribution</label>
+        <select id="role" name="role">
+          <option value="first">Formalizer · earliest documented formulation</option>
+          <option value="elegance">Formalizer · mathematical elegance</option>
+          <option value="realism">Formalizer · fidelity to real markets</option>
+          <option value="proof">Proof giver · proof or counterexample</option>
+          <option value="test">Empirical tester · study or replication</option>
+          <option value="precedent">Proposer · earlier work or correction</option>
+          <option value="discussion">Discussion or revision</option>
+        </select>
+        <label for="names">Who should receive credit?</label>
+        <input id="names" name="names" placeholder="Names, team or public handle" maxlength="240" required>
+        <label for="submission">Your contribution</label>
+        <textarea id="submission" name="submission" rows="5" maxlength="42000" required></textarea>
+        <label for="sources">Dated sources, data, code and collaborator roles</label>
+        <textarea id="sources" name="sources" rows="2" maxlength="8000" placeholder="Give a reference, link or version date. Describe any data restrictions."></textarea>
+        <p class="explain">Drafts stay in this tab. GitHub posts are public and notify the editor by mention. Remove private information. Version records retain your account, time and fingerprints of the text.</p>
+        <div class="review-buttons">
+          <button type="button" class="copy">Copy draft</button>
+          <button class="primary" type="submit">Review submission →</button>
+        </div>
+      </form>
+      <div id="review" hidden>
+        <div class="review-head"><h2>Review <em>before posting</em></h2><button type="button" class="close" aria-label="Close">×</button></div>
+        <p id="subject"></p>
+        <textarea id="markdown" aria-label="Complete submission" readonly rows="8"></textarea>
+        <p class="paste-help" hidden>The full text is too long for a link. Copy it now, then paste it into the GitHub description. Only the title will be filled in.</p>
+        <p class="explain">Keep the question code. Sign in to GitHub and select <strong>Create</strong> to publish. A numbered issue confirms receipt. Return here to read replies or revise your work on that thread.</p>
+        <div class="review-buttons">
+          <button type="button" class="edit">Edit</button>
+          <button type="button" class="copy">Copy full text</button>
+          <a class="primary" target="_blank" rel="noopener noreferrer">Continue to GitHub ↗</a>
+        </div>
+      </div>
+      <div role="status" class="copy-status"></div>
+    </dialog>
+  </main>
+</body>
+</html>
