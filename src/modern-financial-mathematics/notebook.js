@@ -1,10 +1,13 @@
+import {paths, makePost} from "./community.mjs";
+import {startFeed} from "./feed.mjs";
+
 const form = document.querySelector('form');
 const fields = [...form.querySelectorAll('textarea, input')];
 const actions = form.querySelector('.draft-actions');
 const statusLine = actions.querySelector('[role="status"]');
 const key = 'el-notebook-v1:' + form.id;
-const empty = 'Your draft stays in this tab. Download a copy to keep it.';
-const saved = 'Saved in this tab only. Download a copy to keep it.';
+const empty = 'Your draft is private to this tab until you share it.';
+const saved = 'Saved in this tab. Download a copy to keep it.';
 const unavailable = 'Tab storage is unavailable. Download a copy before leaving.';
 
 function showStatus(message) {
@@ -52,3 +55,49 @@ actions.querySelector('button').addEventListener('click', () => {
 restore();
 actions.hidden = false;
 window.addEventListener('pageshow', event => { if (event.persisted) restore(); });
+
+const dialog = document.querySelector('dialog');
+const headline = dialog.querySelector('#headline');
+const post = dialog.querySelector('#markdown');
+const share = dialog.querySelector('a.primary');
+const primary = form.elements.namedItem(paths[form.id].primary);
+const copyStatus = dialog.querySelector('.copy-status');
+const feed = startFeed(form.id);
+
+function prepareLink() {
+  const draft = makePost(form.id, Object.fromEntries(new FormData(form)), headline.value);
+  dialog.querySelector('.paste-help').hidden = !draft.paste;
+  share.href = draft.href;
+  return draft;
+}
+
+primary.addEventListener('input', () => primary.setCustomValidity(''));
+actions.querySelector('.primary').addEventListener('click', () => {
+  primary.setCustomValidity(primary.value.trim() ? '' :
+    'Write your ' + paths[form.id].primary + ' before sharing.');
+  if (!form.reportValidity()) return;
+  headline.value = '';
+  const draft = prepareLink();
+  headline.value = draft.subject;
+  post.value = draft.markdown;
+  copyStatus.textContent = '';
+  dialog.showModal();
+  headline.focus();
+});
+headline.addEventListener('input', prepareLink);
+dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+dialog.querySelector('.copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(post.value);
+    copyStatus.textContent = 'Copied. Paste the full post into the GitHub description.';
+  } catch {
+    post.focus();
+    post.select();
+    copyStatus.textContent = 'Full post selected. Use your device’s Copy command.';
+  }
+});
+share.addEventListener('click', () => {
+  dialog.close();
+  showStatus('Finish on GitHub. Your draft stays here if you return.');
+  feed.returningFromGitHub();
+});

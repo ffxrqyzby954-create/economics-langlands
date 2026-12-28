@@ -40,7 +40,7 @@ test('five paintings each lead to the next page with a separate caption, then th
   assert.equal(title.replace(/<\/?em>/g, ''), 'Modern Financial Mathematics in new eras');
 });
 
-test('the title opens three self-contained notebooks with relative links back to the story', async () => {
+test('the title opens three community notebooks with relative links back to the story', async () => {
   const paths = ['test-your-theory', 'ask-your-question', 'develop-your-tool'];
   const afterword = html.split('<section id="title"')[1];
   assert.match(afterword, /href="#scene-5"/);
@@ -54,16 +54,20 @@ test('the title opens three self-contained notebooks with relative links back to
     assert.ok(page.includes('href="' + path + '.html" aria-current="page"'));
     assert.ok(page.includes('<form id="' + path + '"'));
     assert.match(page, /<button type="button">/);
-    for (const name of ['paths.css', 'notebook.js']) {
-      assert.ok(page.includes('="' + name + '"'));
+    for (const name of ['paths.css', 'community.css', 'notebook.js']) {
+      assert.ok(page.includes('="' + name));
       assert.ok((await readFile(new URL(name, assets))).length);
     }
+    assert.match(page, /href="#community"/);
+    assert.match(page, /id="community"/);
+    assert.match(page, /Review &amp; publish/);
+    assert.match(page, /Continue to GitHub/);
     const fields = [...page.matchAll(/<(?:textarea|input)\b[^>]* name="([^"]+)"/g)].map(m => m[1]);
-    if (path === 'test-your-theory') assert.deepEqual(fields, ['theory', 'results']);
+    if (path === 'test-your-theory') assert.deepEqual(fields, ['theory', 'results', 'credit']);
     if (path === 'ask-your-question') {
       const steps = ['asked', 'stated', 'proved', 'formalized', 'validated'];
-      assert.deepEqual(fields, ['question', ...steps.flatMap(s => [s + '-by', s + '-source']), 'connection']);
+      assert.deepEqual(fields, ['question', ...steps.flatMap(s => [s + '-by', s + '-source']), 'connection', 'credit']);
     }
-    if (path === 'develop-your-tool') assert.deepEqual(fields, ['algorithm', 'decision', 'repository', 'license']);
+    if (path === 'develop-your-tool') assert.deepEqual(fields, ['algorithm', 'decision', 'repository', 'license', 'credit']);
   }
 });

@@ -1,0 +1,121 @@
+/* Community notes continue the typography and ink of the three paths. */
+.notebook .jump {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  color: #ff9883;
+  font-size: .88rem;
+  min-height: 44px;
+}
+.chapter .jump {margin-top: 12px}
+.notebook .jump:hover, .post a:hover, .post button:hover, .credits summary:hover,
+.notebook .earlier:hover {text-decoration: underline; text-underline-offset: 4px}
+.notebook :is(summary,button):focus-visible {outline: 2px solid var(--red); outline-offset: 4px}
+.credits {margin-top: 20px; font-size: .93rem; color: #e1dfd9}
+.credits summary, .post summary {cursor: pointer; padding: 11px 0; width: fit-content}
+.credits summary::marker, .post summary::marker {color: var(--red)}
+.credits small {font-size: .78rem; color: #a6b0b5; margin-left: .6em}
+.credits label, .notebook dialog label {display: block; margin-top: 17px; font-size: .91rem}
+.credits textarea, .notebook dialog textarea {margin-top: 8px}
+.draft-actions {margin-top: 18px}
+.draft-actions [role="status"] {margin-right: auto}
+.draft-actions button:first-of-type {border-color: var(--hairline)}
+.notebook .primary, .review-buttons button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 2px;
+  font: 560 .9rem system-ui, sans-serif;
+  background: #f58d76;
+  border: 1px solid #f58d76;
+  color: #141819;
+  cursor: pointer;
+}
+.notebook .primary:hover {background: #ffa994; border-color: #ffa994}
+.notebook dialog {
+  width: min(92vw, 710px);
+  max-height: 90svh;
+  background: #101518;
+  border: 1px solid #435056;
+  padding: clamp(20px, 3.4vw, 38px);
+  color: var(--paper);
+  overscroll-behavior: contain;
+}
+.notebook dialog::backdrop {background: #04080bd9}
+.review-head, .review-buttons, .community-head, .feed-controls, .post-top, .thread-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.review-head {flex-wrap: nowrap}
+.review-head h2, .community-head h2 {
+  font: 400 clamp(2rem, 4vw, 3rem)/1.06 var(--serif);
+  letter-spacing: -.03em;
+}
+.explain {color: #c1c9cc; font-size: .93rem; line-height: 1.65; max-width: 82ch; margin-top: 14px}
+.explain strong {color: var(--paper); font-weight: 550}
+.notebook .close, .feed-controls button, .earlier, .thread-actions button {
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  min-height: 44px;
+  font: inherit;
+}
+.notebook .close {font-size: 1.65rem; min-width: 44px; color: #bdc7cc}
+.headline {display: flex; align-items: center; gap: 14px; margin-top: 8px}
+.headline span {color: #ffa38f; font-size: .88rem; white-space: nowrap}
+.notebook dialog textarea {font: .89rem/1.55 ui-monospace, monospace; color: #dce0df; height: 24svh}
+.paste-help, .copy-status {color: #ffac98; font-size: .88rem; line-height: 1.55; margin-top: 12px}
+.review-buttons {margin-top: 22px}
+.review-buttons button {background: none; border-color: var(--hairline); color: var(--paper)}
+.review-buttons button:hover {border-color: var(--red)}
+.copy-status:empty {display: none}
+#community {margin-top: clamp(52px, 7vw, 94px); border-top: 1px solid var(--hairline); padding-top: 36px; scroll-margin: 36px}
+.feed-controls {margin-top: 18px; border-bottom: 1px solid var(--hairline); font-size: .9rem; color: #bbc3c7}
+.feed-controls div {display: flex; gap: clamp(16px, 2.6vw, 30px)}
+.feed-controls button {border-bottom: 2px solid transparent; padding: 8px 0; min-height: 48px}
+.feed-controls [aria-pressed="true"] {color: var(--paper); border-color: var(--red)}
+.refresh span {font-size: 1.2em; color: var(--red)}
+.feed-controls button:hover, .notebook .close:hover {color: var(--red)}
+.notebook button:disabled {opacity: .6; cursor: progress}
+.feed-info {color: #abb8be; font-size: .86rem; line-height: 1.6; margin: 18px 0}
+.feed-info:empty {display: none}
+.post {border-bottom: 1px solid var(--hairline); padding: 18px 0 20px; overflow-wrap: anywhere}
+.post-top {color: #f99881; font-size: .82rem}
+.post-top span {font-size: .67rem; text-transform: uppercase; letter-spacing: .17em; font-weight: 550}
+.post h3 {font: 400 clamp(1.65rem, 2.7vw, 2.25rem)/1.18 var(--serif); letter-spacing: -.015em; margin: 10px 0 14px}
+.byline {display: flex; align-items: baseline; gap: 5px 18px; flex-wrap: wrap; font-size: .81rem; color: #b7c2c6; font-variant-numeric: tabular-nums}
+.byline a {color: var(--paper); font-weight: 550}
+.post summary {font-size: .9rem; margin-top: 6px}
+.post-text {max-width: 84ch; white-space: pre-wrap; line-height: 1.68; color: #d7dcdd; padding: 12px 0; unicode-bidi: plaintext}
+.replies article {border-left: 1px solid #874937; padding: 0 0 0 clamp(14px, 2vw, 28px); margin: 26px 0}
+.thread-actions, .replies article > a, .post button, .earlier {color: #ffa38f; font-size: .88rem}
+.post button {border: 0; padding: 0; background: none; cursor: pointer; min-height: 44px}
+.thread-actions {margin-top: 10px}
+.thread-actions button {color: #c7cfd2}
+.earlier {margin-top: 14px}
+@media (max-width: 800px) {
+  .draft-actions {flex-wrap: wrap; justify-content: start}
+  .draft-actions [role="status"] {flex-basis: 100%}
+}
+@media (max-width: 720px) {
+  .draft-actions {align-items: stretch; gap: 10px}
+  .draft-actions [role="status"] {margin: 5px auto 0}
+  .notebook .jump {margin: 3px 0 0}
+  .chapter-text {padding-bottom: 12px}
+  .headline {display: grid; gap: 6px}
+  .review-buttons {flex-direction: column-reverse; align-items: stretch}
+  .feed-controls {font-size: .81rem; gap: 8px}
+  .community-head {gap: 3px}
+  .community-head .jump {min-height: 36px}
+  .thread-actions {gap: 4px}
+  .post-text {font-size: .93rem}
+  #community {padding-top: 26px}
+  .credits small {display: block; margin: 4px 0 0 1rem}
+}

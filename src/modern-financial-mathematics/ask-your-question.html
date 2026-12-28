@@ -9,7 +9,8 @@
   <link rel="icon" href="crane.svg" type="image/svg+xml">
   <link rel="preload" href="cormorant-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="paths.css">
-  <script defer src="notebook.js"></script>
+  <link rel="stylesheet" href="community.css">
+  <script type="module" src="notebook.js?v=2"></script>
 </head>
 <body class="notebook question">
   <header class="notebook-top">
@@ -29,6 +30,7 @@
         <div class="chapter-mark"><span>02</span> Open problems</div>
         <h1>Ask your <em>question</em></h1>
         <p>As long-standing conjectures in financial mathematics find their proofs, what should we ask next? Start with something you’ve seen in a market that you still can’t explain.</p>
+        <a class="jump" href="#community">Read community questions <span aria-hidden="true">↓</span></a>
       </div>
       <div class="painting" role="img" aria-label="A traveler in a red scarf watches a crane cross an open stretch of water."></div>
     </div>
@@ -72,15 +74,55 @@
         <label for="connection">The real-world connection</label>
         <textarea id="connection" name="connection" rows="3" placeholder="What did the evidence help explain about an actual market or someone’s financial choices?"></textarea>
       </div>
+      <details class="credits">
+        <summary>Credit collaborators &amp; cite sources <small>Optional</small></summary>
+        <label for="credit">Who contributed what?</label>
+        <textarea id="credit" name="credit" rows="3" placeholder="One person or team per line. Include their role, dated sources, links to related work and any AI assistance."></textarea>
+      </details>
       <div class="draft-actions" hidden>
         <span role="status"></span>
         <button type="button">
           <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>
           Download draft
         </button>
+        <button type="button" class="primary">Review &amp; publish <span aria-hidden="true">→</span></button>
       </div>
       <noscript>Copy your notes before leaving this page. Saving drafts requires JavaScript.</noscript>
     </form>
+    <section id="community" aria-labelledby="community-heading">
+      <div class="community-head">
+        <h2 id="community-heading">Community <em>contributions</em></h2>
+        <a href="https://github.com/ffxrqyzby954-create/economics-langlands/issues" class="jump" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a>
+      </div>
+      <p class="explain">Posts appear here after submission on GitHub. Open a thread to add a proof, evidence or code under your own name. Each post and reply keeps its GitHub author and time. Claims of priority are unreviewed.</p>
+      <div class="feed-controls" hidden>
+        <div role="group" aria-label="Filter contributions">
+          <button type="button" data-kind="question" aria-pressed="true">Questions</button>
+          <button type="button" data-kind="all" aria-pressed="false">All three paths</button>
+        </div>
+        <button type="button" class="refresh">Refresh <span aria-hidden="true">↻</span></button>
+      </div>
+      <div class="feed-info" role="status"></div>
+      <div class="posts"></div>
+      <button type="button" class="earlier" hidden>Load earlier activity</button>
+    </section>
+    <dialog aria-labelledby="review-heading">
+      <div class="review-head">
+        <h2 id="review-heading">Review your <em>question</em></h2>
+        <button class="close" type="button" aria-label="Close preview">×</button>
+      </div>
+      <p class="explain">Continue to send this draft to GitHub. Sign in and select <strong>Create issue</strong> to publish it here and on GitHub under your account. Keep the category tag and remove private information.</p>
+      <label for="headline">Public title</label>
+      <div class="headline"><span>[EL:finance-question]</span><input id="headline" maxlength="110" autocomplete="off"></div>
+      <label for="markdown">Full post</label>
+      <textarea id="markdown" readonly rows="7"></textarea>
+      <p class="paste-help" hidden>This post is too long for a link. Copy the full post and paste it into the description on GitHub. Only the title will be filled in.</p>
+      <div class="review-buttons">
+        <button class="copy" type="button">Copy full post</button>
+        <a class="primary" target="_blank" rel="noopener noreferrer">Continue to GitHub ↗</a>
+      </div>
+      <div class="copy-status" role="status"></div>
+    </dialog>
   </main>
 </body>
 </html>
